@@ -1,0 +1,34 @@
+---
+obsidianUIMode: preview
+title: "Crear una distracción"
+cssclasses:
+  - pf2e
+  - pf2e-action
+tags:
+  - trait/mental
+  - trait/
+  - category/interaction
+  - remaster
+aliases:
+  - "Item.3NuHm2KWbGE57O2r"
+license: ORC
+---
+# Crear una distracción `pf2:1`
+
+### [[mental]]
+
+**Categoría** interaction; 
+
+
+
+
+Con un gesto, un truquillo o unas palabras engañosas, puedes crear una distracción que atrae hacia otra parte la atención de una criatura. Si utilizas un gesto o un truquillo, la acción obtiene el rasgo manipular. Si utilizas palabras distractoras, obtiene los rasgos auditivo y lingüístico.
+
+Haz una sola prueba de Engaño y compárala con las CD de Percepción de las criaturas cuya atención tratas de distraer. Tanto si tienes éxito como si no, las criaturas que tratas de distraer obtienen un bonificador +4 por circunstancia a sus CD de Percepción contra tus intentos de Crear una distracción durante 1 minuto.
+
+* * *
+
+**Éxito** Quedas [[Estados/Escondido|Escondido]] ante todas las criaturas cuya CD de Percepción es menor o igual que tu resultado (el estado escondido te permite [[Acciones/Movimiento furtivo|Moverte furtivamente]] para alejarte). Esto dura hasta el final de tu turno o hasta que haces cualquier cosa excepto dar un Paso o utilizar la habilidad Sigilo para Esconderte o Moverte furtivamente. Si das un Golpe una criatura, está [[Estados/Desprevenido|Desprevenida]] contra dicho ataque y a continuación quedas observado. Si haces cualquier otra cosa, quedas observado justo antes de actuar, si el DJ no determina lo contrario.
+
+**Fallo** No distraes la atención de ninguna criatura cuya CD de Percepción es mayor que tu resultado y dichas criaturas son conscientes de que pretendes engañarlas.
+

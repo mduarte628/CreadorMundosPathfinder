@@ -1,0 +1,1 @@
+Puedes utilizar el impulso de un ataque fallido con esta arma para iniciar tu siguiente ataque. Tras fallar con esta arma en tu turno, obtienes un bonificador +1 por circunstancia a tu siguiente ataque con la misma antes del final de tu turno.

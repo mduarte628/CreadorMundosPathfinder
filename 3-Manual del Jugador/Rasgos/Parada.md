@@ -1,0 +1,1 @@
+Esta arma se puede utilizar defensivamente para bloquear ataques. Cuando empuñas esta arma, si tu competencia con ella es entrenado o mejor, puedes invertir una acción para colocar tu arma de forma defensiva, obteniendo un bonificador +1 por circunstancia a la CA hasta el inicio de tu siguiente turno

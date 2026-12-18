@@ -1,0 +1,2409 @@
+{
+  "monsters": [],
+  "defaultLayouts": {
+    "path-2e-block": {
+      "blocks": [
+        {
+          "type": "inline",
+          "id": "e9b8483aeafa",
+          "properties": [],
+          "nested": [
+            {
+              "type": "property",
+              "id": "2b596a6919fb",
+              "properties": [
+                "name"
+              ],
+              "fallback": "-",
+              "markdown": true,
+              "dice": false,
+              "conditioned": true,
+              "display": " ",
+              "doNotAddClass": false
+            },
+            {
+              "type": "property",
+              "id": "98389a48f808",
+              "properties": [
+                "level"
+              ],
+              "fallback": "-",
+              "display": " ",
+              "conditioned": true,
+              "markdown": true,
+              "dice": false,
+              "doNotAddClass": true
+            }
+          ],
+          "hasRule": true
+        },
+        {
+          "type": "group",
+          "id": "4b3a6809a938",
+          "properties": [],
+          "nested": [
+            {
+              "type": "inline",
+              "id": "289a4b787968",
+              "properties": [],
+              "nested": [
+                {
+                  "type": "property",
+                  "id": "694a3888b859",
+                  "properties": [
+                    "rare_01"
+                  ],
+                  "fallback": "-",
+                  "conditioned": true,
+                  "markdown": true
+                },
+                {
+                  "type": "property",
+                  "id": "590a88988ae8",
+                  "properties": [
+                    "rare_02"
+                  ],
+                  "fallback": "-",
+                  "conditioned": true,
+                  "markdown": true
+                },
+                {
+                  "type": "property",
+                  "id": "9a9be808699a",
+                  "properties": [
+                    "rare_03"
+                  ],
+                  "fallback": "-",
+                  "conditioned": true,
+                  "markdown": true
+                },
+                {
+                  "type": "property",
+                  "id": "2988db1a685a",
+                  "properties": [
+                    "rare_04"
+                  ],
+                  "fallback": "-",
+                  "conditioned": true,
+                  "markdown": true
+                },
+                {
+                  "type": "property",
+                  "id": "ba891ba8cbeb",
+                  "properties": [
+                    "alignment"
+                  ],
+                  "fallback": " ",
+                  "display": " ",
+                  "conditioned": true,
+                  "markdown": true
+                },
+                {
+                  "type": "property",
+                  "id": "ebf9883938a8",
+                  "properties": [
+                    "size"
+                  ],
+                  "fallback": " ",
+                  "display": " ",
+                  "conditioned": true,
+                  "markdown": true
+                },
+                {
+                  "type": "property",
+                  "id": "dabaf9e9fb68",
+                  "properties": [
+                    "trait_01"
+                  ],
+                  "fallback": " ",
+                  "display": " ",
+                  "conditioned": true,
+                  "markdown": true
+                },
+                {
+                  "type": "property",
+                  "id": "e81a6aeadbf9",
+                  "properties": [
+                    "trait_02"
+                  ],
+                  "fallback": " ",
+                  "display": " ",
+                  "conditioned": true,
+                  "markdown": true
+                },
+                {
+                  "type": "property",
+                  "id": "fa7919caabbb",
+                  "properties": [
+                    "trait_03"
+                  ],
+                  "fallback": "-",
+                  "conditioned": true,
+                  "display": " ",
+                  "markdown": true
+                },
+                {
+                  "type": "property",
+                  "id": "58c9c8580b68",
+                  "properties": [
+                    "trait_04"
+                  ],
+                  "fallback": "-",
+                  "conditioned": true,
+                  "display": " ",
+                  "markdown": true
+                },
+                {
+                  "type": "property",
+                  "id": "da894a7b8849",
+                  "properties": [
+                    "trait_05"
+                  ],
+                  "fallback": "-",
+                  "display": " ",
+                  "conditioned": true,
+                  "markdown": true
+                },
+                {
+                  "type": "property",
+                  "id": "fb6b4b6bab49",
+                  "properties": [
+                    "trait_06"
+                  ],
+                  "fallback": "-",
+                  "display": " ",
+                  "conditioned": true,
+                  "markdown": true
+                },
+                {
+                  "type": "property",
+                  "id": "480a5bfafb88",
+                  "properties": [
+                    "trait_07"
+                  ],
+                  "fallback": "-",
+                  "display": " ",
+                  "conditioned": true,
+                  "markdown": true
+                }
+              ],
+              "hasRule": true,
+              "conditioned": true
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "id": "5999ea79ca3b",
+          "properties": [],
+          "nested": [
+            {
+              "type": "traits",
+              "id": "9a9af9fbe959",
+              "properties": [
+                "perception"
+              ],
+              "fallback": "-",
+              "heading": " ",
+              "conditioned": true,
+              "dice": true,
+              "markdown": true,
+              "headingProp": true
+            },
+            {
+              "type": "property",
+              "id": "ba28f9384918",
+              "properties": [
+                "languages"
+              ],
+              "fallback": "-",
+              "display": "Language",
+              "conditioned": true,
+              "markdown": true
+            },
+            {
+              "type": "traits",
+              "id": "a8f8187b89fb",
+              "properties": [
+                "skills"
+              ],
+              "fallback": "-",
+              "markdown": true,
+              "dice": true,
+              "conditioned": true,
+              "heading": " "
+            },
+            {
+              "type": "table",
+              "id": "b82b0a1a9969",
+              "properties": [
+                "abilityMods"
+              ],
+              "headers": [
+                "Str",
+                "Dex",
+                "Con",
+                "Int",
+                "Wis",
+                "Cha"
+              ],
+              "calculate": false,
+              "fallback": "-",
+              "conditioned": true,
+              "dice": true
+            },
+            {
+              "type": "traits",
+              "id": "e96ba9d8a80a",
+              "properties": [
+                "abilities_top"
+              ],
+              "fallback": "-",
+              "conditioned": true,
+              "dice": true,
+              "markdown": true,
+              "heading": "  ",
+              "hasRule": false
+            }
+          ],
+          "hasRule": true
+        },
+        {
+          "type": "group",
+          "id": "faaa08993a98",
+          "properties": [],
+          "nested": [
+            {
+              "type": "traits",
+              "id": "68ca69891bea",
+              "properties": [
+                "armorclass"
+              ],
+              "fallback": "-",
+              "heading": "",
+              "conditioned": true,
+              "dice": true,
+              "markdown": true
+            },
+            {
+              "type": "traits",
+              "id": "9b1998e9a8da",
+              "properties": [
+                "health"
+              ],
+              "fallback": "-",
+              "heading": "",
+              "conditioned": true,
+              "dice": true,
+              "markdown": true
+            },
+            {
+              "type": "traits",
+              "id": "ca2bf968987b",
+              "properties": [
+                "abilities_mid"
+              ],
+              "fallback": "-",
+              "heading": "",
+              "conditioned": true,
+              "dice": true,
+              "markdown": true,
+              "hasRule": false
+            }
+          ],
+          "hasRule": true
+        },
+        {
+          "type": "group",
+          "id": "cbeabaf93b58",
+          "properties": [],
+          "nested": [
+            {
+              "type": "property",
+              "id": "0b4809ba0b29",
+              "properties": [
+                "speed"
+              ],
+              "fallback": "-",
+              "display": "Speed",
+              "conditioned": true,
+              "markdown": true,
+              "dice": false
+            },
+            {
+              "type": "traits",
+              "id": "882bc9aa0898",
+              "properties": [
+                "attacks"
+              ],
+              "fallback": "-",
+              "conditioned": true,
+              "dice": true,
+              "markdown": true,
+              "headingProp": false,
+              "heading": ""
+            },
+            {
+              "type": "traits",
+              "id": "6919b8996939",
+              "properties": [
+                "spellcasting"
+              ],
+              "fallback": "-",
+              "heading": " ",
+              "markdown": true,
+              "dice": true,
+              "conditioned": true
+            },
+            {
+              "type": "traits",
+              "id": "aacb399a3b58",
+              "properties": [
+                "abilities_bot"
+              ],
+              "fallback": "-",
+              "conditioned": true,
+              "dice": true,
+              "markdown": true,
+              "hasRule": false
+            }
+          ],
+          "hasRule": true
+        },
+        {
+          "type": "text",
+          "id": "1b195a894b58",
+          "properties": [
+            "token"
+          ],
+          "text": null,
+          "fallback": "",
+          "heading": "Show to Players",
+          "conditioned": true,
+          "markdown": true
+        },
+        {
+          "type": "image",
+          "id": "1bba89582b29",
+          "properties": [
+            "token"
+          ],
+          "fallback": "",
+          "conditioned": true,
+          "hasRule": true
+        }
+      ],
+      "name": "Basic Pathfinder 2e Layout",
+      "id": "path-2e-block",
+      "version": 2,
+      "diceParsing": [
+        {
+          "regex": "\\((\\d+d\\d+(?:\\s*[+-]\\s*\\d+)?)\\)",
+          "parser": "const [, text] = matches;\nreturn [\"(\", { text }, \")\"];",
+          "id": "49b8e91a7bcb",
+          "desc": "(1d8+3)"
+        },
+        {
+          "regex": "(\\w+?) ([+-])(\\d+)",
+          "parser": "let [, initial, sign, number] = matches;\nlet mult = 1;\nif (sign === \"-\") {\n    mult = -1;\n}\nlet text;\nif (!isNaN(Number(number))) {\n    text = `1d20+${mult * Number(number)}`;\n}\nreturn [original, \" (\", { text }, \")\"];",
+          "id": "abcb885b9bd8",
+          "desc": "longsword +15"
+        }
+      ],
+      "edited": true,
+      "removed": true
+    }
+  },
+  "layouts": [
+    {
+      "blocks": [
+        {
+          "type": "inline",
+          "id": "0bfa49fa7aaa",
+          "properties": [],
+          "hasRule": true,
+          "nested": [
+            {
+              "type": "group",
+              "id": "4aba3ac8fa4b",
+              "properties": [
+                "name",
+                "size",
+                "type",
+                "subtype",
+                "alignment"
+              ],
+              "nested": [
+                {
+                  "type": "inline",
+                  "id": "1ad9cbfada3a",
+                  "properties": [],
+                  "hasRule": false,
+                  "nested": [
+                    {
+                      "type": "heading",
+                      "id": "4aba5a1bab3a",
+                      "properties": [
+                        "name"
+                      ],
+                      "conditioned": true,
+                      "size": 1
+                    },
+                    {
+                      "type": "inline",
+                      "id": "bb5a3ada09ab",
+                      "properties": [],
+                      "hasRule": false,
+                      "nested": [
+                        {
+                          "type": "action",
+                          "id": "8aeaf8180b89",
+                          "icon": "sword",
+                          "callback": "try { InitiativeTracker.newEncounter({roll: true, creatures: [monster]}); } catch(e) {}"
+                        },
+                        {
+                          "type": "action",
+                          "id": "783a9b497b38",
+                          "icon": "plus-with-circle",
+                          "callback": "try { InitiativeTracker.addCreatures([monster]); } catch(e) {}"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "subheading",
+                  "id": "3ab90838499a",
+                  "properties": [
+                    "size",
+                    "type"
+                  ],
+                  "conditioned": true,
+                  "separator": ", "
+                }
+              ],
+              "conditioned": true
+            },
+            {
+              "type": "image",
+              "id": "59ebf968c82b",
+              "properties": [
+                "image"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "id": "a9ca6968491a",
+          "properties": [
+            "ac",
+            "hp",
+            "speed"
+          ],
+          "nested": [
+            {
+              "type": "property",
+              "id": "98581b4a9a79",
+              "properties": [
+                "ac"
+              ],
+              "display": "CA",
+              "conditioned": true,
+              "callback": "",
+              "fallback": "-"
+            },
+            {
+              "type": "property",
+              "id": "892b28abb919",
+              "properties": [
+                "hp"
+              ],
+              "display": "PG",
+              "dice": false,
+              "diceProperty": "hit_dice",
+              "diceCallback": "if (\"hit_dice\" in monster) {\n  return [{ text: monster[\"hit_dice\"] }];\n} else {\n  return property;\n}",
+              "callback": "let str = [monster.hp];\nif (monster.hit_dice?.length) {\n  str.push(`(${monster.hit_dice})`);\n}\nreturn str.join(\" \");",
+              "conditioned": true
+            },
+            {
+              "type": "property",
+              "id": "f9bb895999ca",
+              "display": "Velocidad",
+              "properties": [
+                "speed"
+              ],
+              "conditioned": true
+            }
+          ],
+          "hasRule": true,
+          "conditioned": true
+        },
+        {
+          "type": "table",
+          "id": "fa2ac87bf9da",
+          "properties": [
+            "fage_stats"
+          ],
+          "headers": [
+            "Accuracy",
+            "Communication",
+            "Constitution",
+            "Dexterity",
+            "Fighting",
+            "Intelligence",
+            "Perception",
+            "Strength",
+            "Willpower"
+          ],
+          "calculate": false,
+          "hasRule": true,
+          "conditioned": true
+        },
+        {
+          "type": "group",
+          "id": "5bc808286848",
+          "properties": [
+            "saves",
+            "skillsaves",
+            "damage_immunities",
+            "damage_resistances",
+            "damage_vulnerabilities",
+            "condition_immunities",
+            "cr",
+            "languages",
+            "senses"
+          ],
+          "nested": [
+            {
+              "type": "saves",
+              "id": "0b8879d80aba",
+              "display": "Salvación",
+              "properties": [
+                "saves"
+              ],
+              "conditioned": true
+            },
+            {
+              "type": "saves",
+              "id": "a91a88fba86b",
+              "display": "Habilidades",
+              "properties": [
+                "skillsaves"
+              ],
+              "conditioned": true
+            },
+            {
+              "type": "property",
+              "id": "4bd81998387b",
+              "display": "Resistencias",
+              "properties": [
+                "damage_resistances"
+              ],
+              "conditioned": true
+            },
+            {
+              "type": "property",
+              "id": "583bfb8bfafa",
+              "display": "Inmunidades",
+              "properties": [
+                "damage_immunities"
+              ],
+              "conditioned": true
+            },
+            {
+              "type": "property",
+              "id": "8b1b69291a8b",
+              "display": "Vulnerabilidades",
+              "properties": [
+                "damage_vulnerabilities"
+              ],
+              "conditioned": true
+            },
+            {
+              "type": "property",
+              "id": "c8ba59d9fb6b",
+              "display": "Senses",
+              "properties": [
+                "senses"
+              ],
+              "conditioned": true
+            },
+            {
+              "type": "property",
+              "id": "e9babb0a9808",
+              "display": "Languages",
+              "properties": [
+                "languages"
+              ],
+              "fallback": "-"
+            },
+            {
+              "type": "inline",
+              "id": "5ab85b79382b",
+              "properties": [],
+              "conditioned": true,
+              "nested": [
+                {
+                  "type": "property",
+                  "id": "58897beb7af9",
+                  "display": "Challenge",
+                  "properties": [
+                    "cr"
+                  ],
+                  "callback": "const CR = {\n    \"0\": {\n        cr: \"0\",\n        value: 0,\n        xp: 10\n    },\n    \"1/8\": {\n        cr: \"1/8\",\n        value: 0.125,\n        xp: 25\n    },\n    \"1/4\": {\n        cr: \"1/4\",\n\n        value: 0.25,\n        xp: 50\n    },\n    \"1/2\": {\n        cr: \"1/2\",\n        value: 0.5,\n        xp: 100\n    },\n    \"0.125\": {\n        cr: \"1/8\",\n        value: 0.125,\n        xp: 25\n    },\n    \"0.25\": {\n        cr: \"1/4\",\n\n        value: 0.25,\n        xp: 50\n    },\n    \"0.5\": {\n        cr: \"1/2\",\n        value: 0.5,\n        xp: 100\n    },\n    \"1\": {\n        cr: \"1\",\n        value: 1,\n        xp: 200\n    },\n    \"2\": {\n        cr: \"2\",\n        value: 2,\n        xp: 450\n    },\n    \"3\": {\n        cr: \"3\",\n        value: 3,\n        xp: 700\n    },\n    \"4\": {\n        cr: \"4\",\n        value: 4,\n        xp: 1100\n    },\n    \"5\": {\n        cr: \"5\",\n        value: 5,\n        xp: 1800\n    },\n    \"6\": {\n        cr: \"6\",\n        value: 6,\n        xp: 2300\n    },\n    \"7\": {\n        cr: \"7\",\n        value: 7,\n        xp: 2900\n    },\n    \"8\": {\n        cr: \"8\",\n        value: 8,\n        xp: 3900\n    },\n    \"9\": {\n        cr: \"9\",\n        value: 9,\n        xp: 5000\n    },\n    \"10\": {\n        cr: \"10\",\n        value: 10,\n        xp: 5900\n    },\n    \"11\": {\n        cr: \"11\",\n        value: 11,\n        xp: 7200\n    },\n    \"12\": {\n        cr: \"12\",\n        value: 12,\n        xp: 8400\n    },\n    \"13\": {\n        cr: \"13\",\n        value: 13,\n        xp: 10000\n    },\n    \"14\": {\n        cr: \"14\",\n        value: 14,\n        xp: 11500\n    },\n    \"15\": {\n        cr: \"15\",\n        value: 15,\n        xp: 13000\n    },\n    \"16\": {\n        cr: \"16\",\n        value: 16,\n        xp: 15000\n    },\n    \"17\": {\n        cr: \"17\",\n        value: 17,\n        xp: 18000\n    },\n    \"18\": {\n        cr: \"18\",\n        value: 18,\n        xp: 20000\n    },\n    \"19\": {\n        cr: \"19\",\n        value: 19,\n        xp: 22000\n    },\n    \"20\": {\n        cr: \"20\",\n        value: 20,\n        xp: 25000\n    },\n    \"21\": {\n        cr: \"21\",\n        value: 21,\n        xp: 33000\n    },\n    \"22\": {\n        cr: \"22\",\n        value: 22,\n        xp: 41000\n    },\n    \"23\": {\n        cr: \"23\",\n        value: 23,\n        xp: 50000\n    },\n    \"24\": {\n        cr: \"24\",\n        value: 24,\n        xp: 62000\n    },\n    \"25\": {\n        cr: \"25\",\n        value: 25,\n        xp: 75000\n    },\n    \"26\": {\n        cr: \"26\",\n        value: 26,\n        xp: 90000\n    },\n    \"27\": {\n        cr: \"27\",\n        value: 27,\n        xp: 105000\n    },\n    \"28\": {\n        cr: \"28\",\n        value: 28,\n        xp: 120000\n    },\n    \"29\": {\n        cr: \"29\",\n        value: 29,\n        xp: 135000\n    },\n    \"30\": {\n        cr: \"30\",\n        value: 30,\n        xp: 155000\n    }\n};                        \nif (\"cr\" in monster && monster.cr in CR) {\n    return `${CR[\n        monster.cr\n    ].cr} (${CR[\n        monster.cr\n    ].xp.toLocaleString()} XP)`;\n}\nreturn \"\";"
+                },
+                {
+                  "type": "property",
+                  "id": "da9a293b0939",
+                  "display": "Proficiency Bonus",
+                  "properties": [
+                    "cr"
+                  ],
+                  "callback": "const CR = {\n    \"0\": {\n        cr: \"0\",\n        value: 0,\n        xp: 0\n    },\n    \"1/8\": {\n        cr: \"1/8\",\n        value: 0.125,\n        xp: 25\n    },\n    \"1/4\": {\n        cr: \"1/4\",\n\n        value: 0.25,\n        xp: 50\n    },\n    \"1/2\": {\n        cr: \"1/2\",\n        value: 0.5,\n        xp: 100\n    },\n    \"0.125\": {\n        cr: \"1/8\",\n        value: 0.125,\n        xp: 25\n    },\n    \"0.25\": {\n        cr: \"1/4\",\n\n        value: 0.25,\n        xp: 50\n    },\n    \"0.5\": {\n        cr: \"1/2\",\n        value: 0.5,\n        xp: 100\n    },\n    \"1\": {\n        cr: \"1\",\n        value: 1,\n        xp: 200\n    },\n    \"2\": {\n        cr: \"2\",\n        value: 2,\n        xp: 450\n    },\n    \"3\": {\n        cr: \"3\",\n        value: 3,\n        xp: 700\n    },\n    \"4\": {\n        cr: \"4\",\n        value: 4,\n        xp: 1100\n    },\n    \"5\": {\n        cr: \"5\",\n        value: 5,\n        xp: 1800\n    },\n    \"6\": {\n        cr: \"6\",\n        value: 6,\n        xp: 2300\n    },\n    \"7\": {\n        cr: \"7\",\n        value: 7,\n        xp: 2900\n    },\n    \"8\": {\n        cr: \"8\",\n        value: 8,\n        xp: 3900\n    },\n    \"9\": {\n        cr: \"9\",\n        value: 9,\n        xp: 5000\n    },\n    \"10\": {\n        cr: \"10\",\n        value: 10,\n        xp: 5900\n    },\n    \"11\": {\n        cr: \"11\",\n        value: 11,\n        xp: 7200\n    },\n    \"12\": {\n        cr: \"12\",\n        value: 12,\n        xp: 8400\n    },\n    \"13\": {\n        cr: \"13\",\n        value: 13,\n        xp: 10000\n    },\n    \"14\": {\n        cr: \"14\",\n        value: 14,\n        xp: 11500\n    },\n    \"15\": {\n        cr: \"15\",\n        value: 15,\n        xp: 13000\n    },\n    \"16\": {\n        cr: \"16\",\n        value: 16,\n        xp: 15000\n    },\n    \"17\": {\n        cr: \"17\",\n        value: 17,\n        xp: 18000\n    },\n    \"18\": {\n        cr: \"18\",\n        value: 18,\n        xp: 20000\n    },\n    \"19\": {\n        cr: \"19\",\n        value: 19,\n        xp: 22000\n    },\n    \"20\": {\n        cr: \"20\",\n        value: 20,\n        xp: 25000\n    },\n    \"21\": {\n        cr: \"21\",\n        value: 21,\n        xp: 33000\n    },\n    \"22\": {\n        cr: \"22\",\n        value: 22,\n        xp: 41000\n    },\n    \"23\": {\n        cr: \"23\",\n        value: 23,\n        xp: 50000\n    },\n    \"24\": {\n        cr: \"24\",\n        value: 24,\n        xp: 62000\n    },\n    \"25\": {\n        cr: \"25\",\n        value: 25,\n        xp: 75000\n    },\n    \"26\": {\n        cr: \"26\",\n        value: 26,\n        xp: 90000\n    },\n    \"27\": {\n        cr: \"27\",\n        value: 27,\n        xp: 105000\n    },\n    \"28\": {\n        cr: \"28\",\n        value: 28,\n        xp: 120000\n    },\n    \"29\": {\n        cr: \"29\",\n        value: 29,\n        xp: 135000\n    },\n    \"30\": {\n        cr: \"30\",\n        value: 30,\n        xp: 155000\n    }\n};           \nif (\"cr\" in monster && monster.cr in CR) {\n    return `+${Math.max(\n            Math.floor(2 + ((CR[monster.cr]?.value ?? 0) - 1) / 4),\n            2\n        )}`;\n}\nreturn \"\";"
+                }
+              ]
+            }
+          ],
+          "conditioned": true,
+          "hasRule": true
+        },
+        {
+          "type": "traits",
+          "id": "b99969f9e91a",
+          "properties": [
+            "traits"
+          ],
+          "conditioned": true,
+          "dice": true
+        },
+        {
+          "type": "spells",
+          "id": "b8bb191808f8",
+          "properties": [
+            "spells"
+          ],
+          "conditioned": true,
+          "dice": true
+        },
+        {
+          "type": "text",
+          "id": "9b68e879e96a",
+          "properties": [
+            "spellsNotes"
+          ],
+          "conditioned": true,
+          "text": null
+        },
+        {
+          "type": "traits",
+          "id": "6b8af8e819a8",
+          "properties": [
+            "actions"
+          ],
+          "heading": "Actions",
+          "conditioned": true,
+          "dice": true
+        },
+        {
+          "type": "traits",
+          "id": "0858593b887b",
+          "properties": [
+            "bonus_actions"
+          ],
+          "heading": "Bonus Actions",
+          "conditioned": true,
+          "dice": true
+        },
+        {
+          "type": "group",
+          "id": "6ac88a48d99b",
+          "properties": [
+            "legendary_description",
+            "legendary_actions"
+          ],
+          "heading": "Legendary Actions",
+          "nested": [
+            {
+              "type": "text",
+              "id": "e9ab5b697a99",
+              "properties": [
+                "legendary_description"
+              ],
+              "conditioned": true,
+              "text": null
+            },
+            {
+              "type": "traits",
+              "id": "fb8a5b2aab58",
+              "properties": [
+                "legendary_actions"
+              ],
+              "conditioned": true,
+              "dice": true
+            }
+          ],
+          "conditioned": true
+        },
+        {
+          "type": "group",
+          "id": "280b4b5989bb",
+          "properties": [
+            "mythic_description",
+            "mythic_actions"
+          ],
+          "heading": "Mythic Actions",
+          "nested": [
+            {
+              "type": "text",
+              "id": "d9694a3a28db",
+              "properties": [
+                "mythic_description"
+              ],
+              "conditioned": true,
+              "text": null
+            },
+            {
+              "type": "traits",
+              "id": "0baa18798a99",
+              "properties": [
+                "mythic_actions"
+              ],
+              "conditioned": true,
+              "dice": true
+            }
+          ],
+          "conditioned": true
+        },
+        {
+          "type": "traits",
+          "id": "d94849caab2b",
+          "properties": [
+            "reactions"
+          ],
+          "heading": "Reactions",
+          "conditioned": true,
+          "dice": true
+        },
+        {
+          "type": "traits",
+          "id": "7ab9eb9ae8eb",
+          "properties": [
+            "lair_actions"
+          ],
+          "heading": "Lair Actions",
+          "conditioned": true,
+          "dice": true
+        },
+        {
+          "type": "traits",
+          "id": "faea6b3a6b89",
+          "properties": [
+            "regional_effects"
+          ],
+          "heading": "Regional Effects",
+          "conditioned": true,
+          "dice": true
+        },
+        {
+          "type": "group",
+          "id": "3b4858f81afb",
+          "properties": [],
+          "nested": [
+            {
+              "type": "table",
+              "id": "4929482b0879",
+              "properties": [],
+              "headers": [
+                "perception",
+                "senses"
+              ],
+              "calculate": true,
+              "fallback": "-"
+            }
+          ]
+        }
+      ],
+      "name": "Basic 5e Layout Copy",
+      "id": "a98a9b9838a9"
+    },
+    {
+      "blocks": [
+        {
+          "type": "inline",
+          "id": "0bfa49fa7aaa",
+          "properties": [],
+          "hasRule": true,
+          "nested": [
+            {
+              "type": "group",
+              "id": "4aba3ac8fa4b",
+              "properties": [
+                "name",
+                "size",
+                "type",
+                "subtype",
+                "alignment"
+              ],
+              "nested": [
+                {
+                  "type": "inline",
+                  "id": "1ad9cbfada3a",
+                  "properties": [],
+                  "hasRule": false,
+                  "nested": [
+                    {
+                      "type": "heading",
+                      "id": "4aba5a1bab3a",
+                      "properties": [
+                        "name"
+                      ],
+                      "conditioned": true,
+                      "size": 1
+                    },
+                    {
+                      "type": "inline",
+                      "id": "bb5a3ada09ab",
+                      "properties": [],
+                      "hasRule": false,
+                      "nested": [
+                        {
+                          "type": "action",
+                          "id": "8aeaf8180b89",
+                          "icon": "sword",
+                          "callback": "try { InitiativeTracker.newEncounter({roll: true, creatures: [monster]}); } catch(e) {}"
+                        },
+                        {
+                          "type": "action",
+                          "id": "783a9b497b38",
+                          "icon": "plus-with-circle",
+                          "callback": "try { InitiativeTracker.addCreatures([monster]); } catch(e) {}"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "subheading",
+                  "id": "3ab90838499a",
+                  "properties": [
+                    "tamaño"
+                  ],
+                  "conditioned": true,
+                  "separator": ", "
+                },
+                {
+                  "type": "subheading",
+                  "id": "283b8bbb897a",
+                  "properties": [
+                    "rasgos"
+                  ],
+                  "fallback": "-",
+                  "separator": ","
+                }
+              ],
+              "conditioned": true
+            },
+            {
+              "type": "heading",
+              "id": "78b8a9385909",
+              "properties": [
+                "nivel"
+              ],
+              "size": 1,
+              "fallback": "-"
+            },
+            {
+              "type": "image",
+              "id": "59ebf968c82b",
+              "properties": [
+                "image"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "id": "a9ca6968491a",
+          "properties": [
+            "ac",
+            "hp",
+            "speed"
+          ],
+          "nested": [
+            {
+              "type": "property",
+              "id": "4a5b7929d8ca",
+              "properties": [
+                "sentidos"
+              ],
+              "fallback": "-",
+              "display": "Sentidos",
+              "conditioned": true
+            },
+            {
+              "type": "property",
+              "id": "6b5a7a3a0b28",
+              "properties": [
+                "percepcion"
+              ],
+              "fallback": "-",
+              "display": "Percepción",
+              "conditioned": true
+            },
+            {
+              "type": "table",
+              "id": "daf8a8a9590a",
+              "properties": [
+                "defensas"
+              ],
+              "headers": [
+                "CA",
+                "PG"
+              ],
+              "calculate": false,
+              "fallback": "-",
+              "conditioned": true
+            },
+            {
+              "type": "property",
+              "id": "4bd81998387b",
+              "display": "Inmunidades",
+              "properties": [
+                "inmunidades"
+              ],
+              "conditioned": true
+            },
+            {
+              "type": "property",
+              "id": "8b1b69291a8b",
+              "display": "Resistencias",
+              "properties": [
+                "resistencias"
+              ],
+              "conditioned": true
+            },
+            {
+              "type": "property",
+              "id": "583bfb8bfafa",
+              "display": "Debilidades",
+              "properties": [
+                "debilidades"
+              ],
+              "conditioned": true
+            }
+          ],
+          "hasRule": true,
+          "conditioned": true,
+          "heading": ""
+        },
+        {
+          "type": "group",
+          "id": "e96bfbf8998a",
+          "properties": [],
+          "nested": [
+            {
+              "type": "table",
+              "id": "99781a995909",
+              "properties": [
+                "salvaciones"
+              ],
+              "headers": [
+                "Fort",
+                "Ref",
+                "Vol"
+              ],
+              "calculate": false,
+              "fallback": "-"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "id": "5bc808286848",
+          "properties": [
+            "saves",
+            "skillsaves",
+            "damage_immunities",
+            "damage_resistances",
+            "damage_vulnerabilities",
+            "condition_immunities",
+            "cr",
+            "languages",
+            "senses"
+          ],
+          "nested": [
+            {
+              "type": "saves",
+              "id": "cbab78fa694a",
+              "properties": [
+                "habilidades"
+              ],
+              "fallback": "-",
+              "display": "Habilidades",
+              "conditioned": true
+            },
+            {
+              "type": "property",
+              "id": "b95a38db383a",
+              "properties": [
+                "velocidad"
+              ],
+              "fallback": "-",
+              "display": "Velocidad",
+              "conditioned": true
+            }
+          ],
+          "conditioned": true,
+          "hasRule": true,
+          "heading": ""
+        },
+        {
+          "type": "group",
+          "id": "cab8c989bb28",
+          "properties": [],
+          "nested": [
+            {
+              "type": "traits",
+              "id": "8ad86a8a78d9",
+              "properties": [
+                "equipo"
+              ],
+              "fallback": "-",
+              "heading": "Equipo"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "id": "c81a682848c8",
+          "properties": [],
+          "nested": [
+            {
+              "type": "traits",
+              "id": "cb882b7aab9a",
+              "properties": [
+                "pasivas"
+              ],
+              "fallback": "-",
+              "heading": "Pasivas",
+              "conditioned": true
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "id": "b8dbe879583b",
+          "properties": [],
+          "nested": [
+            {
+              "type": "traits",
+              "id": "69bbdbf908ba",
+              "properties": [
+                "cuerpoacuerpo"
+              ],
+              "fallback": "-",
+              "heading": "Cuerpo a cuerpo",
+              "conditioned": true
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "id": "087a4afb9a58",
+          "properties": [],
+          "nested": [
+            {
+              "type": "traits",
+              "id": "c95919e91b4b",
+              "properties": [
+                "adistancia"
+              ],
+              "fallback": "-",
+              "heading": "A distancia"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "id": "19b99988faba",
+          "properties": [],
+          "nested": [
+            {
+              "type": "traits",
+              "id": "580abb0b5bd8",
+              "properties": [
+                "trucos"
+              ],
+              "fallback": "-",
+              "heading": "TRUCOS",
+              "conditioned": true
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "id": "9aa84b18fa2a",
+          "properties": [],
+          "nested": [
+            {
+              "type": "traits",
+              "id": "aa4aa898292a",
+              "properties": [
+                "conjuros"
+              ],
+              "fallback": "-",
+              "heading": "CONJUROS",
+              "conditioned": true
+            }
+          ]
+        }
+      ],
+      "name": "Basic 5e para pathfinder2e",
+      "id": "a9d9bbcaab69"
+    },
+    {
+      "blocks": [
+        {
+          "type": "inline",
+          "id": "e9b8483aeafa",
+          "properties": [],
+          "nested": [
+            {
+              "type": "property",
+              "id": "2b596a6919fb",
+              "properties": [
+                "name"
+              ],
+              "fallback": "-",
+              "markdown": true,
+              "dice": false,
+              "conditioned": true,
+              "display": " ",
+              "doNotAddClass": false
+            },
+            {
+              "type": "property",
+              "id": "98389a48f808",
+              "properties": [
+                "level"
+              ],
+              "fallback": "-",
+              "display": " ",
+              "conditioned": true,
+              "markdown": true,
+              "dice": false,
+              "doNotAddClass": true
+            },
+            {
+              "type": "action",
+              "id": "eb18fbf98a1b",
+              "icon": "sword",
+              "callback": "try { InitiativeTracker.newEncounter({roll: true, creatures: [monster]}); } catch(e) {}"
+            },
+            {
+              "type": "action",
+              "id": "fa0ab8083bea",
+              "icon": "shield",
+              "callback": "try { InitiativeTracker.addCreatures([monster]); } catch(e) {}"
+            }
+          ],
+          "hasRule": true
+        },
+        {
+          "type": "group",
+          "id": "4b3a6809a938",
+          "properties": [],
+          "nested": [
+            {
+              "type": "inline",
+              "id": "289a4b787968",
+              "properties": [],
+              "nested": [
+                {
+                  "type": "property",
+                  "id": "694a3888b859",
+                  "properties": [
+                    "rare_01"
+                  ],
+                  "fallback": "-",
+                  "conditioned": true,
+                  "markdown": true
+                },
+                {
+                  "type": "property",
+                  "id": "590a88988ae8",
+                  "properties": [
+                    "rare_02"
+                  ],
+                  "fallback": "-",
+                  "conditioned": true,
+                  "markdown": true
+                },
+                {
+                  "type": "property",
+                  "id": "9a9be808699a",
+                  "properties": [
+                    "rare_03"
+                  ],
+                  "fallback": "-",
+                  "conditioned": true,
+                  "markdown": true
+                },
+                {
+                  "type": "property",
+                  "id": "2988db1a685a",
+                  "properties": [
+                    "rare_04"
+                  ],
+                  "fallback": "-",
+                  "conditioned": true,
+                  "markdown": true
+                },
+                {
+                  "type": "property",
+                  "id": "ba891ba8cbeb",
+                  "properties": [
+                    "alignment"
+                  ],
+                  "fallback": " ",
+                  "display": " ",
+                  "conditioned": true,
+                  "markdown": true
+                },
+                {
+                  "type": "property",
+                  "id": "ebf9883938a8",
+                  "properties": [
+                    "size"
+                  ],
+                  "fallback": " ",
+                  "display": " ",
+                  "conditioned": true,
+                  "markdown": true
+                },
+                {
+                  "type": "property",
+                  "id": "dabaf9e9fb68",
+                  "properties": [
+                    "trait_01"
+                  ],
+                  "fallback": " ",
+                  "display": " ",
+                  "conditioned": true,
+                  "markdown": true
+                },
+                {
+                  "type": "property",
+                  "id": "e81a6aeadbf9",
+                  "properties": [
+                    "trait_02"
+                  ],
+                  "fallback": " ",
+                  "display": " ",
+                  "conditioned": true,
+                  "markdown": true
+                },
+                {
+                  "type": "property",
+                  "id": "fa7919caabbb",
+                  "properties": [
+                    "trait_03"
+                  ],
+                  "fallback": "-",
+                  "conditioned": true,
+                  "display": " ",
+                  "markdown": true
+                },
+                {
+                  "type": "property",
+                  "id": "58c9c8580b68",
+                  "properties": [
+                    "trait_04"
+                  ],
+                  "fallback": "-",
+                  "conditioned": true,
+                  "display": " ",
+                  "markdown": true
+                },
+                {
+                  "type": "property",
+                  "id": "da894a7b8849",
+                  "properties": [
+                    "trait_05"
+                  ],
+                  "fallback": "-",
+                  "display": " ",
+                  "conditioned": true,
+                  "markdown": true
+                },
+                {
+                  "type": "property",
+                  "id": "fb6b4b6bab49",
+                  "properties": [
+                    "trait_06"
+                  ],
+                  "fallback": "-",
+                  "display": " ",
+                  "conditioned": true,
+                  "markdown": true
+                },
+                {
+                  "type": "property",
+                  "id": "480a5bfafb88",
+                  "properties": [
+                    "trait_07"
+                  ],
+                  "fallback": "-",
+                  "display": " ",
+                  "conditioned": true,
+                  "markdown": true
+                }
+              ],
+              "hasRule": true,
+              "conditioned": true
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "id": "5999ea79ca3b",
+          "properties": [],
+          "nested": [
+            {
+              "type": "traits",
+              "id": "9a9af9fbe959",
+              "properties": [
+                "perception"
+              ],
+              "fallback": "-",
+              "heading": " ",
+              "conditioned": true,
+              "dice": true,
+              "markdown": true,
+              "headingProp": true
+            },
+            {
+              "type": "property",
+              "id": "ba28f9384918",
+              "properties": [
+                "languages"
+              ],
+              "fallback": "-",
+              "display": "",
+              "conditioned": true,
+              "markdown": true
+            },
+            {
+              "type": "traits",
+              "id": "a8f8187b89fb",
+              "properties": [
+                "skills"
+              ],
+              "fallback": "-",
+              "markdown": true,
+              "dice": true,
+              "conditioned": true,
+              "heading": " "
+            },
+            {
+              "type": "table",
+              "id": "7a59faa89a99",
+              "properties": [
+                "abilityMods"
+              ],
+              "headers": [
+                "FUE",
+                "DES",
+                "CON",
+                "INT",
+                "SAB",
+                "CAR"
+              ],
+              "calculate": false,
+              "fallback": "-",
+              "conditioned": false
+            }
+          ],
+          "hasRule": true
+        },
+        {
+          "type": "group",
+          "id": "faaa08993a98",
+          "properties": [],
+          "nested": [
+            {
+              "type": "traits",
+              "id": "68ca69891bea",
+              "properties": [
+                "armorclass"
+              ],
+              "fallback": "-",
+              "heading": "",
+              "conditioned": true,
+              "dice": true,
+              "markdown": true,
+              "headingProp": false
+            },
+            {
+              "type": "traits",
+              "id": "9b1998e9a8da",
+              "properties": [
+                "health"
+              ],
+              "fallback": "-",
+              "heading": "",
+              "conditioned": true,
+              "dice": true,
+              "markdown": true
+            },
+            {
+              "type": "property",
+              "id": "0b4809ba0b29",
+              "properties": [
+                "speed"
+              ],
+              "fallback": "-",
+              "display": "VELOCIDAD",
+              "conditioned": true,
+              "markdown": true,
+              "dice": false
+            }
+          ],
+          "hasRule": true
+        },
+        {
+          "type": "group",
+          "id": "cbeabaf93b58",
+          "properties": [],
+          "nested": [
+            {
+              "type": "traits",
+              "id": "882bc9aa0898",
+              "properties": [
+                "attacks"
+              ],
+              "fallback": "-",
+              "conditioned": true,
+              "dice": true,
+              "markdown": true,
+              "headingProp": false,
+              "heading": "Ataques"
+            }
+          ],
+          "hasRule": true,
+          "conditioned": true
+        },
+        {
+          "type": "group",
+          "id": "28c9f9dbf818",
+          "properties": [],
+          "nested": [
+            {
+              "type": "traits",
+              "id": "6919b8996939",
+              "properties": [
+                "spellcasting"
+              ],
+              "fallback": "-",
+              "heading": " Conjuros",
+              "markdown": true,
+              "dice": true,
+              "conditioned": true
+            }
+          ],
+          "hasRule": true,
+          "conditioned": true
+        },
+        {
+          "type": "group",
+          "id": "e9e8ea6a0a48",
+          "properties": [],
+          "nested": [
+            {
+              "type": "traits",
+              "id": "ca2bf968987b",
+              "properties": [
+                "abilities_mid"
+              ],
+              "fallback": "-",
+              "heading": "Acciones",
+              "conditioned": true,
+              "dice": true,
+              "markdown": true,
+              "hasRule": false
+            }
+          ],
+          "hasRule": true,
+          "conditioned": true
+        },
+        {
+          "type": "group",
+          "id": "ab9ad9897a6a",
+          "properties": [],
+          "nested": [
+            {
+              "type": "traits",
+              "id": "e96ba9d8a80a",
+              "properties": [
+                "abilities_top"
+              ],
+              "fallback": "-",
+              "conditioned": true,
+              "dice": true,
+              "markdown": true,
+              "heading": "  ",
+              "hasRule": false
+            }
+          ],
+          "hasRule": true,
+          "conditioned": true
+        },
+        {
+          "type": "inline",
+          "id": "f829ebd998ba",
+          "properties": [],
+          "nested": [
+            {
+              "type": "image",
+              "id": "1bba89582b29",
+              "properties": [
+                "token"
+              ],
+              "fallback": "",
+              "conditioned": true,
+              "hasRule": true
+            }
+          ]
+        }
+      ],
+      "name": "Basic Pathfinder 2e Layout",
+      "id": "d8b9991a4bbb"
+    },
+    {
+      "blocks": [
+        {
+          "type": "inline",
+          "id": "e9b8483aeafa",
+          "properties": [],
+          "nested": [
+            {
+              "type": "property",
+              "id": "2b596a6919fb",
+              "properties": [
+                "name"
+              ],
+              "fallback": "-",
+              "markdown": true,
+              "dice": false,
+              "conditioned": true,
+              "display": " ",
+              "doNotAddClass": false
+            },
+            {
+              "type": "property",
+              "id": "98389a48f808",
+              "properties": [
+                "level"
+              ],
+              "fallback": "-",
+              "display": " ",
+              "conditioned": true,
+              "markdown": true,
+              "dice": false,
+              "doNotAddClass": true
+            }
+          ],
+          "hasRule": true
+        },
+        {
+          "type": "group",
+          "id": "4b3a6809a938",
+          "properties": [],
+          "nested": [
+            {
+              "type": "inline",
+              "id": "289a4b787968",
+              "properties": [],
+              "nested": [
+                {
+                  "type": "property",
+                  "id": "694a3888b859",
+                  "properties": [
+                    "rare_01"
+                  ],
+                  "fallback": "-",
+                  "conditioned": true,
+                  "markdown": true
+                },
+                {
+                  "type": "property",
+                  "id": "590a88988ae8",
+                  "properties": [
+                    "rare_02"
+                  ],
+                  "fallback": "-",
+                  "conditioned": true,
+                  "markdown": true
+                },
+                {
+                  "type": "property",
+                  "id": "9a9be808699a",
+                  "properties": [
+                    "rare_03"
+                  ],
+                  "fallback": "-",
+                  "conditioned": true,
+                  "markdown": true
+                },
+                {
+                  "type": "property",
+                  "id": "2988db1a685a",
+                  "properties": [
+                    "rare_04"
+                  ],
+                  "fallback": "-",
+                  "conditioned": true,
+                  "markdown": true
+                },
+                {
+                  "type": "property",
+                  "id": "ba891ba8cbeb",
+                  "properties": [
+                    "alignment"
+                  ],
+                  "fallback": " ",
+                  "display": " ",
+                  "conditioned": true,
+                  "markdown": true
+                },
+                {
+                  "type": "property",
+                  "id": "ebf9883938a8",
+                  "properties": [
+                    "size"
+                  ],
+                  "fallback": " ",
+                  "display": " ",
+                  "conditioned": true,
+                  "markdown": true
+                },
+                {
+                  "type": "property",
+                  "id": "dabaf9e9fb68",
+                  "properties": [
+                    "trait_01"
+                  ],
+                  "fallback": " ",
+                  "display": " ",
+                  "conditioned": true,
+                  "markdown": true
+                },
+                {
+                  "type": "property",
+                  "id": "e81a6aeadbf9",
+                  "properties": [
+                    "trait_02"
+                  ],
+                  "fallback": " ",
+                  "display": " ",
+                  "conditioned": true,
+                  "markdown": true
+                },
+                {
+                  "type": "property",
+                  "id": "fa7919caabbb",
+                  "properties": [
+                    "trait_03"
+                  ],
+                  "fallback": "-",
+                  "conditioned": true,
+                  "display": " ",
+                  "markdown": true
+                },
+                {
+                  "type": "property",
+                  "id": "58c9c8580b68",
+                  "properties": [
+                    "trait_04"
+                  ],
+                  "fallback": "-",
+                  "conditioned": true,
+                  "display": " ",
+                  "markdown": true
+                },
+                {
+                  "type": "property",
+                  "id": "da894a7b8849",
+                  "properties": [
+                    "trait_05"
+                  ],
+                  "fallback": "-",
+                  "display": " ",
+                  "conditioned": true,
+                  "markdown": true
+                },
+                {
+                  "type": "property",
+                  "id": "fb6b4b6bab49",
+                  "properties": [
+                    "trait_06"
+                  ],
+                  "fallback": "-",
+                  "display": " ",
+                  "conditioned": true,
+                  "markdown": true
+                },
+                {
+                  "type": "property",
+                  "id": "480a5bfafb88",
+                  "properties": [
+                    "trait_07"
+                  ],
+                  "fallback": "-",
+                  "display": " ",
+                  "conditioned": true,
+                  "markdown": true
+                }
+              ],
+              "hasRule": true,
+              "conditioned": true
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "id": "5999ea79ca3b",
+          "properties": [],
+          "nested": [
+            {
+              "type": "traits",
+              "id": "9a9af9fbe959",
+              "properties": [
+                "perception"
+              ],
+              "fallback": "-",
+              "heading": " ",
+              "conditioned": true,
+              "dice": true,
+              "markdown": true,
+              "headingProp": true
+            },
+            {
+              "type": "property",
+              "id": "ba28f9384918",
+              "properties": [
+                "languages"
+              ],
+              "fallback": "-",
+              "display": "Language",
+              "conditioned": true,
+              "markdown": true
+            },
+            {
+              "type": "traits",
+              "id": "a8f8187b89fb",
+              "properties": [
+                "skills"
+              ],
+              "fallback": "-",
+              "markdown": true,
+              "dice": true,
+              "conditioned": true,
+              "heading": " "
+            },
+            {
+              "type": "table",
+              "id": "b82b0a1a9969",
+              "properties": [
+                "abilityMods"
+              ],
+              "headers": [
+                "Str",
+                "Dex",
+                "Con",
+                "Int",
+                "Wis",
+                "Cha"
+              ],
+              "calculate": false,
+              "fallback": "-",
+              "conditioned": true,
+              "dice": true
+            },
+            {
+              "type": "traits",
+              "id": "e96ba9d8a80a",
+              "properties": [
+                "abilities_top"
+              ],
+              "fallback": "-",
+              "conditioned": true,
+              "dice": true,
+              "markdown": true,
+              "heading": "  ",
+              "hasRule": false
+            }
+          ],
+          "hasRule": true
+        },
+        {
+          "type": "group",
+          "id": "faaa08993a98",
+          "properties": [],
+          "nested": [
+            {
+              "type": "traits",
+              "id": "68ca69891bea",
+              "properties": [
+                "armorclass"
+              ],
+              "fallback": "-",
+              "heading": "",
+              "conditioned": true,
+              "dice": true,
+              "markdown": true
+            },
+            {
+              "type": "traits",
+              "id": "9b1998e9a8da",
+              "properties": [
+                "health"
+              ],
+              "fallback": "-",
+              "heading": "",
+              "conditioned": true,
+              "dice": true,
+              "markdown": true
+            },
+            {
+              "type": "traits",
+              "id": "ca2bf968987b",
+              "properties": [
+                "abilities_mid"
+              ],
+              "fallback": "-",
+              "heading": "",
+              "conditioned": true,
+              "dice": true,
+              "markdown": true,
+              "hasRule": false
+            }
+          ],
+          "hasRule": true
+        },
+        {
+          "type": "group",
+          "id": "cbeabaf93b58",
+          "properties": [],
+          "nested": [
+            {
+              "type": "property",
+              "id": "0b4809ba0b29",
+              "properties": [
+                "speed"
+              ],
+              "fallback": "-",
+              "display": "Speed",
+              "conditioned": true,
+              "markdown": true,
+              "dice": false
+            },
+            {
+              "type": "traits",
+              "id": "882bc9aa0898",
+              "properties": [
+                "attacks"
+              ],
+              "fallback": "-",
+              "conditioned": true,
+              "dice": true,
+              "markdown": true,
+              "headingProp": false,
+              "heading": ""
+            },
+            {
+              "type": "traits",
+              "id": "6919b8996939",
+              "properties": [
+                "spellcasting"
+              ],
+              "fallback": "-",
+              "heading": " ",
+              "markdown": true,
+              "dice": true,
+              "conditioned": true
+            },
+            {
+              "type": "traits",
+              "id": "aacb399a3b58",
+              "properties": [
+                "abilities_bot"
+              ],
+              "fallback": "-",
+              "conditioned": true,
+              "dice": true,
+              "markdown": true,
+              "hasRule": false
+            }
+          ],
+          "hasRule": true
+        },
+        {
+          "type": "text",
+          "id": "1b195a894b58",
+          "properties": [
+            "token"
+          ],
+          "text": null,
+          "fallback": "",
+          "heading": "Show to Players",
+          "conditioned": true,
+          "markdown": true
+        },
+        {
+          "type": "image",
+          "id": "1bba89582b29",
+          "properties": [
+            "token"
+          ],
+          "fallback": "",
+          "conditioned": true,
+          "hasRule": true
+        }
+      ],
+      "name": "Basic Pathfinder 2e Layout Backup",
+      "id": "288859f98999"
+    },
+    {
+      "blocks": [
+        {
+          "type": "inline",
+          "id": "e9b8483aeafa",
+          "properties": [],
+          "nested": [
+            {
+              "type": "property",
+              "id": "2b596a6919fb",
+              "properties": [
+                "name"
+              ],
+              "fallback": "-",
+              "markdown": true,
+              "dice": false,
+              "conditioned": true,
+              "display": " ",
+              "doNotAddClass": false
+            },
+            {
+              "type": "property",
+              "id": "98389a48f808",
+              "properties": [
+                "level"
+              ],
+              "fallback": "-",
+              "display": " ",
+              "conditioned": true,
+              "markdown": true,
+              "dice": false,
+              "doNotAddClass": true
+            },
+            {
+              "type": "action",
+              "id": "eb18fbf98a1b",
+              "icon": "sword",
+              "callback": "try { InitiativeTracker.newEncounter({roll: true, creatures: [monster]}); } catch(e) {}"
+            },
+            {
+              "type": "action",
+              "id": "fa0ab8083bea",
+              "icon": "shield",
+              "callback": "try { InitiativeTracker.addCreatures([monster]); } catch(e) {}"
+            }
+          ],
+          "hasRule": true
+        },
+        {
+          "type": "group",
+          "id": "4b3a6809a938",
+          "properties": [],
+          "nested": [
+            {
+              "type": "inline",
+              "id": "289a4b787968",
+              "properties": [],
+              "nested": [
+                {
+                  "type": "property",
+                  "id": "694a3888b859",
+                  "properties": [
+                    "rare_01"
+                  ],
+                  "fallback": "-",
+                  "conditioned": true,
+                  "markdown": true
+                },
+                {
+                  "type": "property",
+                  "id": "590a88988ae8",
+                  "properties": [
+                    "rare_02"
+                  ],
+                  "fallback": "-",
+                  "conditioned": true,
+                  "markdown": true
+                },
+                {
+                  "type": "property",
+                  "id": "9a9be808699a",
+                  "properties": [
+                    "rare_03"
+                  ],
+                  "fallback": "-",
+                  "conditioned": true,
+                  "markdown": true
+                },
+                {
+                  "type": "property",
+                  "id": "2988db1a685a",
+                  "properties": [
+                    "rare_04"
+                  ],
+                  "fallback": "-",
+                  "conditioned": true,
+                  "markdown": true
+                },
+                {
+                  "type": "property",
+                  "id": "ba891ba8cbeb",
+                  "properties": [
+                    "alignment"
+                  ],
+                  "fallback": " ",
+                  "display": " ",
+                  "conditioned": true,
+                  "markdown": true
+                },
+                {
+                  "type": "property",
+                  "id": "ebf9883938a8",
+                  "properties": [
+                    "size"
+                  ],
+                  "fallback": " ",
+                  "display": " ",
+                  "conditioned": true,
+                  "markdown": true
+                },
+                {
+                  "type": "property",
+                  "id": "dabaf9e9fb68",
+                  "properties": [
+                    "trait_01"
+                  ],
+                  "fallback": " ",
+                  "display": " ",
+                  "conditioned": true,
+                  "markdown": true
+                },
+                {
+                  "type": "property",
+                  "id": "e81a6aeadbf9",
+                  "properties": [
+                    "trait_02"
+                  ],
+                  "fallback": " ",
+                  "display": " ",
+                  "conditioned": true,
+                  "markdown": true
+                },
+                {
+                  "type": "property",
+                  "id": "fa7919caabbb",
+                  "properties": [
+                    "trait_03"
+                  ],
+                  "fallback": "-",
+                  "conditioned": true,
+                  "display": " ",
+                  "markdown": true
+                },
+                {
+                  "type": "property",
+                  "id": "58c9c8580b68",
+                  "properties": [
+                    "trait_04"
+                  ],
+                  "fallback": "-",
+                  "conditioned": true,
+                  "display": " ",
+                  "markdown": true
+                },
+                {
+                  "type": "property",
+                  "id": "da894a7b8849",
+                  "properties": [
+                    "trait_05"
+                  ],
+                  "fallback": "-",
+                  "display": " ",
+                  "conditioned": true,
+                  "markdown": true
+                },
+                {
+                  "type": "property",
+                  "id": "fb6b4b6bab49",
+                  "properties": [
+                    "trait_06"
+                  ],
+                  "fallback": "-",
+                  "display": " ",
+                  "conditioned": true,
+                  "markdown": true
+                },
+                {
+                  "type": "property",
+                  "id": "480a5bfafb88",
+                  "properties": [
+                    "trait_07"
+                  ],
+                  "fallback": "-",
+                  "display": " ",
+                  "conditioned": true,
+                  "markdown": true
+                }
+              ],
+              "hasRule": true,
+              "conditioned": true
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "id": "5999ea79ca3b",
+          "properties": [],
+          "nested": [
+            {
+              "type": "traits",
+              "id": "9a9af9fbe959",
+              "properties": [
+                "perception"
+              ],
+              "fallback": "-",
+              "heading": " ",
+              "conditioned": true,
+              "dice": true,
+              "markdown": true,
+              "headingProp": true
+            },
+            {
+              "type": "property",
+              "id": "ba28f9384918",
+              "properties": [
+                "languages"
+              ],
+              "fallback": "-",
+              "display": "",
+              "conditioned": true,
+              "markdown": true
+            },
+            {
+              "type": "traits",
+              "id": "a8f8187b89fb",
+              "properties": [
+                "skills"
+              ],
+              "fallback": "-",
+              "markdown": true,
+              "dice": true,
+              "conditioned": true,
+              "heading": " "
+            },
+            {
+              "type": "table",
+              "id": "7a59faa89a99",
+              "properties": [
+                "abilityMods"
+              ],
+              "headers": [
+                "FUE",
+                "DES",
+                "CON",
+                "INT",
+                "SAB",
+                "CAR"
+              ],
+              "calculate": false,
+              "fallback": "-",
+              "conditioned": false
+            },
+            {
+              "type": "traits",
+              "id": "e96ba9d8a80a",
+              "properties": [
+                "abilities_top"
+              ],
+              "fallback": "-",
+              "conditioned": true,
+              "dice": true,
+              "markdown": true,
+              "heading": "  ",
+              "hasRule": false
+            }
+          ],
+          "hasRule": true
+        },
+        {
+          "type": "group",
+          "id": "faaa08993a98",
+          "properties": [],
+          "nested": [
+            {
+              "type": "traits",
+              "id": "68ca69891bea",
+              "properties": [
+                "armorclass"
+              ],
+              "fallback": "-",
+              "heading": "",
+              "conditioned": true,
+              "dice": true,
+              "markdown": true,
+              "headingProp": false
+            },
+            {
+              "type": "traits",
+              "id": "9b1998e9a8da",
+              "properties": [
+                "health"
+              ],
+              "fallback": "-",
+              "heading": "",
+              "conditioned": true,
+              "dice": true,
+              "markdown": true
+            },
+            {
+              "type": "traits",
+              "id": "ca2bf968987b",
+              "properties": [
+                "abilities_mid"
+              ],
+              "fallback": "-",
+              "heading": "",
+              "conditioned": true,
+              "dice": true,
+              "markdown": true,
+              "hasRule": false
+            }
+          ],
+          "hasRule": true
+        },
+        {
+          "type": "group",
+          "id": "cbeabaf93b58",
+          "properties": [],
+          "nested": [
+            {
+              "type": "property",
+              "id": "0b4809ba0b29",
+              "properties": [
+                "speed"
+              ],
+              "fallback": "-",
+              "display": "Velocidad",
+              "conditioned": true,
+              "markdown": true,
+              "dice": false
+            },
+            {
+              "type": "traits",
+              "id": "882bc9aa0898",
+              "properties": [
+                "attacks"
+              ],
+              "fallback": "-",
+              "conditioned": true,
+              "dice": true,
+              "markdown": true,
+              "headingProp": false,
+              "heading": ""
+            },
+            {
+              "type": "traits",
+              "id": "6919b8996939",
+              "properties": [
+                "spellcasting"
+              ],
+              "fallback": "-",
+              "heading": " ",
+              "markdown": true,
+              "dice": true,
+              "conditioned": true
+            },
+            {
+              "type": "traits",
+              "id": "aacb399a3b58",
+              "properties": [
+                "abilities_bot"
+              ],
+              "fallback": "-",
+              "conditioned": true,
+              "dice": true,
+              "markdown": true,
+              "hasRule": false
+            }
+          ],
+          "hasRule": true
+        },
+        {
+          "type": "text",
+          "id": "1b195a894b58",
+          "properties": [
+            "token"
+          ],
+          "text": null,
+          "fallback": "",
+          "heading": "Show to Players",
+          "conditioned": true,
+          "markdown": true
+        },
+        {
+          "type": "image",
+          "id": "1bba89582b29",
+          "properties": [
+            "token"
+          ],
+          "fallback": "",
+          "conditioned": true,
+          "hasRule": true
+        }
+      ],
+      "name": "Basic Pathfinder 2e Heroes",
+      "id": "a9bb6888c988"
+    }
+  ],
+  "default": "d8b9991a4bbb",
+  "useDice": true,
+  "renderDice": false,
+  "export": true,
+  "showAdvanced": true,
+  "version": {
+    "major": 4,
+    "minor": 10,
+    "patch": 3
+  },
+  "paths": [
+    "3-Manual del Jugador/Bestiario/Monstruos Remaster",
+    "3-Manual del Jugador/Bestiario/NPCs"
+  ],
+  "autoParse": true,
+  "disableSRD": true,
+  "tryToRenderLinks": true,
+  "debug": false,
+  "notifiedOfFantasy": false,
+  "hideConditionHelp": false,
+  "alwaysImport": false,
+  "defaultLayoutsIntegrated": true,
+  "atomicWrite": true
+}

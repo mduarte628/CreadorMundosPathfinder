@@ -1,0 +1,1 @@
+Te han dado una orden, te han dominado mágicamente o por lo demás han subvertido tu voluntad. Tu controlador dicta cómo actúas y puede hacer que uses cualquiera de sus acciones, incluyendo ataques, reacciones o incluso Retrasar. Por lo general, el controlador no tiene que gastar acciones propias cuando te controla.

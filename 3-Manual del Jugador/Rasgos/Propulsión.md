@@ -1,0 +1,1 @@
+Sumas la mitad de tu modificador por Fuerza (si es positivo) a las tiradas de daño con una arma a distancia propulsiva. Si tienes un modificador por Fuerza negativo, en su lugar sumas tu modificador por Fuerza completo.

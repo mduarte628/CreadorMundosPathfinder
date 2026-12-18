@@ -1,0 +1,761 @@
+/* =========================================================================
+   PF2e Hero Sheet — Ficha moderna de personaje jugador
+   Aplica únicamente a notas con `cssclasses: [pf2e-hero]`
+   NO modifica statblocks de Bestiario ni otras fichas existentes.
+   ========================================================================= */
+
+.pf2e-hero .metadata-container,
+.pf2e-hero .inline-title {
+  display: none !important;
+}
+
+.pf2e-hero {
+  --pf2h-surface: var(--background-secondary);
+  --pf2h-surface-alt: var(--background-primary-alt, var(--background-secondary));
+  --pf2h-border: var(--background-modifier-border);
+  --pf2h-radius: 10px;
+}
+
+/* Evita scrollbars fantasma en callouts con íconos pf2: */
+.pf2e-hero .callout[data-callout^="pf2h-"],
+.pf2e-hero .callout[data-callout^="pf2h-"] .callout-content {
+  overflow: visible !important;
+}
+
+/* ---------- 1. Hero Banner (Retrato + Nombre + Rasgos + Nivel/Tradición) ---------- */
+.pf2e-hero .callout[data-callout="pf2h-banner"] {
+  background: linear-gradient(
+    135deg,
+    color-mix(in srgb, var(--background-secondary) 88%, #805ad5 12%),
+    var(--background-secondary)
+  ) !important;
+  border: 1px solid var(--pf2h-border) !important;
+  border-bottom: 2px solid #9f7aea !important;
+  border-radius: var(--pf2h-radius) !important;
+  padding: 16px 20px !important;
+  margin: 4px 0 14px 0 !important;
+  box-shadow: none !important;
+}
+
+.pf2e-hero .callout[data-callout="pf2h-banner"] .callout-title {
+  display: none !important;
+}
+
+.pf2e-hero .callout[data-callout="pf2h-banner"] .callout-content {
+  padding: 0 !important;
+  margin: 0 !important;
+  background: transparent !important;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.pf2e-hero .callout[data-callout="pf2h-banner"] .callout-content > p {
+  margin: 0 !important;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  width: 100%;
+}
+
+/* Retrato circular/redondeado */
+.pf2e-hero .callout[data-callout="pf2h-banner"] .internal-embed.image-embed {
+  display: inline-block;
+  margin: 0 !important;
+  line-height: 0;
+  flex-shrink: 0;
+}
+
+.pf2e-hero .callout[data-callout="pf2h-banner"] img {
+  width: 82px !important;
+  height: 82px !important;
+  object-fit: cover;
+  border-radius: 12px;
+  border: 2px solid rgba(159, 122, 234, 0.55);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+  display: block;
+}
+
+.pf2h-identity {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  flex: 1 1 220px;
+}
+
+.pf2h-name-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.pf2h-name {
+  font-family: 'Oswald-Regular', var(--font-interface), sans-serif;
+  font-size: 1.85rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--text-normal);
+  line-height: 1.1;
+}
+
+.pf2h-sub {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+.pf2h-sub strong {
+  color: var(--text-normal);
+}
+
+.pf2h-banner-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 6px;
+  margin-left: auto;
+}
+
+.pf2h-level-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 14px;
+  border-radius: 999px;
+  font-size: 0.86rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  background: rgba(66, 153, 225, 0.22);
+  color: #2b6cb0;
+  border: 1px solid rgba(66, 153, 225, 0.48);
+}
+.theme-dark .pf2h-level-badge { color: #63b3ed; }
+
+.pf2h-trad-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 10px;
+  border-radius: 999px;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  border: 1px solid transparent;
+}
+.pf2h-trad-ocultista { background: rgba(128, 90, 213, 0.22); color: #553c9a; border-color: rgba(128, 90, 213, 0.45); }
+.theme-dark .pf2h-trad-ocultista { color: #d6bcfa; }
+.pf2h-trad-arcana { background: rgba(49, 130, 206, 0.20); color: #2b6cb0; border-color: rgba(49, 130, 206, 0.42); }
+.theme-dark .pf2h-trad-arcana { color: #63b3ed; }
+.pf2h-trad-divina { background: rgba(214, 158, 46, 0.22); color: #975a16; border-color: rgba(214, 158, 46, 0.45); }
+.theme-dark .pf2h-trad-divina { color: #f6e05e; }
+.pf2h-trad-primigenia { background: rgba(56, 161, 105, 0.20); color: #276749; border-color: rgba(56, 161, 105, 0.42); }
+.theme-dark .pf2h-trad-primigenia { color: #68d391; }
+
+/* Barra de rasgos del personaje */
+.pf2e-hero .callout[data-callout="pf2h-traits"] {
+  background: var(--pf2h-surface) !important;
+  border: 1px solid var(--pf2h-border) !important;
+  border-radius: 8px !important;
+  padding: 8px 14px !important;
+  margin: -6px 0 14px 0 !important;
+  box-shadow: none !important;
+}
+.pf2e-hero .callout[data-callout="pf2h-traits"] .callout-title { display: none !important; }
+.pf2e-hero .callout[data-callout="pf2h-traits"] .callout-content { padding: 0 !important; margin: 0 !important; background: transparent !important; }
+.pf2e-hero .callout[data-callout="pf2h-traits"] .callout-content > p {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 0 !important;
+}
+
+.pf2e-hero .callout[data-callout="pf2h-traits"] a.internal-link {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  text-decoration: none !important;
+  background: #5c1616 !important;
+  color: #f7ead9 !important;
+  border: 1px solid #c5a059 !important;
+  line-height: 1.35;
+}
+.pf2e-hero .callout[data-callout="pf2h-traits"] a.internal-link[data-href="Pequeño" i],
+.pf2e-hero .callout[data-callout="pf2h-traits"] a.internal-link[data-href="Mediano" i]:first-child {
+  background: #2f6b4f !important;
+}
+
+.pf2h-lang-chip {
+  margin-left: auto;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+.pf2h-lang-chip strong {
+  color: var(--text-normal);
+}
+
+/* ---------- 2. Barra de Vitales de Combate (5 tarjetas) ---------- */
+.pf2h-vitals {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(145px, 1fr));
+  gap: 10px;
+  margin: 0 0 14px 0;
+}
+
+.pf2h-vital {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 12px 10px;
+  border-radius: var(--pf2h-radius);
+  background: var(--pf2h-surface);
+  border: 1px solid var(--pf2h-border);
+  border-top: 3px solid var(--pf2h-border);
+  gap: 2px;
+}
+
+.pf2h-vital-ac { border-top-color: #4299e1; }
+.pf2h-vital-hp { border-top-color: #e53e3e; }
+.pf2h-vital-perc { border-top-color: #d69e2e; }
+.pf2h-vital-spd { border-top-color: #38a169; }
+.pf2h-vital-spell { border-top-color: #9f7aea; }
+
+.pf2h-vital-label {
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-muted);
+}
+
+.pf2h-vital-val {
+  font-family: 'Oswald-Regular', var(--font-interface), sans-serif;
+  font-size: 1.55rem;
+  font-weight: 700;
+  color: var(--text-normal);
+  line-height: 1.15;
+}
+
+.pf2h-vital-sub {
+  font-size: 0.74rem;
+  color: var(--text-muted);
+}
+
+/* ---------- 3. Salvaciones + Atributos lado a lado ---------- */
+.pf2h-stats-row {
+  display: grid;
+  grid-template-columns: minmax(230px, 1fr) minmax(300px, 1.5fr);
+  gap: 12px;
+  margin: 0 0 16px 0;
+}
+
+@media (max-width: 720px) {
+  .pf2h-stats-row {
+    grid-template-columns: 1fr;
+  }
+}
+
+.pf2h-panel {
+  background: var(--pf2h-surface);
+  border: 1px solid var(--pf2h-border);
+  border-radius: var(--pf2h-radius);
+  padding: 12px 14px;
+}
+
+.pf2h-panel-title {
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: var(--text-muted);
+  margin-bottom: 10px;
+}
+
+.pf2h-saves-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+.pf2h-save-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 8px 6px;
+  border-radius: 8px;
+  background: var(--background-primary);
+  border: 1px solid var(--pf2h-border);
+}
+
+.pf2h-save-box.is-best {
+  border-color: rgba(66, 153, 225, 0.55);
+  background: color-mix(in srgb, var(--background-primary) 90%, #4299e1 10%);
+}
+
+.pf2h-save-name {
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.pf2h-save-val {
+  font-family: 'Oswald-Regular', var(--font-interface), sans-serif;
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--text-normal);
+}
+
+.pf2h-attrs-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 6px;
+}
+
+.pf2h-attr-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 8px 4px;
+  border-radius: 8px;
+  background: var(--background-primary);
+  border: 1px solid var(--pf2h-border);
+}
+
+.pf2h-attr-box.is-key {
+  border-color: rgba(159, 122, 234, 0.60);
+  background: color-mix(in srgb, var(--background-primary) 88%, #9f7aea 12%);
+}
+
+.pf2h-attr-name {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  color: var(--text-muted);
+}
+
+.pf2h-attr-val {
+  font-family: 'Oswald-Regular', var(--font-interface), sans-serif;
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--text-normal);
+}
+
+.pf2h-attr-val.is-neg {
+  color: #fc8181;
+}
+.theme-light .pf2h-attr-val.is-neg {
+  color: #c53030;
+}
+
+/* ---------- 4. Secciones con Callout estilizado ---------- */
+.pf2e-hero .callout[data-callout="pf2h-section"] {
+  background: var(--pf2h-surface) !important;
+  border: 1px solid var(--pf2h-border) !important;
+  border-left: 4px solid #4299e1 !important;
+  border-radius: var(--pf2h-radius) !important;
+  padding: 12px 16px !important;
+  margin: 0 0 14px 0 !important;
+  box-shadow: none !important;
+}
+
+.pf2e-hero .callout[data-callout="pf2h-section"][data-callout-metadata="combat"] { border-left-color: #e53e3e !important; }
+.pf2e-hero .callout[data-callout="pf2h-section"][data-callout-metadata="spells"] { border-left-color: #9f7aea !important; }
+.pf2e-hero .callout[data-callout="pf2h-section"][data-callout-metadata="skills"] { border-left-color: #38a169 !important; }
+.pf2e-hero .callout[data-callout="pf2h-section"][data-callout-metadata="feats"] { border-left-color: #d69e2e !important; }
+.pf2e-hero .callout[data-callout="pf2h-section"][data-callout-metadata="inv"] { border-left-color: #ed8936 !important; }
+.pf2e-hero .callout[data-callout="pf2h-section"][data-callout-metadata="notes"] { border-left-color: #718096 !important; }
+.pf2e-hero .callout[data-callout="pf2h-section"][data-callout-metadata="gm"] {
+  border-left-color: #e53e3e !important;
+  background: color-mix(in srgb, var(--pf2h-surface) 93%, #e53e3e 7%) !important;
+}
+
+.pf2e-hero .callout[data-callout="pf2h-section"] .callout-icon {
+  display: none !important;
+}
+
+.pf2e-hero .callout[data-callout="pf2h-section"] .callout-title {
+  padding: 0 0 8px 0 !important;
+  margin: 0 0 10px 0 !important;
+  border-bottom: 1px solid var(--pf2h-border);
+  background: transparent !important;
+  font-family: 'Oswald-Regular', var(--font-interface), sans-serif;
+  font-size: 1.12rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--text-normal) !important;
+}
+
+.pf2e-hero .callout[data-callout="pf2h-section"] .callout-title-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.pf2e-hero .callout[data-callout="pf2h-section"] .callout-content {
+  padding: 0 !important;
+  margin: 0 !important;
+  background: transparent !important;
+}
+
+/* Sub-títulos dentro de secciones */
+.pf2e-hero .callout[data-callout="pf2h-section"] h4 {
+  font-family: var(--font-interface);
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-muted);
+  margin: 12px 0 6px 0 !important;
+  padding: 0 !important;
+  border: none !important;
+  background: transparent !important;
+}
+
+.pf2e-hero .callout[data-callout="pf2h-section"] h4:first-child {
+  margin-top: 2px !important;
+}
+
+/* ---------- 5. Tarjetas de Golpes y Acciones ---------- */
+.pf2h-strike-list {
+  list-style: none !important;
+  padding: 0 !important;
+  margin: 0 0 10px 0 !important;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.pf2e-hero .callout[data-callout="pf2h-section"][data-callout-metadata="combat"] ul {
+  list-style: none !important;
+  padding: 0 !important;
+  margin: 0 0 6px 0 !important;
+}
+
+.pf2e-hero .callout[data-callout="pf2h-section"][data-callout-metadata="combat"] li {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 7px 10px;
+  margin: 0 0 6px 0 !important;
+  border-radius: 7px;
+  background: var(--background-primary);
+  border: 1px solid var(--pf2h-border);
+  font-size: 0.92rem;
+}
+
+.pf2e-hero .callout[data-callout="pf2h-section"][data-callout-metadata="combat"] li::before {
+  display: none !important;
+}
+
+.pf2h-atk-pill {
+  display: inline-block;
+  padding: 1px 8px;
+  border-radius: 5px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  background: rgba(229, 62, 62, 0.18);
+  color: #9b2c2c;
+  border: 1px solid rgba(229, 62, 62, 0.42);
+}
+.theme-dark .pf2h-atk-pill { color: #fc8181; }
+
+.pf2h-dmg-pill {
+  display: inline-block;
+  padding: 1px 8px;
+  border-radius: 5px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  background: rgba(237, 137, 54, 0.18);
+  color: #c05621;
+  border: 1px solid rgba(237, 137, 54, 0.40);
+}
+.theme-dark .pf2h-dmg-pill { color: #f6ad55; }
+
+.pf2h-trait-mini {
+  font-size: 0.74rem;
+  color: var(--text-muted);
+  font-style: italic;
+}
+
+/* ---------- 6. Sección de Conjuros (paleta idéntica a tablaConjuros) ---------- */
+.pf2h-spell-group-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 2px 10px;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  border: 1px solid transparent;
+}
+
+.pf2h-sg-truco { background: rgba(56, 161, 105, 0.18); color: #276749; border-color: rgba(56, 161, 105, 0.42); }
+.theme-dark .pf2h-sg-truco { color: #68d391; }
+
+.pf2h-sg-foco { background: rgba(159, 122, 234, 0.18); color: #553c9a; border-color: rgba(159, 122, 234, 0.42); }
+.theme-dark .pf2h-sg-foco { color: #d6bcfa; }
+
+.pf2h-sg-conjuro { background: rgba(66, 153, 225, 0.18); color: #2b6cb0; border-color: rgba(66, 153, 225, 0.42); }
+.theme-dark .pf2h-sg-conjuro { color: #63b3ed; }
+
+.pf2e-hero .callout[data-callout="pf2h-section"][data-callout-metadata="spells"] ul {
+  list-style: none !important;
+  padding: 0 !important;
+  margin: 4px 0 12px 0 !important;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.pf2e-hero .callout[data-callout="pf2h-section"][data-callout-metadata="spells"] li {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 6px 10px;
+  margin: 0 !important;
+  border-radius: 7px;
+  background: var(--background-primary);
+  border: 1px solid var(--pf2h-border);
+  font-size: 0.9rem;
+  line-height: 1.35;
+}
+
+.pf2e-hero .callout[data-callout="pf2h-section"][data-callout-metadata="spells"] li::before {
+  display: none !important;
+}
+
+.pf2e-hero .callout[data-callout="pf2h-section"][data-callout-metadata="spells"] li.task-list-item {
+  padding-inline-start: 10px !important;
+  text-indent: 0 !important;
+}
+
+.pf2e-hero .callout[data-callout="pf2h-section"][data-callout-metadata="spells"] input.task-list-item-checkbox {
+  margin: 0 2px 0 0 !important;
+  position: static !important;
+  flex-shrink: 0;
+}
+
+.pf2e-hero .callout[data-callout="pf2h-section"][data-callout-metadata="spells"] a.internal-link {
+  font-weight: 700;
+  text-decoration: none !important;
+}
+.pf2e-hero .callout[data-callout="pf2h-section"][data-callout-metadata="spells"] a.internal-link:hover {
+  text-decoration: underline !important;
+}
+
+.pf2h-spell-meta {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  margin-left: 2px;
+}
+
+.pf2h-spell-meta::before {
+  content: "—";
+  margin-right: 6px;
+  opacity: 0.55;
+}
+
+/* ---------- 7. Grilla Compacta de Habilidades (4 columnas fijas A-Z) ---------- */
+.pf2h-skills-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(175px, 1fr));
+  gap: 6px;
+}
+
+@media (max-width: 900px) {
+  .pf2h-skills-grid {
+    grid-template-columns: repeat(2, minmax(160px, 1fr));
+  }
+}
+
+@media (max-width: 520px) {
+  .pf2h-skills-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.pf2h-skill {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  padding: 6px 10px;
+  border-radius: 7px;
+  background: var(--background-primary);
+  border: 1px solid var(--pf2h-border);
+  font-size: 0.86rem;
+}
+
+.pf2h-skill-name {
+  font-weight: 500;
+  color: var(--text-normal);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.pf2h-skill-right {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.pf2h-prof {
+  display: inline-block;
+  padding: 1px 5px;
+  border-radius: 4px;
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  border: 1px solid transparent;
+}
+
+.pf2h-prof-ne {
+  background: rgba(160, 174, 192, 0.12);
+  color: var(--text-muted);
+  border-color: var(--pf2h-border);
+}
+
+.pf2h-prof-en {
+  background: rgba(56, 161, 105, 0.20);
+  color: #276749;
+  border-color: rgba(56, 161, 105, 0.42);
+}
+.theme-dark .pf2h-prof-en { color: #68d391; }
+
+.pf2h-prof-ex {
+  background: rgba(159, 122, 234, 0.22);
+  color: #553c9a;
+  border-color: rgba(159, 122, 234, 0.45);
+}
+.theme-dark .pf2h-prof-ex { color: #d6bcfa; }
+
+.pf2h-prof-ma {
+  background: rgba(214, 158, 46, 0.22);
+  color: #975a16;
+  border-color: rgba(214, 158, 46, 0.45);
+}
+.theme-dark .pf2h-prof-ma { color: #f6e05e; }
+
+.pf2h-prof-le {
+  background: rgba(229, 62, 62, 0.22);
+  color: #9b2c2c;
+  border-color: rgba(229, 62, 62, 0.45);
+}
+.theme-dark .pf2h-prof-le { color: #fc8181; }
+
+.pf2h-skill-mod {
+  font-family: 'Oswald-Regular', var(--font-interface), sans-serif;
+  font-size: 0.96rem;
+  font-weight: 700;
+  min-width: 28px;
+  text-align: right;
+  color: var(--text-normal);
+}
+
+/* ---------- 8. Dotes y Características ---------- */
+.pf2e-hero .callout[data-callout="pf2h-section"][data-callout-metadata="feats"] ul {
+  list-style: none !important;
+  padding: 0 !important;
+  margin: 4px 0 8px 0 !important;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.pf2e-hero .callout[data-callout="pf2h-section"][data-callout-metadata="feats"] li {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 10px;
+  margin: 0 !important;
+  border-radius: 7px;
+  background: var(--background-primary);
+  border: 1px solid var(--pf2h-border);
+  font-size: 0.87rem;
+}
+
+.pf2e-hero .callout[data-callout="pf2h-section"][data-callout-metadata="feats"] li::before {
+  display: none !important;
+}
+
+.pf2h-lvl-tag {
+  font-size: 0.68rem;
+  font-weight: 700;
+  padding: 1px 6px;
+  border-radius: 4px;
+  background: rgba(214, 158, 46, 0.18);
+  color: #975a16;
+  border: 1px solid rgba(214, 158, 46, 0.38);
+}
+.theme-dark .pf2h-lvl-tag { color: #f6e05e; }
+
+/* ---------- 9. Inventario ---------- */
+.pf2h-inv-summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-interface);
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-transform: none;
+  letter-spacing: 0;
+}
+
+.pf2h-inv-pill {
+  padding: 2px 9px;
+  border-radius: 999px;
+  background: rgba(237, 137, 54, 0.18);
+  color: #c05621;
+  border: 1px solid rgba(237, 137, 54, 0.42);
+}
+.theme-dark .pf2h-inv-pill { color: #f6ad55; }
+
+.pf2e-hero .callout[data-callout="pf2h-section"][data-callout-metadata="inv"] table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 4px 0 10px 0 !important;
+  font-size: 0.88rem;
+}
+
+.pf2e-hero .callout[data-callout="pf2h-section"][data-callout-metadata="inv"] th {
+  text-align: left;
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-muted);
+  padding: 5px 8px;
+  border-bottom: 1px solid var(--pf2h-border);
+  background: transparent !important;
+}
+
+.pf2e-hero .callout[data-callout="pf2h-section"][data-callout-metadata="inv"] td {
+  padding: 5px 8px;
+  border-bottom: 1px solid color-mix(in srgb, var(--pf2h-border) 55%, transparent);
+}
+
+.pf2h-eq-dot {
+  color: #68d391;
+  font-weight: 700;
+}

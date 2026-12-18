@@ -1,0 +1,1 @@
+Esta arma se hace más peligrosa conforme más impulso acumulas. Cuando atacas con ella más de una vez en tu turno, el segundo ataque obtiene un bonificador por circunstancia al daño igual al número de dados de daño de arma y cada ataque posterior obtiene un bonificador por circunstancia al daño igual al doble del número de dados de daño.

@@ -1,0 +1,5 @@
+# Enanos Martillo negro 
+
+Con la llegada de los enanos Martillo Negro al valle y su necesidad de compartir su pasión por el hierro a seres tan imponentes con los gigantes, que seguían vistiendo con pieles y usando troncos y piedras como herramientas, les enseñaron a utilizar el fuego, la forja, el hierro, el acero, pero para construir herramientas tan grandes era necesario una forja igual de grande y mano de obra gigante! Así nació la forja eterna, bajo el Monte Omashu, El calor producido por este fuego era tan intenso que calentó la tierra de todo el valle, eliminando poco a poco las capas y capas de hielo y nieve, con el pasar de los años, la vegetación se hizo notar, los lagos se descongelaron, la vida en el valle cambio drásticamente, se construyeron caminos, las distintas razas que aquí vivían construyeron pequeños asentamientos.
+
+[[Solgrin Martillo Negro]]

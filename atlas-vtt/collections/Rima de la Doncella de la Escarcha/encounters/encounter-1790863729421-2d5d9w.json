@@ -1,0 +1,37 @@
+{
+  "description": "Encounter with 1 tokens",
+  "tokens": [
+    {
+      "id": "tok_1790863601787_pa31nm2n4",
+      "name": "Aapoph escama de granito",
+      "imagePath": "atlas-vtt/assets/Aapoph_escama_de_granito_1790863356180_f4mqfy.webp",
+      "cell": {
+        "q": 0,
+        "r": 0
+      },
+      "offset": {
+        "x": 0,
+        "y": 0
+      },
+      "state": {
+        "imagePath": "atlas-vtt/assets/Aapoph_escama_de_granito_1790863356180_f4mqfy.webp",
+        "kind": "character",
+        "name": "Aapoph escama de granito",
+        "showRing": false,
+        "statblockPath": "3-Manual del Jugador/Bestiario/Monstruos Remaster/Aapoph escama de granito.md",
+        "hp": {
+          "current": 120,
+          "max": 120
+        },
+        "size": 1
+      },
+      "size": 1,
+      "statblockPath": "3-Manual del Jugador/Bestiario/Monstruos Remaster/Aapoph escama de granito.md"
+    }
+  ],
+  "difficulty": "medium",
+  "formation": {
+    "gridType": "square",
+    "pitch": 171.48960305403793
+  }
+}

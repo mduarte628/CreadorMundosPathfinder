@@ -1,0 +1,20 @@
+{
+  "readableLineLength": false,
+  "livePreview": true,
+  "promptDelete": false,
+  "attachmentFolderPath": "z_Adjuntos",
+  "showUnsupportedFiles": true,
+  "showFrontmatter": false,
+  "newFileLocation": "current",
+  "alwaysUpdateLinks": true,
+  "defaultViewMode": "preview",
+  "foldHeading": true,
+  "foldIndent": true,
+  "pdfExportSettings": {
+    "includeName": true,
+    "pageSize": "A4",
+    "landscape": false,
+    "margin": "0",
+    "downscalePercent": 70
+  }
+}

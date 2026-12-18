@@ -1,0 +1,116 @@
+---
+title: "Dragón diabólico (joven)"
+obsidianUIMode: preview
+noteType: pf2eMonster
+cssClasses:
+  - pf2e
+aliases:
+  - "Actor.wl2LkkvyFP1NFTl7" 
+tags:
+  - pf2e/creature/type/divine
+  - pf2e/creature/type/dragon
+  - pf2e/creature/type/unholy
+  - pf2eMonster
+  - pf2e/creature/level/11
+  - remaster
+statblock: inline
+name: "Dragón diabólico (joven)"
+level: 11
+license: ORC
+---
+
+```statblock
+columns: 2
+forcecolumns: true
+layout: Basic Pathfinder 2e Layout
+token: [[modules/pf2e-tokens-monster-core/assets/portraits/dragon-diabolic-young.webp| ]]
+source: "Monstruos Remaster"
+name: "Dragón diabólico (joven)"
+level: "Criatura 11"
+
+alignment: ""
+size: "Grande"
+trait_01: [[divine]]
+trait_02: [[dragon]]
+trait_03: [[unholy]]
+modifier: 21
+perception:
+  - name: "**Percepción**"
+    desc: "+21; Visión en la oscuridad mayor, Olfato (Impreciso) 60 pies"
+languages:
+  - name: "**Idiomas**"
+    desc:  "Común, Diabolic, Draconic, Pyric"
+skills:
+  - name: "**Habilidades**"
+    desc: "Acrobacias: +20, Atletismo: +24, Engaño: +20, Diplomacia: +22, Intimidación: +20, Religión: +21, Sociedad: +19, Latrocinio: +20, Saber (Infierno): +19, Saber (legal): +21"
+abilityMods: [7, 3, 6, 2, 4, 3]
+sourcebook: "_PF2e_"
+speed: 50 pies, fly 120 pies
+ac: 30
+armorclass:
+  - name: CA
+    desc: "30; <br> <br> __Fort__ +23, <br> __Ref__ +20, <br> __Vol__ +21; +2 por estatus a todas las salvaciones contra divino"
+hp: 215
+health:
+  - name: ""
+  - name: PG
+    desc: "215; __Inmunidades__  fuego,  paralizado,  Sueño; __Debilidades__ sagrado 10"
+abilities_top:
+  - name: ""
+
+  - name: "Visión en el humo"
+    desc: "  El humo no perjudica la visión del dragón; ignora el estado [[Estados/Oculto|Oculto]] debido al humo."
+
+abilities_mid:
+  - name: ""
+  - name: "[[Bestiario - Glosario de habilidades/Presencia temible|Presencia temible]]"
+    desc: " (aura,emoción,fear,mental) 90 pies (27 m) `CD 28 Voluntad`\n* * *\n\nUna criatura que entre por primera vez en el área debe hacer una salvación de Voluntad.\n\nSin importar el resultado de la tirada, la criatura queda temporalmente inmune a la Presencia aterradora de dicho monstruo durante 1 minuto.\n* * *\n\n**Éxito crítico** La criatura no resulta afectada por la presencia.\n\n**Éxito** La criatura queda [[Estados/Asustado|Asustada 1]].\n\n**Fallo** La criatura queda [[Estados/Asustado|Asustada 2]].\n\n**Fallo crítico** La criatura queda [[Estados/Asustado|Asustada 4]]."
+
+  - name: "Aguijón del Infierno"
+    desc: "`pf2:r` (divine,mental,unholy) **Desencadenante** El dragón sufre un impacto crítico de un ataque cuerpo a cuerpo\n* * *\n\n**Efecto** El dragón canaliza el rencor del Infierno al cuerpo de su enemigo, abrumándolo con un asalto infernal a la mente. La criatura desencadenante sufre 6d6 daño mental con una salvación básica de `CD 30 Voluntad`. Las criaturas sagradas utilizan un resultado un grado de éxito peor que el obtenido en la tirada de dado."
+
+  - name: "[[Bestiario - Glosario de habilidades/Ataque de oportunidad|Ataque de oportunidad]]"
+    desc: "`pf2:r`  **Desencadenante** Una criatura al alcance del monstruo usa una acción de manipular o de movimiento, hace un ataque a distancia o abandona una casilla durante una acción de movimiento que está utilizando.\n* * *\n\n**Efecto** El monstruo da un Golpe cuerpo a cuerpo contra la criatura desencadenante. Si el ataque resulta en un impacto crítico y el desencadenante era una acción de manipular, el monstruo perturba dicha acción. Este Golpe no cuenta contra el penalizador por ataque múltiple del monstruo, y el penalizador no se aplica al mismo."
+
+attacks:
+  - name: ""
+
+  - name: "**Cuerpo a cuerpo** `pf2:1` Mandíbulas"
+    desc: "+24 (fuego, mágico, alcance 10 pies, sin armas, sacrílego)\n__Daño__  2d6 fire 2d12 + 10 Per"
+
+  - name: "**Cuerpo a cuerpo** `pf2:1` Garras"
+    desc: "+24 (ágil, fuego, mágico, sacrílego)\n__Daño__  2d6 fire plus *Agarrón * 2d8 + 10 Per plus *Agarrón *"
+
+  - name: "**Cuerpo a cuerpo** `pf2:1` Cola"
+    desc: "+22 (fuego, mágico, alcance 15 pies, sacrílego)\n__Daño__  2d8 + 10 Con plus *Derribo* 2d6 fire plus *Derribo*"
+
+  - name: "Conjuros divinos innatos"
+    desc: "CD 28, ataque +20; __5ro __  _[[Conjuros/Inmolación divina|Inmolación divina]]_, _[[Conjuros/Muro de fuego|Muro de fuego]]_\n__Cantrips__  __(6ro)__ _[[Conjuros/Ignición|Ignición]]_"
+
+  - name: "Fuego diabólico"
+    desc: "  Cualquier daño por fuego infligido por un dragón diabólico, incluyendo el daño por fuego de los conjuros, está imbuido por el poder sacrílego del Infierno para que también chamusque el espíritu. Una criatura sufre daño espiritual en lugar de daño por fuego si ello sería más perjudicial para la criatura (a determinar por el DJ). Un dragón diabólico es inmune al fuego diabólico de otros dragones diabólicos, el fuego de inmolación divina y efectos similares."
+
+  - name: "Frenesí dracónico"
+    desc: "`pf2:2`  El dragón da dos Golpes de garra y un Golpe de cola en cualquier orden."
+
+  - name: "Impulso dracónico"
+    desc: "  El dragón recarga su Aliento de fuego infernal siempre que asesta un impacto crítico con un Golpe."
+
+  - name: "Aliento de fuego infernal"
+    desc: "`pf2:2` (divine,fire,unholy) El dragón desata una explosión de fuego infernal que inflige 12d6 daño por fuego en un cono de 40 pies (12 m) (salvación `CD 30 Reflejos`).\n\nEl dragón no puede usar de nuevo Aliento de fuego infernal durante 1d4 asaltos."
+
+  - name: "[[Bestiario - Glosario de habilidades/Agarrón|Agarrón]]"
+    desc: "`pf2:1`  **Requisitos** La última acción del monstruo ha sido dar un Golpe con éxito que indica Agarrón en su entrada de daño, o el monstruo tiene a una criatura [[Estados/Agarrado|Agarrada]] o [[Estados/Neutralizado|Neutralizada]]\n* * *\n\n**Efecto** Si se usa después de un Golpe, el monstruo trata de [[Actions/grapple|grapple]]{Apresar} utilizando la parte corporal con la que la ha atacado. Esto ni se aplica ni cuenta contra el penalizador por ataque múltiple de la criatura.\n\nEn su lugar, el monstruo puede usar Agarrón y elegir a una criatura a la que está agarrando o neutralizando con un apéndice que dispone de Agarrón para prolongar automáticamente dicho estado hasta el final del siguiente turno del monstruo."
+
+  - name: "[[Bestiario - Glosario de habilidades/Derribo|Derribo]]"
+    desc: "`pf2:1`  **Requisitos** La última acción del monstruo ha sido dar un Golpe con éxito que indica Derribo en su entrada de daño\n* * *\n\n**Efecto** El monstruo trata de [[Actions/trip|trip]]{derribar} a la criatura como acción gratuita. Esto ni se aplica ni cuenta contra el penalizador por ataque múltiple de la criatura."
+ 
+```
+
+
+
+El Infierno, según algunos teólogos, es un ser vivo en sí y de por sí. Según estos eruditos, los dragones diabólicos son tan solo extensiones del Plano, criaturas vivas que se separan del Infierno para ejecutar la voluntad de este. Si esto es verdad o si son simplemente las almas renacidas de los dragones enviados al Infierno, queda el hecho de que son poderosos, astutos y tiránicos. El objetivo de cada uno de ellos es hacer avanzar la voluntad del Infierno, aunque la forma en que ello sucede puede variar. San cuales sean sus objetivos, estos dragones siempre abordan a los recién llegados con una calma inquietante.
+
+* * *
+
+Los dragones adoptan miles de formas, y muchos de ellos tienen aptitudes mágicas o conexiones con la magia. Algunos extraen un poder mayor de la magia que otros, lo que les permite manifestar aptitudes o alterar su físico mediante una exposición prolongada a la magia. Estos se hacen más poderosos con la edad y refuerzan sus conexiones con sus orígenes mágicos. Los eruditos discuten la clasificación de estos dragones, con algunos prefiriendo el nombre de dragones mágicos y otros llamándoles dragones tradicionales debido a su conexión con tradiciones mágicas específicas. Sea cual sea su nombre, dichos dragones comparten cierto número de características: su aptitud para extraer energía mágica, un poder y una astucia intensificados conforme envejecen y una inclinación a amasar enormes cantidades de tesoros y de riquezas.

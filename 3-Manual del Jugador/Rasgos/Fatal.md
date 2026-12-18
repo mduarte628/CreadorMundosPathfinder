@@ -1,0 +1,1 @@
+El rasgo fatal incluye un tamaño de dado. Con un impacto crítico, el dado de daño de arma se incrementa a dicho tamaño en lugar del tamaño de dado normal, y el arma suma un dado de daño adicional del tamaño indicado.

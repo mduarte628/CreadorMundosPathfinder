@@ -1,0 +1,613 @@
+/* =========================================================================
+   PF2e Spell Card — Diseño moderno de ficha de conjuro
+   Aplica únicamente a notas con `cssclasses: [pf2e-card]`
+   Mantiene la paleta de colores de tablaConjuros (tradiciones y rangos).
+   ========================================================================= */
+
+.pf2e-card .metadata-container,
+.pf2e-card .inline-title {
+  display: none !important;
+}
+
+.pf2e-card {
+  --pf2c-surface: var(--background-secondary);
+  --pf2c-surface-alt: var(--background-primary-alt, var(--background-secondary));
+  --pf2c-border: var(--background-modifier-border);
+  --pf2c-radius: 10px;
+}
+
+/* ---------- 1. Header Card (Título + Acciones + Badge de Rango) ---------- */
+.pf2e-card .callout[data-callout="pf2c-header"] {
+  background: linear-gradient(
+    135deg,
+    color-mix(in srgb, var(--background-secondary) 92%, #4299e1 8%),
+    var(--background-secondary)
+  ) !important;
+  border: 1px solid var(--pf2c-border) !important;
+  border-bottom: 2px solid #4299e1 !important;
+  border-radius: var(--pf2c-radius) var(--pf2c-radius) 0 0 !important;
+  padding: 14px 18px !important;
+  margin: 4px 0 0 0 !important;
+  box-shadow: none !important;
+}
+
+.pf2e-card.pf2c-type-truco .callout[data-callout="pf2c-header"] {
+  border-bottom-color: #38a169 !important;
+  background: linear-gradient(
+    135deg,
+    color-mix(in srgb, var(--background-secondary) 92%, #38a169 8%),
+    var(--background-secondary)
+  ) !important;
+}
+
+.pf2e-card.pf2c-type-foco .callout[data-callout="pf2c-header"] {
+  border-bottom-color: #9f7aea !important;
+  background: linear-gradient(
+    135deg,
+    color-mix(in srgb, var(--background-secondary) 92%, #9f7aea 8%),
+    var(--background-secondary)
+  ) !important;
+}
+
+.pf2e-card.pf2c-type-ritual .callout[data-callout="pf2c-header"] {
+  border-bottom-color: #ed8936 !important;
+  background: linear-gradient(
+    135deg,
+    color-mix(in srgb, var(--background-secondary) 92%, #ed8936 8%),
+    var(--background-secondary)
+  ) !important;
+}
+
+.pf2e-card .callout[data-callout="pf2c-header"] .callout-title,
+.pf2e-card .callout[data-callout="pf2c-tags"] .callout-title,
+.pf2e-card .callout[data-callout="pf2c-grados"] .callout-title {
+  display: none !important;
+}
+
+.pf2e-card .callout[data-callout^="pf2c-"] {
+  overflow: visible !important;
+}
+
+.pf2e-card .callout[data-callout="pf2c-header"] .callout-content,
+.pf2e-card .callout[data-callout="pf2c-tags"] .callout-content,
+.pf2e-card .callout[data-callout="pf2c-grados"] .callout-content,
+.pf2e-card .callout[data-callout="pf2c-afliccion"] .callout-content,
+.pf2e-card .callout[data-callout="pf2c-potenciado"] .callout-content,
+.pf2e-card .callout[data-callout="pf2c-criatura"] .callout-content {
+  padding: 0 !important;
+  margin: 0 !important;
+  background: transparent !important;
+  border: none !important;
+  overflow: visible !important;
+}
+
+.pf2e-card .callout[data-callout="pf2c-header"] .callout-content > p {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 0 !important;
+  line-height: 1.25;
+}
+
+.pf2c-title-left {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.pf2c-title {
+  font-family: 'Oswald-Regular', var(--font-interface), sans-serif;
+  font-size: 1.55rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: var(--text-normal);
+}
+
+.pf2e-card .callout[data-callout="pf2c-header"] .pf2-action-icon,
+.pf2e-card .callout[data-callout="pf2c-header"] code {
+  font-size: 1.25rem;
+  vertical-align: middle;
+}
+
+/* Rank Badges (exacta paleta de tablaConjuros) */
+.pf2c-rank {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.pf2c-rank-truco {
+  background: rgba(56, 161, 105, 0.20);
+  color: #2f855a;
+  border: 1px solid rgba(56, 161, 105, 0.45);
+}
+.theme-dark .pf2c-rank-truco { color: #68d391; }
+
+.pf2c-rank-conjuro {
+  background: rgba(66, 153, 225, 0.20);
+  color: #2b6cb0;
+  border: 1px solid rgba(66, 153, 225, 0.45);
+}
+.theme-dark .pf2c-rank-conjuro { color: #63b3ed; }
+
+.pf2c-rank-foco {
+  background: rgba(159, 122, 234, 0.20);
+  color: #6b46c1;
+  border: 1px solid rgba(159, 122, 234, 0.45);
+}
+.theme-dark .pf2c-rank-foco { color: #b794f4; }
+
+.pf2c-rank-ritual {
+  background: rgba(237, 137, 54, 0.20);
+  color: #c05621;
+  border: 1px solid rgba(237, 137, 54, 0.45);
+}
+.theme-dark .pf2c-rank-ritual { color: #f6ad55; }
+
+/* ---------- 2. Barra de Rasgos + Tradiciones en Colores ---------- */
+.pf2e-card .callout[data-callout="pf2c-tags"] {
+  background: var(--background-primary-alt, var(--background-secondary)) !important;
+  border: 1px solid var(--pf2c-border) !important;
+  border-top: none !important;
+  border-radius: 0 0 var(--pf2c-radius) var(--pf2c-radius) !important;
+  padding: 10px 18px !important;
+  margin: 0 0 14px 0 !important;
+  box-shadow: none !important;
+}
+
+.pf2e-card .callout[data-callout="pf2c-tags"] .callout-content > p {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 0 !important;
+}
+
+/* Rasgos PF2e (wikilinks nativos) */
+.pf2e-card .callout[data-callout="pf2c-tags"] a.internal-link {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  text-decoration: none !important;
+  background: #5c1616 !important;
+  color: #f7ead9 !important;
+  border: 1px solid #c5a059 !important;
+  line-height: 1.4;
+  transition: filter 0.15s ease, transform 0.12s ease;
+}
+
+.pf2e-card .callout[data-callout="pf2c-tags"] a.internal-link:hover {
+  filter: brightness(1.18);
+  transform: translateY(-1px);
+}
+
+.pf2e-card .callout[data-callout="pf2c-tags"] a.internal-link[data-href="POCO COMÚN" i],
+.pf2e-card .callout[data-callout="pf2c-tags"] a.internal-link[data-href="POCO COMUN" i] {
+  background: #98513d !important;
+  border-color: #d8c384 !important;
+}
+
+.pf2e-card .callout[data-callout="pf2c-tags"] a.internal-link[data-href="RARO" i] {
+  background: #0c1466 !important;
+  border-color: #d8c384 !important;
+}
+
+/* Pastillas de Tradiciones (exacta paleta de tablaConjuros) */
+.pf2c-trads {
+  margin-left: auto;
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.pf2c-trad {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 9px;
+  border-radius: 999px;
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  border: 1px solid transparent;
+  line-height: 1.4;
+}
+
+.pf2c-trad-arcana {
+  background: rgba(49, 130, 206, 0.20);
+  color: #2b6cb0;
+  border-color: rgba(49, 130, 206, 0.42);
+}
+.theme-dark .pf2c-trad-arcana { color: #63b3ed; }
+
+.pf2c-trad-divina {
+  background: rgba(214, 158, 46, 0.22);
+  color: #975a16;
+  border-color: rgba(214, 158, 46, 0.45);
+}
+.theme-dark .pf2c-trad-divina { color: #f6e05e; }
+
+.pf2c-trad-ocultista {
+  background: rgba(128, 90, 213, 0.22);
+  color: #553c9a;
+  border-color: rgba(128, 90, 213, 0.42);
+}
+.theme-dark .pf2c-trad-ocultista { color: #d6bcfa; }
+
+.pf2c-trad-primigenia {
+  background: rgba(56, 161, 105, 0.20);
+  color: #276749;
+  border-color: rgba(56, 161, 105, 0.42);
+}
+.theme-dark .pf2c-trad-primigenia { color: #68d391; }
+
+.pf2c-trad-clase {
+  background: rgba(160, 174, 192, 0.20);
+  color: var(--text-normal);
+  border-color: var(--pf2c-border);
+}
+
+/* ---------- 3. Grilla de Metadatos (Alcance, Objetivos, Defensa, etc.) ---------- */
+.pf2c-meta-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 8px;
+  margin: 0 0 16px 0;
+}
+
+.pf2c-meta-item {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding: 9px 13px;
+  border-radius: 8px;
+  background: var(--pf2c-surface);
+  border: 1px solid var(--pf2c-border);
+}
+
+.pf2c-meta-item.pf2c-meta-wide {
+  grid-column: 1 / -1;
+}
+
+.pf2c-meta-label {
+  font-size: 0.69rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-muted);
+}
+
+.pf2c-meta-val {
+  font-size: 0.94rem;
+  font-weight: 600;
+  color: var(--text-normal);
+  line-height: 1.3;
+}
+
+.pf2c-meta-val.pf2c-def {
+  color: #e06c75;
+}
+.theme-light .pf2c-meta-val.pf2c-def {
+  color: #c53030;
+}
+
+/* ---------- 4. Cuerpo de texto limpio y legible ---------- */
+.pf2e-card .markdown-preview-section > div > p {
+  font-size: 0.98rem;
+  line-height: 1.65;
+  margin: 0 0 14px 0;
+  color: var(--text-normal);
+}
+
+/* ---------- 5. Grados de Éxito (con código de colores) ---------- */
+.pf2e-card .callout[data-callout="pf2c-grados"] {
+  background: var(--pf2c-surface) !important;
+  border: 1px solid var(--pf2c-border) !important;
+  border-radius: var(--pf2c-radius) !important;
+  padding: 6px 14px !important;
+  margin: 12px 0 16px 0 !important;
+  box-shadow: none !important;
+}
+
+.pf2e-card .callout[data-callout="pf2c-grados"] ul {
+  list-style: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+.pf2e-card .callout[data-callout="pf2c-grados"] li {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  padding: 8px 4px;
+  margin: 0 !important;
+  border-bottom: 1px solid color-mix(in srgb, var(--pf2c-border) 65%, transparent);
+  line-height: 1.5;
+  font-size: 0.93rem;
+}
+
+.pf2e-card .callout[data-callout="pf2c-grados"] li:last-child {
+  border-bottom: none;
+}
+
+.pf2e-card .callout[data-callout="pf2c-grados"] li::before {
+  display: none !important;
+}
+
+.pf2c-deg {
+  display: inline-block;
+  flex-shrink: 0;
+  min-width: 104px;
+  text-align: center;
+  padding: 2px 8px;
+  border-radius: 5px;
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  border: 1px solid transparent;
+}
+
+.pf2c-crit-success {
+  background: rgba(56, 161, 105, 0.20);
+  color: #276749;
+  border-color: rgba(56, 161, 105, 0.42);
+}
+.theme-dark .pf2c-crit-success { color: #68d391; }
+
+.pf2c-success {
+  background: rgba(66, 153, 225, 0.18);
+  color: #2b6cb0;
+  border-color: rgba(66, 153, 225, 0.38);
+}
+.theme-dark .pf2c-success { color: #63b3ed; }
+
+.pf2c-fail {
+  background: rgba(237, 137, 54, 0.20);
+  color: #c05621;
+  border-color: rgba(237, 137, 54, 0.42);
+}
+.theme-dark .pf2c-fail { color: #f6ad55; }
+
+.pf2c-crit-fail {
+  background: rgba(229, 62, 62, 0.22);
+  color: #9b2c2c;
+  border-color: rgba(229, 62, 62, 0.45);
+}
+.theme-dark .pf2c-crit-fail { color: #fc8181; }
+
+/* ---------- 6. Tarjeta de Aflicción / Veneno / Sub-efecto ---------- */
+.pf2e-card .callout[data-callout="pf2c-afliccion"] {
+  background: color-mix(in srgb, var(--pf2c-surface) 92%, #38a169 8%) !important;
+  border: 1px solid rgba(56, 161, 105, 0.38) !important;
+  border-left: 4px solid #38a169 !important;
+  border-radius: var(--pf2c-radius) !important;
+  padding: 12px 16px !important;
+  margin: 14px 0 !important;
+  box-shadow: none !important;
+}
+
+.pf2e-card .callout[data-callout="pf2c-afliccion"] .callout-icon {
+  display: none !important;
+}
+
+.pf2e-card .callout[data-callout="pf2c-afliccion"] .callout-title {
+  padding: 0 0 8px 0 !important;
+  margin: 0 0 8px 0 !important;
+  border-bottom: 1px solid rgba(56, 161, 105, 0.25);
+  background: transparent !important;
+  font-family: 'Oswald-Regular', var(--font-interface), sans-serif;
+  font-size: 1.02rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  color: var(--text-normal) !important;
+}
+
+.pf2e-card .callout[data-callout="pf2c-afliccion"] .callout-title-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.pf2c-sub-pill {
+  font-family: var(--font-interface);
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: 2px 9px;
+  border-radius: 999px;
+  background: rgba(56, 161, 105, 0.22);
+  color: #276749;
+  border: 1px solid rgba(56, 161, 105, 0.45);
+}
+.theme-dark .pf2c-sub-pill { color: #68d391; }
+
+.pf2e-card .callout[data-callout="pf2c-afliccion"] .callout-content {
+  padding: 0 !important;
+  background: transparent !important;
+}
+
+.pf2e-card .callout[data-callout="pf2c-afliccion"] ul {
+  list-style: none !important;
+  padding: 0 !important;
+  margin: 8px 0 0 0 !important;
+}
+
+.pf2e-card .callout[data-callout="pf2c-afliccion"] li {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  padding: 6px 0;
+  border-top: 1px solid color-mix(in srgb, var(--pf2c-border) 55%, transparent);
+  line-height: 1.45;
+  font-size: 0.92rem;
+}
+
+.pf2e-card .callout[data-callout="pf2c-afliccion"] li::before {
+  display: none !important;
+}
+
+.pf2c-stage {
+  display: inline-block;
+  flex-shrink: 0;
+  min-width: 68px;
+  text-align: center;
+  padding: 2px 8px;
+  border-radius: 5px;
+  font-size: 0.74rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  background: rgba(237, 137, 54, 0.20);
+  color: #c05621;
+  border: 1px solid rgba(237, 137, 54, 0.42);
+}
+.theme-dark .pf2c-stage { color: #f6ad55; }
+
+.pf2c-stage-2 {
+  background: rgba(229, 62, 62, 0.22);
+  color: #9b2c2c;
+  border-color: rgba(229, 62, 62, 0.45);
+}
+.theme-dark .pf2c-stage-2 { color: #fc8181; }
+
+.pf2c-stage-3 {
+  background: rgba(128, 90, 213, 0.24);
+  color: #553c9a;
+  border-color: rgba(128, 90, 213, 0.48);
+}
+.theme-dark .pf2c-stage-3 { color: #d6bcfa; }
+
+/* ---------- 7. Bloque Potenciado ---------- */
+.pf2e-card .callout[data-callout="pf2c-potenciado"] {
+  background: color-mix(in srgb, var(--pf2c-surface) 92%, #d69e2e 8%) !important;
+  border: 1px solid rgba(214, 158, 46, 0.38) !important;
+  border-left: 4px solid #d69e2e !important;
+  border-radius: var(--pf2c-radius) !important;
+  padding: 10px 16px !important;
+  margin: 14px 0 !important;
+  box-shadow: none !important;
+}
+
+.pf2e-card .callout[data-callout="pf2c-potenciado"] .callout-title {
+  display: none !important;
+}
+
+.pf2e-card .callout[data-callout="pf2c-potenciado"] .callout-content {
+  padding: 0 !important;
+  background: transparent !important;
+}
+
+.pf2e-card .callout[data-callout="pf2c-potenciado"] p {
+  margin: 0 0 8px 0 !important;
+  line-height: 1.55;
+  font-size: 0.93rem;
+}
+
+.pf2e-card .callout[data-callout="pf2c-potenciado"] p:last-child {
+  margin-bottom: 0 !important;
+}
+
+.pf2c-pot-badge {
+  display: inline-block;
+  padding: 1px 8px;
+  margin-right: 6px;
+  border-radius: 5px;
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  background: rgba(214, 158, 46, 0.22);
+  color: #975a16;
+  border: 1px solid rgba(214, 158, 46, 0.48);
+  vertical-align: baseline;
+}
+.theme-dark .pf2c-pot-badge { color: #f6e05e; }
+
+/* ---------- 8. Tarjeta de Criatura / Sub-bloque Invocado ---------- */
+.pf2e-card .callout[data-callout="pf2c-criatura"] {
+  background: color-mix(in srgb, var(--pf2c-surface) 92%, #805ad5 8%) !important;
+  border: 1px solid rgba(128, 90, 213, 0.38) !important;
+  border-left: 4px solid #805ad5 !important;
+  border-radius: var(--pf2c-radius) !important;
+  padding: 12px 16px !important;
+  margin: 14px 0 !important;
+  box-shadow: none !important;
+}
+
+.pf2e-card .callout[data-callout="pf2c-criatura"] .callout-icon {
+  display: none !important;
+}
+
+.pf2e-card .callout[data-callout="pf2c-criatura"] .callout-title {
+  padding: 0 0 8px 0 !important;
+  margin: 0 0 8px 0 !important;
+  border-bottom: 1px solid rgba(128, 90, 213, 0.28);
+  background: transparent !important;
+  font-family: 'Oswald-Regular', var(--font-interface), sans-serif;
+  font-size: 1.02rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  color: var(--text-normal) !important;
+}
+
+.pf2e-card .callout[data-callout="pf2c-criatura"] .callout-title-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.pf2c-sub-criatura {
+  background: rgba(128, 90, 213, 0.22) !important;
+  color: #553c9a !important;
+  border-color: rgba(128, 90, 213, 0.48) !important;
+}
+.theme-dark .pf2c-sub-criatura { color: #d6bcfa !important; }
+
+.pf2e-card .callout[data-callout="pf2c-criatura"] .callout-content {
+  padding: 0 !important;
+  background: transparent !important;
+}
+
+.pf2e-card .callout[data-callout="pf2c-criatura"] ul {
+  margin: 8px 0 0 0 !important;
+  padding-left: 18px !important;
+}
+
+.pf2e-card .callout[data-callout="pf2c-criatura"] li {
+  margin-bottom: 5px;
+  line-height: 1.45;
+  font-size: 0.92rem;
+}
+
+.pf2e-card .callout[data-callout="pf2c-criatura"] a.internal-link {
+  display: inline-block;
+  padding: 1px 6px;
+  margin-right: 4px;
+  border-radius: 3px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  text-decoration: none !important;
+  background: #5c1616 !important;
+  color: #f7ead9 !important;
+  border: 1px solid #c5a059 !important;
+}

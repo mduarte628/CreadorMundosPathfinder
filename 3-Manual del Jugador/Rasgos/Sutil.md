@@ -1,0 +1,1 @@
+Puedes utilizar tu modificador por Destreza en lugar de tu modificador por Fuerza en las tiradas de ataque utilizando esta arma cuerpo a cuerpo. Sigues utilizando la Fuerza para calcular el daño.

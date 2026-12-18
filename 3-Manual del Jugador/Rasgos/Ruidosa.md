@@ -1,0 +1,1 @@
+Esta armadura rechina y es probable que alerte a otros de tu presencia. El penalizador por armadura a las pruebas se aplica a las de Sigilo, incluso si tienes el modificador por Fuerza requerido.

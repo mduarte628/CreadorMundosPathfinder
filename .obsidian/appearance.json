@@ -1,0 +1,33 @@
+{
+  "accentColor": "",
+  "cssTheme": "ITS Theme",
+  "theme": "obsidian",
+  "enabledCssSnippets": [
+    "S - Encoded Fonts",
+    "S - Encoded Icons",
+    "supercharged-links-gen",
+    "SailKite - TabsInObsidian",
+    "TabsInObsidian - MaxH",
+    "TabsInObsidian - MaxH480",
+    "BasesTest",
+    "Mermaid_Fix_Text_Clipping",
+    "pf2-compendium",
+    "pf2e-spell",
+    "pf2-only-statblocks",
+    "SailKite - chassis_callouts",
+    "Tab_Icons",
+    "HoverProperties_-_Columns",
+    "hide-markdown-link-url",
+    "FantasyFonts",
+    "dnd5e-compendium",
+    "Bases - Hide UI",
+    "Bases_DataviewStyle",
+    "statblock-fix-dark",
+    "impresion",
+    "clear-headings",
+    "pf2e-spell-card",
+    "pf2e-hero-sheet"
+  ],
+  "baseFontSize": 15,
+  "showRibbon": true
+}

@@ -1,0 +1,144 @@
+/* ==========================================================
+   Statblocks PF2e: Integración con ITS Theme (modo oscuro)
+   Usa las variables del tema para que los statblocks se
+   vean consistentes con el resto de la interfaz.
+   ========================================================== */
+
+/* 1. Fondo y texto: Usar variables del ITS Theme */
+.theme-dark .statblock.basic-pathfinder-2e-layout .statblock-content,
+.theme-dark .statblock.pathfinder-2e-creature-layout .statblock-content,
+.theme-dark .statblock.pathfinder-2e-action-layout .statblock-content,
+.theme-dark .statblock.pathfinder-2e-hazard-layout .statblock-content,
+.theme-dark .statblock.pathfinder-2e-item-layout .statblock-content,
+.theme-dark .statblock.pathfinder-2e-misc-layout .statblock-content,
+.theme-dark .statblock.pathfinder-2e-affliction-layout .statblock-content {
+  background-color: var(--note) !important;       /* #1a1e24 */
+  color: var(--text) !important;                   /* #bccad8 */
+}
+
+/* 2. Fondo uniforme: eliminar bandas alternas y recuadros oscuros */
+.theme-dark .statblock.basic-pathfinder-2e-layout .column > .statblock-item-container:nth-child(odd),
+.theme-dark .statblock.pathfinder-2e-creature-layout .column > .statblock-item-container:nth-child(odd) {
+  background: transparent !important;
+}
+
+.theme-dark .statblock.basic-pathfinder-2e-layout .group-container,
+.theme-dark .statblock.basic-pathfinder-2e-layout .statblock-item-container,
+.theme-dark .statblock.pathfinder-2e-creature-layout .group-container,
+.theme-dark .statblock.pathfinder-2e-creature-layout .statblock-item-container {
+  background: transparent !important;
+}
+
+/* 3. Traits: sin padding extra del ITS Theme */
+.theme-dark .statblock.basic-pathfinder-2e-layout .statblock-inline-item,
+.theme-dark .statblock.pathfinder-2e-creature-layout .statblock-inline-item,
+.theme-dark .statblock.pathfinder-2e-action-layout .statblock-inline-item {
+  padding: 0 !important;
+}
+
+/* 4. Encabezados (nombre de criatura, secciones) */
+.theme-dark .statblock.basic-pathfinder-2e-layout .heading,
+.theme-dark .statblock.pathfinder-2e-creature-layout .heading,
+.theme-dark .statblock.pathfinder-2e-action-layout .heading {
+  color: var(--headers) !important;                /* #c14343 - rojo del tema */
+}
+
+/* 5. Nombres de propiedades (bold labels) */
+.theme-dark .statblock.basic-pathfinder-2e-layout .property-name,
+.theme-dark .statblock.pathfinder-2e-creature-layout .property-name,
+.theme-dark .statblock.pathfinder-2e-action-layout .property-name {
+  color: var(--headers) !important;                /* rojo del tema */
+}
+
+/* 6. Texto de propiedades y líneas */
+.theme-dark .statblock.basic-pathfinder-2e-layout .line,
+.theme-dark .statblock.basic-pathfinder-2e-layout .property-text,
+.theme-dark .statblock.pathfinder-2e-creature-layout .line,
+.theme-dark .statblock.pathfinder-2e-creature-layout .property-text,
+.theme-dark .statblock.pathfinder-2e-action-layout .line,
+.theme-dark .statblock.pathfinder-2e-action-layout .property-text {
+  color: var(--text) !important;                   /* texto claro del tema */
+}
+
+/* 7. Barras decorativas */
+.theme-dark .statblock.basic-pathfinder-2e-layout .bar,
+.theme-dark .statblock.pathfinder-2e-creature-layout .bar,
+.theme-dark .statblock.pathfinder-2e-action-layout .bar {
+  background: var(--accent) !important;            /* #863737 - rojo oscuro */
+  border-color: var(--accent) !important;
+}
+
+/* 8. Reglas horizontales (separadores) */
+.theme-dark .statblock.basic-pathfinder-2e-layout .rule-container hr,
+.theme-dark .statblock.pathfinder-2e-creature-layout .rule-container hr {
+  border-color: var(--hr) !important;              /* #2f3b4d */
+}
+
+/* 9. Enlaces */
+.theme-dark .statblock.basic-pathfinder-2e-layout a,
+.theme-dark .statblock.pathfinder-2e-creature-layout a,
+.theme-dark .statblock.pathfinder-2e-action-layout a {
+  color: var(--accent2-lite) !important;           /* #61afef - azul del tema */
+}
+
+/* 10. Texto en itálicas */
+.theme-dark .statblock.basic-pathfinder-2e-layout i,
+.theme-dark .statblock.basic-pathfinder-2e-layout em,
+.theme-dark .statblock.pathfinder-2e-creature-layout i,
+.theme-dark .statblock.pathfinder-2e-creature-layout em {
+  color: var(--soft-text) !important;              /* #97a1b9 - gris suave */
+}
+
+/* 11. Tablas de habilidades */
+.theme-dark .statblock.basic-pathfinder-2e-layout .statblock-table-header,
+.theme-dark .statblock.pathfinder-2e-creature-layout .statblock-table-header {
+  color: var(--headers) !important;
+  background: var(--th) !important;                /* rojo oscuro del tema */
+}
+
+.theme-dark .statblock.basic-pathfinder-2e-layout .statblock-table-column,
+.theme-dark .statblock.pathfinder-2e-creature-layout .statblock-table-column {
+  color: var(--text) !important;
+}
+
+/* 12. Borde y sombra del contenedor */
+.theme-dark .statblock.basic-pathfinder-2e-layout,
+.theme-dark .statblock.pathfinder-2e-creature-layout,
+.theme-dark .statblock.pathfinder-2e-action-layout {
+  border-color: var(--hr) !important;
+  box-shadow: 0 0 20px var(--outline) !important;  /* sombra sutil */
+}
+
+/* 13. Subheadings (tipo, tamaño) */
+.theme-dark .statblock.basic-pathfinder-2e-layout .subheading,
+.theme-dark .statblock.pathfinder-2e-creature-layout .subheading {
+  color: var(--footnote) !important;               /* #63778f */
+}
+
+/* 14. Traits (etiquetas de rasgos) - mantener estilo original */
+.theme-dark .statblock.basic-pathfinder-2e-layout .line[class*="trait_"],
+.theme-dark .statblock.basic-pathfinder-2e-layout .line.alignment,
+.theme-dark .statblock.basic-pathfinder-2e-layout .line.size,
+.theme-dark .statblock.pathfinder-2e-creature-layout .line[class*="trait_"],
+.theme-dark .statblock.pathfinder-2e-creature-layout .line.alignment,
+.theme-dark .statblock.pathfinder-2e-creature-layout .line.size {
+  background: var(--accent) !important;            /* fondo rojo oscuro */
+  color: var(--fg) !important;                     /* texto claro */
+  border-color: var(--hr) !important;
+}
+
+/* 15. Negritas: forzar color claro legible */
+.theme-dark .statblock.basic-pathfinder-2e-layout strong,
+.theme-dark .statblock.basic-pathfinder-2e-layout b,
+.theme-dark .statblock.pathfinder-2e-creature-layout strong,
+.theme-dark .statblock.pathfinder-2e-creature-layout b,
+.theme-dark .statblock.pathfinder-2e-action-layout strong,
+.theme-dark .statblock.pathfinder-2e-action-layout b {
+  color: var(--fg) !important;                     /* #cfd7dd - blanco suave */
+}
+
+/* 16. Sección heading container - fondo transparente */
+.theme-dark .statblock.basic-pathfinder-2e-layout .heading-container,
+.theme-dark .statblock.pathfinder-2e-creature-layout .heading-container {
+  background: transparent !important;
+}

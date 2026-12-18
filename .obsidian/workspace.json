@@ -1,0 +1,347 @@
+{
+  "main": {
+    "id": "35dc58889efc7af6",
+    "type": "split",
+    "children": [
+      {
+        "id": "cbdc4b777219c601",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2d975352b1092371",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "1-Grupo/Beemo 2.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Beemo 2"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "ef2fa061dc384dbb",
+    "type": "split",
+    "children": [
+      {
+        "id": "776915f0f047e046",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2911de48d50d504c",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de archivos"
+            }
+          },
+          {
+            "id": "f7191f1a02d83b6c",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": true,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Buscar"
+            }
+          },
+          {
+            "id": "6da38734e1b60552",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          },
+          {
+            "id": "2e6355ae312b2c82",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "1-DM Toolkit/DnD5e-SideScreen-2014.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "DnD5e-SideScreen-2014"
+            }
+          },
+          {
+            "id": "f6ef017cc52d2e49",
+            "type": "leaf",
+            "pinned": true,
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "1-DM Toolkit/DM Board.md",
+                "mode": "preview",
+                "source": true
+              },
+              "pinned": true,
+              "icon": "lucide-file",
+              "title": "DM Board"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 282.5
+  },
+  "right": {
+    "id": "4376769ea3073bd6",
+    "type": "split",
+    "children": [
+      {
+        "id": "09384058bb1c4e72",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "01866bcbc2fd8a19",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "3-Manual del Jugador/7-Conjuros/Conjuros Rango 1/Conjuros Rango 1.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": false
+              },
+              "icon": "links-coming-in",
+              "title": "Enlaces entrantes"
+            }
+          },
+          {
+            "id": "505cdf32bf6b016b",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "3-Manual del Jugador/7-Conjuros/Conjuros Rango 1/Conjuros Rango 1.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": false
+              },
+              "icon": "links-going-out",
+              "title": "Enlaces salientes"
+            }
+          },
+          {
+            "id": "e0476cfc571d360e",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etiquetas"
+            }
+          },
+          {
+            "id": "734965fc2bb6a962",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "3-Manual del Jugador/7-Conjuros/Conjuros Rango 1/Conjuros Rango 1.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Esquema"
+            }
+          },
+          {
+            "id": "fd8ad2cc6722b06f",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Todas las propiedades"
+            }
+          },
+          {
+            "id": "98ee98c30d554b34",
+            "type": "leaf",
+            "state": {
+              "type": "initiative-tracker-view",
+              "state": {},
+              "icon": "initiative-tracker",
+              "title": "Initiative Tracker"
+            }
+          },
+          {
+            "id": "4df285d00d5634b3",
+            "type": "leaf",
+            "state": {
+              "type": "DICE_ROLLER_VIEW",
+              "state": {},
+              "icon": "dices",
+              "title": "Dice Tray"
+            }
+          },
+          {
+            "id": "9d2919d036372d0a",
+            "type": "leaf",
+            "state": {
+              "type": "MAIN_VIEW",
+              "state": {},
+              "icon": "srt-ribbon",
+              "title": "Solo RPG Toolkit"
+            }
+          }
+        ],
+        "currentTab": 5
+      },
+      {
+        "id": "1d4d06b2adadc9d7",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2909728726a16468",
+            "type": "leaf",
+            "state": {
+              "type": "initiative-tracker-creature-view",
+              "state": {},
+              "icon": "initiative-tracker-creature-view",
+              "title": "Combatant"
+            }
+          }
+        ]
+      },
+      {
+        "id": "0a0a77d8ff15f58d",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "8986a5d0081c9ae1",
+            "type": "leaf",
+            "state": {
+              "type": "fantasy-statblocks-creature-pane",
+              "state": {},
+              "icon": "skull",
+              "title": "Combatant"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 528.5,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "obsidian-excalidraw-plugin:Nuevo Bosquejo": false,
+      "switcher:Abrir selector rápido": false,
+      "graph:Abrir vista gráfica": false,
+      "canvas:Crear nuevo lienzo": false,
+      "daily-notes:Abrir la nota de hoy": false,
+      "templates:Insertar plantilla": false,
+      "command-palette:Abrir paleta de comandos": false,
+      "bases:Crear nueva base": false,
+      "obsidian-custom-frames:Open Obsidian Forum": false,
+      "initiative-tracker:Initiative Tracker Encounter Builder": false,
+      "solo-rpg-toolkit:Solo RPG Toolkit": false,
+      "obsidian-leaflet-plugin:Open Leaflet Map": false,
+      "pexels-banner:🚩 Pixel Banner Menu": false,
+      "templater-obsidian:Templater": false,
+      "obsidian42-brat:BRAT": false,
+      "obsidian-5e-statblocks:Open Creature pane": false,
+      "helpmate:HelpMate": false,
+      "obsidian-kanban:Create new board": false,
+      "atlas-vtt:Display image on player view": false,
+      "calendarium:Open Calendarium": false
+    }
+  },
+  "active": "2d975352b1092371",
+  "lastOpenFiles": [
+    "README.md",
+    "1-Grupo/Beemo.md",
+    "1-Grupo/Beemo 2.md",
+    "1-Grupo/Kazmuk.md",
+    "1-Grupo/Kazmuk 1.md",
+    "3-Manual del Jugador/Bestiario/Monstruos Remaster/Aapoph escama de granito.md",
+    "3-Manual del Jugador/Bestiario/Bestiario.md",
+    "3-Manual del Jugador/Acciones/Abrir por la fuerza.md",
+    "3-Manual del Jugador/7-Conjuros/Trucos/ATONTAR.md",
+    "3-Manual del Jugador/7-Conjuros/Trucos/ARCO ELÉCTRICO.md",
+    "3-Manual del Jugador/7-Conjuros/Conjuros Rango 3/ACELERAR.md",
+    "3-Manual del Jugador/7-Conjuros/Conjuros Rango 3/Conjuros Rango 3.md",
+    "3-Manual del Jugador/7-Conjuros/Conjuros Rango 4/Conjuros Rango 4.md",
+    "3-Manual del Jugador/7-Conjuros/Conjuros Rango 2/ANONADAR.md",
+    "3-Manual del Jugador/7-Conjuros/Conjuros Rango 1/ARMADURA MÍSTICA.md",
+    "3-Manual del Jugador/7-Conjuros/Conjuros Rango 1/ATERRIZAJE SUAVE.md",
+    "3-Manual del Jugador/7-Conjuros/Conjuros Rango 1/ARMA RÚNICA.md",
+    "3-Manual del Jugador/7-Conjuros/Conjuros Rango 1/AMANSAR.md",
+    "3-Manual del Jugador/7-Conjuros/Conjuros Rango 1/ALARMA.md",
+    "3-Manual del Jugador/7-Conjuros/Conjuros Rango 1/AGUIJÓN DE ARAÑA.md",
+    "3-Manual del Jugador/7-Conjuros/7-Conjuros.md",
+    "3-Manual del Jugador/7-Conjuros/Conjuros de Foco/Conjuros de Foco.md",
+    "3-Manual del Jugador/7-Conjuros/Conjuros Rango 6/ARRUINACONJUROS.md",
+    "3-Manual del Jugador/7-Conjuros/Conjuros Rango 6/CALAMIDAD FANTASMAL.md",
+    "3-Manual del Jugador/7-Conjuros/Conjuros Rango 6/ÁRBOL DE LAS ESTACIONES.md",
+    "3-Manual del Jugador/7-Conjuros/Conjuros Rango 1/Conjuros Rango 1.md",
+    "3-Manual del Jugador/7-Conjuros/Conjuros Rango 10",
+    "3-Manual del Jugador/7-Conjuros/Conjuros Rango 9",
+    "3-Manual del Jugador/7-Conjuros/Conjuros Rango 8",
+    "3-Manual del Jugador/7-Conjuros/Conjuros Rango 7",
+    "3-Manual del Jugador/7-Conjuros/Conjuros Rango 6",
+    "3-Manual del Jugador/7-Conjuros/Conjuros Rango 5",
+    "3-Manual del Jugador/7-Conjuros/Conjuros Rango 4",
+    "3-Manual del Jugador/7-Conjuros/Conjuros Rango 3",
+    "3-Manual del Jugador/7-Conjuros/Conjuros Rango 2",
+    "3-Manual del Jugador/7-Conjuros/Conjuros Rango 1",
+    "3-Manual del Jugador/Bestiario/zz_asset-files/modules/pf2e-tokens-bestiaries/portraits/undead/vampiric/vampire-mastermind.webp",
+    "3-Manual del Jugador/Bestiario/zz_asset-files/modules/pf2e-tokens-bestiaries/portraits/undead/skeletal/skeletal-hulk.webp",
+    "3-Manual del Jugador/Bestiario/zz_asset-files/modules/pf2e-tokens-bestiaries/portraits/undead/vampiric/vampire-spawn-rogue.webp",
+    "3-Manual del Jugador/Bestiario/zz_asset-files/modules/pf2e-tokens-bestiaries/portraits/undead/skeletal/skeletal-horse.webp",
+    "3-Manual del Jugador/Bestiario/zz_asset-files/modules/pf2e-tokens-bestiaries/portraits/undead/skeletal/skeleton-guard.webp",
+    "3-Manual del Jugador/Bestiario/zz_asset-files/modules/pf2e-tokens-bestiaries/portraits/undead/vampiric/vampire-count.webp",
+    "3-Manual del Jugador/Bestiario/zz_asset-files/modules/pf2e-tokens-bestiaries/portraits/undead/vampiric/dhampir-wizard.webp",
+    "3-Manual del Jugador/Bestiario/zz_asset-files/modules/pf2e-tokens-bestiaries/portraits/undead/skeletal/lich.webp",
+    "3-Manual del Jugador/Bestiario/zz_asset-files/modules/pf2e-tokens-bestiaries/portraits/undead/skeletal/graveknight.webp",
+    "3-Manual del Jugador/Bestiario/zz_asset-files/modules/pf2e-tokens-bestiaries/portraits/undead/ghostly/shadow.webp",
+    "1-Grupo/Sin título.canvas",
+    "0-Scratch Notes/Untitled.canvas",
+    "0-Scratch Notes/MoC - Canvas Home Page.canvas",
+    "Untitled.canvas"
+  ]
+}

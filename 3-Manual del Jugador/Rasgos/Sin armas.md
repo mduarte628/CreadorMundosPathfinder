@@ -1,0 +1,1 @@
+Un ataque sin armas utiliza tu cuerpo en lugar de un arma fabricada. Un ataque sin armas no es un arma, aunque pertenece a un grupo de armas y podría tener rasgos de arma. Un ataque sin armas no puede ser Desarmado. Tampoco ocupa una mano, aunque un puño u otro apéndice capaz de aferrar sigue las mismas reglas que un arma de mano libre.

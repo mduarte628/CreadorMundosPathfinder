@@ -1,0 +1,1 @@
+Tu capacidad física se ha visto reducida. Debilitado siempre incluye un valor. Cuando estás debilitado sufres un penalizador por estatus igual al valor del estado a las tiradas y a las CD basadas en la Fuerza, incluyendo las tiradas de ataque cuerpo a cuerpo basadas en la Fuerza, las tiradas de daño basadas en la Fuerza y las pruebas de Atletismo.

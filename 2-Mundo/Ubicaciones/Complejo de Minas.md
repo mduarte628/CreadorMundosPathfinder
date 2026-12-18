@@ -1,0 +1,82 @@
+---
+tags:
+  - Category/Place
+MyContainer: "[[2-Mundo/Ciudades/Puerto Blanco.md|Puerto Blanco]]"
+MyCategory: Agricultura
+obsidianUIMode: preview
+image: Template_Place_Placeholder.png
+dueño:
+---
+
+# General
+
+**Ciudad:** `INPUT[suggester(optionQuery(#Category/Hub)):MyContainer]`
+
+**Seleccione Categoría:** `INPUT[template-place-category][:MyCategory]`
+
+Descripción de esta ubicación.
+
+
+# NPCs
+
+`BUTTON[button_person]`  Los siguientes NPC están conectados a esta ubicación.
+
+```base
+properties:
+  file.name:
+    displayName: Nombre
+views:
+  - type: cards
+    name: NPC - Cards
+    filters:
+      and:
+        - file.folder == "2-Mundo/NPCs"
+        - list(Connected_Place).contains(this) || list(MyContainer).contains(this)
+    order:
+      - file.name
+    image: note.image
+  - type: table
+    name: NPC - Table
+    filters:
+      and:
+        - file.folder == "2-Mundo/NPCs"
+        - list(Connected_Place).contains(this) || list(MyContainer).contains(this)
+    order:
+      - file.name
+    sort:
+      - property: file.name
+    columnSize:
+      file.name: 182
+```
+
+# Mis Notas
+
+Mis notas cobre esta ubicación
+
+
+# Tienda
+
+Los siguientes artículos están disponibles para su compra.
+
+| Productos                      | Costo |
+| ------------------------------ | :---: |
+| Jarra de Grog                  |  1pc  |
+| Tazón de Té Caliente           | 2 pc  |
+| Pescado frito del día anterior |  1pc  |
+| Pesca del día                  |  3pc  |
+
+# Servicios
+
+Servicios que se ofrecen
+
+| Servicio                            | Costo |
+| ----------------------------------- | :---: |
+| Manta en el suelo                   | 3 pc  |
+| Cama                                | 5 pc  |
+| Habitacion con cama cofre y candado | 10 pc |
+
+# Rumores
+
+`dice: [[Rumores en Nueva Temisira]]^Rumoresd10]]`
+
+`dice: [[Rumores en Nueva Temisira]]^Rumoresd10]]`

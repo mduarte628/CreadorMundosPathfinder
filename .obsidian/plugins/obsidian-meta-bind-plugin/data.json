@@ -1,0 +1,264 @@
+{
+  "devMode": false,
+  "ignoreCodeBlockRestrictions": true,
+  "preferredDateFormat": "YYYY-MM-DD",
+  "firstWeekday": {
+    "index": 1,
+    "name": "Monday",
+    "shortName": "Mo"
+  },
+  "syncInterval": 200,
+  "enableJs": true,
+  "viewFieldDisplayNullAsEmpty": false,
+  "enableSyntaxHighlighting": true,
+  "enableEditorRightClickMenu": true,
+  "inputFieldTemplates": [
+    {
+      "name": "template-poi-type",
+      "declaration": "INPUT[inlineSelect(option(Ruinas), option(Calabozo / Mazmorra), option(Santuario / Templo), option(Guarida), option(Encuentro), option(Lugar Emblemático), option(Campamento))]"
+    },
+    {
+      "name": "template-group-type",
+      "declaration": "INPUT[inlineSelect(option(Orden de Caballeros), option(Orden Religiosa), option(Academia de Mágia), option(Gremio de Artesanos), option(Consorcio de comerciantes), option(Sindicato Criminal), option(Companía de Mercenarios), option(Casa Noble), option(Sociedad o Culto Secreto), option(Gremio de Aventureros))]"
+    },
+    {
+      "name": "Template-Equipo-type",
+      "declaration": "INPUT[inlineListSuggester(option(Alchemical), option(Artifact), option(Consumable), option(Cursed), option(Intelligent), option(Invested), option(Magical), option(Relic), option(Rune), option(Snare), option(Stance), option(Talisman), option(Worn))]"
+    },
+    {
+      "name": "template-place-category",
+      "declaration": "INPUT[inlineSelect(option(Comercial), option(Agricultura), option(Militar), option(Filosofía), option(Industrial), option(Descanso), option(Gobierno))]"
+    },
+    {
+      "name": "template-district-category",
+      "declaration": "INPUT[inlineSelect(option(Generic District), option(Government & Nobility), option(Commerce & Craft), option(Residential), option(Faith & Knowledge), option(Military & Order), option(Hidden & Fringe))]"
+    }
+  ],
+  "buttonTemplates": [
+    {
+      "label": "Misión",
+      "hidden": false,
+      "class": "",
+      "tooltip": "Click para crear nua Misión",
+      "id": "button_quest",
+      "style": "primary",
+      "actions": [
+        {
+          "type": "templaterCreateNote",
+          "templateFile": "z_Templates/World Builder Templates/Template-Mision.md",
+          "folderPath": "2-Mundo/Misiones",
+          "fileName": "NuevaMisión",
+          "openNote": true
+        }
+      ],
+      "icon": "plus"
+    },
+    {
+      "label": "NPC",
+      "hidden": false,
+      "id": "button_person",
+      "style": "primary",
+      "actions": [
+        {
+          "type": "templaterCreateNote",
+          "templateFile": "z_Templates/World Builder Templates/Template-NPC.md",
+          "fileName": "NuevoNPC",
+          "folderPath": "2-Mundo/NPCs",
+          "openNote": true
+        }
+      ],
+      "icon": "plus",
+      "tooltip": "Click para crear un NPC"
+    },
+    {
+      "label": "Ciudad",
+      "hidden": false,
+      "id": "button_hub",
+      "style": "primary",
+      "actions": [
+        {
+          "type": "templaterCreateNote",
+          "templateFile": "z_Templates/World Builder Templates/Template-Ciudad.md",
+          "fileName": "NuevaCiudad",
+          "folderPath": "2-Mundo/Ciudades",
+          "openNote": true
+        }
+      ],
+      "icon": "plus",
+      "tooltip": "Click para crear una ciudad o pueblo"
+    },
+    {
+      "label": "Diario",
+      "hidden": false,
+      "id": "button_journal",
+      "style": "primary",
+      "actions": [
+        {
+          "type": "templaterCreateNote",
+          "templateFile": "z_Templates/World Builder Templates/Template-Diario.md",
+          "fileName": "NuevaBítacora",
+          "folderPath": "1-Diario de la campaña",
+          "openNote": true
+        }
+      ],
+      "tooltip": "Crear una nueva nota en el Diario",
+      "icon": "plus"
+    },
+    {
+      "label": "Facción",
+      "hidden": false,
+      "id": "button_group",
+      "style": "primary",
+      "actions": [
+        {
+          "type": "templaterCreateNote",
+          "templateFile": "z_Templates/World Builder Templates/Template-Faccion.md",
+          "fileName": "NuevaFacción",
+          "folderPath": "2-Mundo/Facciones",
+          "openNote": true
+        }
+      ],
+      "icon": "plus",
+      "tooltip": "Crear una nueva Faccion"
+    },
+    {
+      "label": "Equipamiento",
+      "hidden": false,
+      "id": "button_item",
+      "style": "primary",
+      "actions": [
+        {
+          "type": "templaterCreateNote",
+          "templateFile": "z_Templates/World Builder Templates/Template-Equipo.md",
+          "fileName": "NuevoEquipamiento",
+          "folderPath": "3-Manual del Jugador/Equipamiento",
+          "openNote": true
+        }
+      ],
+      "icon": "plus",
+      "tooltip": "Click para crear un nuevo Equipamiento"
+    },
+    {
+      "label": "Jugador",
+      "hidden": false,
+      "id": "button_player",
+      "style": "primary",
+      "actions": [
+        {
+          "type": "templaterCreateNote",
+          "templateFile": "z_Templates/World Builder Templates/Template-Jugador.md",
+          "folderPath": "1-Grupo",
+          "fileName": "NuevoJugador",
+          "openNote": true,
+          "openIfAlreadyExists": false
+        }
+      ],
+      "icon": "plus",
+      "tooltip": "Click para crear un nuevo jugador"
+    },
+    {
+      "label": "Ubicación",
+      "icon": "plus",
+      "style": "primary",
+      "class": "",
+      "cssStyle": "",
+      "backgroundImage": "",
+      "tooltip": "Click para crear una nueva Ubicación",
+      "id": "button_place",
+      "hidden": false,
+      "actions": [
+        {
+          "type": "templaterCreateNote",
+          "templateFile": "z_Templates/World Builder Templates/Template-Ubicaciones.md",
+          "folderPath": "2-Mundo/Ubicaciones",
+          "fileName": "NuevaUbicación",
+          "openNote": true,
+          "openIfAlreadyExists": false
+        }
+      ]
+    },
+    {
+      "label": "Punto de Interés",
+      "icon": "plus",
+      "style": "primary",
+      "class": "",
+      "cssStyle": "",
+      "backgroundImage": "",
+      "tooltip": "Click para crear un nuevo Punto de Interés",
+      "id": "button_pointofinterest",
+      "hidden": false,
+      "actions": [
+        {
+          "type": "templaterCreateNote",
+          "templateFile": "z_Templates/World Builder Templates/Template-PuntoDeInteres.md",
+          "folderPath": "2-Mundo/Puntos de Interes",
+          "fileName": "NuevoPuntoDeInterés",
+          "openNote": true,
+          "openIfAlreadyExists": false
+        }
+      ]
+    },
+    {
+      "label": "Región",
+      "icon": "plus",
+      "style": "primary",
+      "class": "",
+      "cssStyle": "",
+      "backgroundImage": "",
+      "tooltip": "Click para crear una nueva Región",
+      "id": "button_region",
+      "hidden": false,
+      "actions": [
+        {
+          "type": "templaterCreateNote",
+          "templateFile": "z_Templates/World Builder Templates/Template-Region.md",
+          "folderPath": "2-Mundo/Regiones",
+          "fileName": "Nueva Región",
+          "openNote": true,
+          "openIfAlreadyExists": false
+        }
+      ]
+    },
+    {
+      "label": "Encuentro",
+      "icon": "swords",
+      "style": "primary",
+      "class": "",
+      "cssStyle": "",
+      "backgroundImage": "",
+      "tooltip": "Abrir creador interactivo de encuentros",
+      "id": "button_encounter",
+      "hidden": false,
+      "actions": [
+        {
+          "type": "js",
+          "file": "z_Templates/Scripts/crearEncuentro.js",
+          "args": {}
+        }
+      ]
+    },
+    {
+      "label": "Sincronizar Foundry",
+      "icon": "refresh-cw",
+      "style": "primary",
+      "class": "",
+      "cssStyle": "",
+      "backgroundImage": "",
+      "tooltip": "Importar o actualizar personajes desde 0-Grupo Foundry",
+      "id": "button_sync_foundry",
+      "hidden": false,
+      "actions": [
+        {
+          "type": "js",
+          "file": "z_Templates/Scripts/sincronizarFoundry.js",
+          "args": {}
+        }
+      ]
+    }
+  ],
+  "excludedFolders": [
+    "templates"
+  ],
+  "minSyncInterval": 50,
+  "maxSyncInterval": 1000
+}

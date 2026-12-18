@@ -1,0 +1,1 @@
+La armadura es tan cómoda que puedes descansar con normalidad mientras la llevas.

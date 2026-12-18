@@ -1,0 +1,1 @@
+Un arma versátil se puede utilizar para infligir un tipo de daño diferente al indicado. Este rasgo indica el tipo de daño alternativo. Por ejemplo, un arma perforante con versátil Cor puede infligir daño perforante o cortante. Tú eliges el tipo de daño cada vez que atacas.

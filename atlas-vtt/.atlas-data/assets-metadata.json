@@ -1,0 +1,795 @@
+{
+  "collections": {
+    "Default": {
+      "id": "Default",
+      "uid": "a4205b1d-4282-4116-bb9e-a6ca53d88385",
+      "version": 1,
+      "name": "Default",
+      "description": "Default collection",
+      "tags": {
+        "tokens:class": {
+          "id": "class",
+          "name": "Class",
+          "group": "tokens"
+        }
+      },
+      "settings": {
+        "conditions": [
+          {
+            "id": "pathfinder2e-blinded",
+            "name": "Blinded",
+            "color": "#475569",
+            "icon": "blindfold"
+          },
+          {
+            "id": "pathfinder2e-clumsy",
+            "name": "Clumsy",
+            "color": "#ca8a04",
+            "icon": "falling",
+            "valued": true
+          },
+          {
+            "id": "pathfinder2e-concealed",
+            "name": "Concealed",
+            "color": "#64748b",
+            "icon": "fog"
+          },
+          {
+            "id": "pathfinder2e-confused",
+            "name": "Confused",
+            "color": "#c026d3",
+            "icon": "spiral-bloom"
+          },
+          {
+            "id": "pathfinder2e-controlled",
+            "name": "Controlled",
+            "color": "#9333ea",
+            "icon": "puppet"
+          },
+          {
+            "id": "pathfinder2e-dazzled",
+            "name": "Dazzled",
+            "color": "#facc15",
+            "icon": "sun"
+          },
+          {
+            "id": "pathfinder2e-deafened",
+            "name": "Deafened",
+            "color": "#0891b2",
+            "icon": "hearing-disabled"
+          },
+          {
+            "id": "pathfinder2e-doomed",
+            "name": "Doomed",
+            "color": "#1f2937",
+            "icon": "grim-reaper",
+            "valued": true
+          },
+          {
+            "id": "pathfinder2e-drained",
+            "name": "Drained",
+            "color": "#be123c",
+            "icon": "life-tap",
+            "valued": true
+          },
+          {
+            "id": "pathfinder2e-dying",
+            "name": "Dying",
+            "color": "#991b1b",
+            "icon": "skull",
+            "valued": true
+          },
+          {
+            "id": "pathfinder2e-encumbered",
+            "name": "Encumbered",
+            "color": "#78716c",
+            "icon": "weight"
+          },
+          {
+            "id": "pathfinder2e-enfeebled",
+            "name": "Enfeebled",
+            "color": "#b45309",
+            "icon": "arm-sling",
+            "valued": true
+          },
+          {
+            "id": "pathfinder2e-fascinated",
+            "name": "Fascinated",
+            "color": "#ec4899",
+            "icon": "eye"
+          },
+          {
+            "id": "pathfinder2e-fatigued",
+            "name": "Fatigued",
+            "color": "#92400e",
+            "icon": "tired-eye"
+          },
+          {
+            "id": "pathfinder2e-fleeing",
+            "name": "Fleeing",
+            "color": "#7c3aed",
+            "icon": "run"
+          },
+          {
+            "id": "pathfinder2e-frightened",
+            "name": "Frightened",
+            "color": "#6d28d9",
+            "icon": "terror",
+            "valued": true
+          },
+          {
+            "id": "pathfinder2e-grabbed",
+            "name": "Grabbed",
+            "color": "#ea580c",
+            "icon": "grab"
+          },
+          {
+            "id": "pathfinder2e-hidden",
+            "name": "Hidden",
+            "color": "#475569",
+            "icon": "hidden"
+          },
+          {
+            "id": "pathfinder2e-immobilized",
+            "name": "Immobilized",
+            "color": "#0f766e",
+            "icon": "spider-web"
+          },
+          {
+            "id": "pathfinder2e-invisible",
+            "name": "Invisible",
+            "color": "#c7d2fe",
+            "icon": "invisible"
+          },
+          {
+            "id": "pathfinder2e-off-guard",
+            "name": "Off-Guard",
+            "color": "#dc2626",
+            "icon": "cracked-shield"
+          },
+          {
+            "id": "pathfinder2e-paralyzed",
+            "name": "Paralyzed",
+            "color": "#38bdf8",
+            "icon": "frozen-body"
+          },
+          {
+            "id": "pathfinder2e-persistent-damage",
+            "name": "Persistent Damage",
+            "color": "#f97316",
+            "icon": "flame"
+          },
+          {
+            "id": "pathfinder2e-petrified",
+            "name": "Petrified",
+            "color": "#78716c",
+            "icon": "stoned-skull"
+          },
+          {
+            "id": "pathfinder2e-prone",
+            "name": "Prone",
+            "color": "#d97706",
+            "icon": "foot-trip"
+          },
+          {
+            "id": "pathfinder2e-quickened",
+            "name": "Quickened",
+            "color": "#22c55e",
+            "icon": "lightning"
+          },
+          {
+            "id": "pathfinder2e-restrained",
+            "name": "Restrained",
+            "color": "#0d9488",
+            "icon": "imprisoned"
+          },
+          {
+            "id": "pathfinder2e-sickened",
+            "name": "Sickened",
+            "color": "#65a30d",
+            "icon": "vomiting",
+            "valued": true
+          },
+          {
+            "id": "pathfinder2e-slowed",
+            "name": "Slowed",
+            "color": "#0284c7",
+            "icon": "snail",
+            "valued": true
+          },
+          {
+            "id": "pathfinder2e-stunned",
+            "name": "Stunned",
+            "color": "#fbbf24",
+            "icon": "knocked-out-stars",
+            "valued": true
+          },
+          {
+            "id": "pathfinder2e-stupefied",
+            "name": "Stupefied",
+            "color": "#a855f7",
+            "icon": "brain-freeze",
+            "valued": true
+          },
+          {
+            "id": "pathfinder2e-unconscious",
+            "name": "Unconscious",
+            "color": "#1e3a8a",
+            "icon": "sleepy"
+          },
+          {
+            "id": "pathfinder2e-undetected",
+            "name": "Undetected",
+            "color": "#94a3b8",
+            "icon": "ghost"
+          },
+          {
+            "id": "pathfinder2e-unnoticed",
+            "name": "Unnoticed",
+            "color": "#334155",
+            "icon": "hood"
+          },
+          {
+            "id": "pathfinder2e-wounded",
+            "name": "Wounded",
+            "color": "#b91c1c",
+            "icon": "bleeding-wound",
+            "valued": true
+          }
+        ],
+        "gridDefaults": {
+          "unitType": "feet",
+          "unitDistance": 5,
+          "measurementMode": "metric",
+          "diagonalRule": "alternating",
+          "abstractRangeBands": []
+        },
+        "defaultWidgets": {
+          "hpBar": true
+        },
+        "customCreatureFilters": [],
+        "hiddenCreatureFilters": [],
+        "systemPresetId": "builtin:pathfinder2e",
+        "lootBases": []
+      },
+      "createdAt": 1790860641469,
+      "modifiedAt": 1790860797862
+    },
+    "Rima de la Doncella de la Escarcha": {
+      "id": "Rima de la Doncella de la Escarcha",
+      "uid": "3a1556c6-5b3a-44c7-8815-22226f716237",
+      "version": 1,
+      "name": "Rima de la Doncella de la Escarcha",
+      "tags": {},
+      "settings": {
+        "conditions": [
+          {
+            "id": "pathfinder2e-blinded",
+            "name": "Blinded",
+            "color": "#475569",
+            "icon": "blindfold"
+          },
+          {
+            "id": "pathfinder2e-clumsy",
+            "name": "Clumsy",
+            "color": "#ca8a04",
+            "icon": "falling",
+            "valued": true
+          },
+          {
+            "id": "pathfinder2e-concealed",
+            "name": "Concealed",
+            "color": "#64748b",
+            "icon": "fog"
+          },
+          {
+            "id": "pathfinder2e-confused",
+            "name": "Confused",
+            "color": "#c026d3",
+            "icon": "spiral-bloom"
+          },
+          {
+            "id": "pathfinder2e-controlled",
+            "name": "Controlled",
+            "color": "#9333ea",
+            "icon": "puppet"
+          },
+          {
+            "id": "pathfinder2e-dazzled",
+            "name": "Dazzled",
+            "color": "#facc15",
+            "icon": "sun"
+          },
+          {
+            "id": "pathfinder2e-deafened",
+            "name": "Deafened",
+            "color": "#0891b2",
+            "icon": "hearing-disabled"
+          },
+          {
+            "id": "pathfinder2e-doomed",
+            "name": "Doomed",
+            "color": "#1f2937",
+            "icon": "grim-reaper",
+            "valued": true
+          },
+          {
+            "id": "pathfinder2e-drained",
+            "name": "Drained",
+            "color": "#be123c",
+            "icon": "life-tap",
+            "valued": true
+          },
+          {
+            "id": "pathfinder2e-dying",
+            "name": "Dying",
+            "color": "#991b1b",
+            "icon": "skull",
+            "valued": true
+          },
+          {
+            "id": "pathfinder2e-encumbered",
+            "name": "Encumbered",
+            "color": "#78716c",
+            "icon": "weight"
+          },
+          {
+            "id": "pathfinder2e-enfeebled",
+            "name": "Enfeebled",
+            "color": "#b45309",
+            "icon": "arm-sling",
+            "valued": true
+          },
+          {
+            "id": "pathfinder2e-fascinated",
+            "name": "Fascinated",
+            "color": "#ec4899",
+            "icon": "eye"
+          },
+          {
+            "id": "pathfinder2e-fatigued",
+            "name": "Fatigued",
+            "color": "#92400e",
+            "icon": "tired-eye"
+          },
+          {
+            "id": "pathfinder2e-fleeing",
+            "name": "Fleeing",
+            "color": "#7c3aed",
+            "icon": "run"
+          },
+          {
+            "id": "pathfinder2e-frightened",
+            "name": "Frightened",
+            "color": "#6d28d9",
+            "icon": "terror",
+            "valued": true
+          },
+          {
+            "id": "pathfinder2e-grabbed",
+            "name": "Grabbed",
+            "color": "#ea580c",
+            "icon": "grab"
+          },
+          {
+            "id": "pathfinder2e-hidden",
+            "name": "Hidden",
+            "color": "#475569",
+            "icon": "hidden"
+          },
+          {
+            "id": "pathfinder2e-immobilized",
+            "name": "Immobilized",
+            "color": "#0f766e",
+            "icon": "spider-web"
+          },
+          {
+            "id": "pathfinder2e-invisible",
+            "name": "Invisible",
+            "color": "#c7d2fe",
+            "icon": "invisible"
+          },
+          {
+            "id": "pathfinder2e-off-guard",
+            "name": "Off-Guard",
+            "color": "#dc2626",
+            "icon": "cracked-shield"
+          },
+          {
+            "id": "pathfinder2e-paralyzed",
+            "name": "Paralyzed",
+            "color": "#38bdf8",
+            "icon": "frozen-body"
+          },
+          {
+            "id": "pathfinder2e-persistent-damage",
+            "name": "Persistent Damage",
+            "color": "#f97316",
+            "icon": "flame"
+          },
+          {
+            "id": "pathfinder2e-petrified",
+            "name": "Petrified",
+            "color": "#78716c",
+            "icon": "stoned-skull"
+          },
+          {
+            "id": "pathfinder2e-prone",
+            "name": "Prone",
+            "color": "#d97706",
+            "icon": "foot-trip"
+          },
+          {
+            "id": "pathfinder2e-quickened",
+            "name": "Quickened",
+            "color": "#22c55e",
+            "icon": "lightning"
+          },
+          {
+            "id": "pathfinder2e-restrained",
+            "name": "Restrained",
+            "color": "#0d9488",
+            "icon": "imprisoned"
+          },
+          {
+            "id": "pathfinder2e-sickened",
+            "name": "Sickened",
+            "color": "#65a30d",
+            "icon": "vomiting",
+            "valued": true
+          },
+          {
+            "id": "pathfinder2e-slowed",
+            "name": "Slowed",
+            "color": "#0284c7",
+            "icon": "snail",
+            "valued": true
+          },
+          {
+            "id": "pathfinder2e-stunned",
+            "name": "Stunned",
+            "color": "#fbbf24",
+            "icon": "knocked-out-stars",
+            "valued": true
+          },
+          {
+            "id": "pathfinder2e-stupefied",
+            "name": "Stupefied",
+            "color": "#a855f7",
+            "icon": "brain-freeze",
+            "valued": true
+          },
+          {
+            "id": "pathfinder2e-unconscious",
+            "name": "Unconscious",
+            "color": "#1e3a8a",
+            "icon": "sleepy"
+          },
+          {
+            "id": "pathfinder2e-undetected",
+            "name": "Undetected",
+            "color": "#94a3b8",
+            "icon": "ghost"
+          },
+          {
+            "id": "pathfinder2e-unnoticed",
+            "name": "Unnoticed",
+            "color": "#334155",
+            "icon": "hood"
+          },
+          {
+            "id": "pathfinder2e-wounded",
+            "name": "Wounded",
+            "color": "#b91c1c",
+            "icon": "bleeding-wound",
+            "valued": true
+          }
+        ],
+        "gridDefaults": {
+          "unitType": "feet",
+          "unitDistance": 5,
+          "measurementMode": "metric",
+          "diagonalRule": "alternating",
+          "abstractRangeBands": []
+        },
+        "defaultWidgets": {
+          "hpBar": true
+        },
+        "systemPresetId": "builtin:pathfinder2e"
+      },
+      "createdAt": 1790861661164,
+      "modifiedAt": 1790861661194,
+      "publisherId": "cc473aa1-a405-4a2f-864b-ae16dcc66169"
+    }
+  },
+  "defaultCollectionId": "Default",
+  "assets": {
+    "token-1790860641609-z88kzo": {
+      "name": "Cleric",
+      "imagePath": "atlas-vtt/assets/Cleric_1790860641605_eyke6u.webp",
+      "collection": "Default",
+      "tags": [
+        "Class"
+      ],
+      "showRing": true,
+      "type": "token",
+      "id": "token-1790860641609-z88kzo",
+      "createdAt": 1790860641609,
+      "modifiedAt": 1790860641609,
+      "thumbnailPath": "atlas-vtt/assets/thumbnails/Cleric_1790860641605_eyke6u-2c475c28.webp"
+    },
+    "token-1790860641617-bipi6f": {
+      "name": "Fighter",
+      "imagePath": "atlas-vtt/assets/Fighter_1790860641614_9ofyht.webp",
+      "collection": "Default",
+      "tags": [
+        "Class"
+      ],
+      "showRing": true,
+      "type": "token",
+      "id": "token-1790860641617-bipi6f",
+      "createdAt": 1790860641617,
+      "modifiedAt": 1790860641617,
+      "thumbnailPath": "atlas-vtt/assets/thumbnails/Fighter_1790860641614_9ofyht-9eab75cd.webp"
+    },
+    "token-1790860641623-bjnzw5": {
+      "name": "Paladin",
+      "imagePath": "atlas-vtt/assets/Paladin_1790860641620_iaxkwc.webp",
+      "collection": "Default",
+      "tags": [
+        "Class"
+      ],
+      "showRing": true,
+      "type": "token",
+      "id": "token-1790860641623-bjnzw5",
+      "createdAt": 1790860641623,
+      "modifiedAt": 1790860641623,
+      "thumbnailPath": "atlas-vtt/assets/thumbnails/Paladin_1790860641620_iaxkwc-771ab0e4.webp"
+    },
+    "token-1790860641629-x02xdr": {
+      "name": "Ranger",
+      "imagePath": "atlas-vtt/assets/Ranger_1790860641626_4cpqfp.webp",
+      "collection": "Default",
+      "tags": [
+        "Class"
+      ],
+      "showRing": true,
+      "type": "token",
+      "id": "token-1790860641629-x02xdr",
+      "createdAt": 1790860641629,
+      "modifiedAt": 1790860641629,
+      "thumbnailPath": "atlas-vtt/assets/thumbnails/Ranger_1790860641626_4cpqfp-1482bba7.webp"
+    },
+    "token-1790860641635-n107vc": {
+      "name": "Rogue",
+      "imagePath": "atlas-vtt/assets/Rogue_1790860641632_808nw0.webp",
+      "collection": "Default",
+      "tags": [
+        "Class"
+      ],
+      "showRing": true,
+      "type": "token",
+      "id": "token-1790860641635-n107vc",
+      "createdAt": 1790860641635,
+      "modifiedAt": 1790860641635,
+      "thumbnailPath": "atlas-vtt/assets/thumbnails/Rogue_1790860641632_808nw0-d565a6aa.webp"
+    },
+    "token-1790860641643-zso5fe": {
+      "name": "Warlock",
+      "imagePath": "atlas-vtt/assets/Warlock_1790860641640_wubrj3.webp",
+      "collection": "Default",
+      "tags": [
+        "Class"
+      ],
+      "showRing": true,
+      "type": "token",
+      "id": "token-1790860641643-zso5fe",
+      "createdAt": 1790860641643,
+      "modifiedAt": 1790860641643,
+      "thumbnailPath": "atlas-vtt/assets/thumbnails/Warlock_1790860641640_wubrj3-5b95c30e.webp"
+    },
+    "token-1790860641650-j9ykmr": {
+      "name": "Wizard",
+      "imagePath": "atlas-vtt/assets/Wizard_1790860641647_7s9x41.webp",
+      "collection": "Default",
+      "tags": [
+        "Class"
+      ],
+      "showRing": true,
+      "type": "token",
+      "id": "token-1790860641650-j9ykmr",
+      "createdAt": 1790860641650,
+      "modifiedAt": 1790860641650,
+      "thumbnailPath": "atlas-vtt/assets/thumbnails/Wizard_1790860641647_7s9x41-a0b16e98.webp"
+    },
+    "token-1790860641656-ri3ukl": {
+      "name": "Knight",
+      "imagePath": "atlas-vtt/assets/Knight_1790860641653_t54z8s.webp",
+      "collection": "Default",
+      "tags": [
+        "Class"
+      ],
+      "showRing": true,
+      "type": "token",
+      "id": "token-1790860641656-ri3ukl",
+      "createdAt": 1790860641656,
+      "modifiedAt": 1790860641656,
+      "thumbnailPath": "atlas-vtt/assets/thumbnails/Knight_1790860641653_t54z8s-f0aac44b.webp"
+    },
+    "token-1790860641662-89rn42": {
+      "name": "Assassin",
+      "imagePath": "atlas-vtt/assets/Assassin_1790860641660_ovj4yy.webp",
+      "collection": "Default",
+      "tags": [
+        "Class"
+      ],
+      "showRing": true,
+      "type": "token",
+      "id": "token-1790860641662-89rn42",
+      "createdAt": 1790860641662,
+      "modifiedAt": 1790860641662,
+      "thumbnailPath": "atlas-vtt/assets/thumbnails/Assassin_1790860641660_ovj4yy-ab269aa2.webp"
+    },
+    "token-1790860641669-7z93ce": {
+      "name": "Occultist",
+      "imagePath": "atlas-vtt/assets/Occultist_1790860641667_rhnvje.webp",
+      "collection": "Default",
+      "tags": [
+        "Class"
+      ],
+      "showRing": true,
+      "type": "token",
+      "id": "token-1790860641669-7z93ce",
+      "createdAt": 1790860641669,
+      "modifiedAt": 1790860641669,
+      "thumbnailPath": "atlas-vtt/assets/thumbnails/Occultist_1790860641667_rhnvje-dead45b6.webp"
+    },
+    "map-1790861311011-t0xw9r": {
+      "type": "map",
+      "name": "HeroicMaps Explorer ForestLakeside FullJpeg NoGRID",
+      "mapFilePath": "atlas-vtt/assets/HeroicMaps_Explorer_ForestLakeside_FullJpeg_NoGRID_1790861310994_9r6a3n.webp",
+      "collection": "Default",
+      "tags": [],
+      "thumbnailPath": "atlas-vtt/assets/thumbnails/HeroicMaps_Explorer_ForestLakeside_FullJpeg_NoGRID_1790861310994_9r6a3n-bbaad682.webp",
+      "id": "map-1790861311011-t0xw9r",
+      "createdAt": 1790861311011,
+      "modifiedAt": 1790861311011,
+      "filePath": "atlas-vtt/collections/Default/maps/map-1790861311011-t0xw9r.json"
+    },
+    "scene-1790861322353-tc7iil": {
+      "type": "scene",
+      "name": "HeroicMaps Explorer ForestLakeside FullJpeg NoGRID",
+      "collection": "Default",
+      "tags": [],
+      "data": {
+        "mapPath": "atlas-vtt/collections/Default/scenes/HeroicMaps Explorer ForestLakeside FullJpeg NoGRID.atlasmap"
+      },
+      "id": "scene-1790861322353-tc7iil",
+      "createdAt": 1790861322353,
+      "modifiedAt": 1790861322353,
+      "filePath": "atlas-vtt/collections/Default/scenes/scene-1790861322353-tc7iil.json"
+    },
+    "map-1790861827889-7t0myw": {
+      "type": "map",
+      "name": "HeroicMaps Explorer MagmaIsland Statue VTT NoGRID",
+      "mapFilePath": "atlas-vtt/assets/HeroicMaps_Explorer_MagmaIsland_Statue_VTT_NoGRID_1790861827866_138fz4.webp",
+      "collection": "Rima de la Doncella de la Escarcha",
+      "tags": [],
+      "thumbnailPath": "atlas-vtt/assets/thumbnails/HeroicMaps_Explorer_MagmaIsland_Statue_VTT_NoGRID_1790861827866_138fz4-31cde09b.webp",
+      "id": "map-1790861827889-7t0myw",
+      "createdAt": 1790861827889,
+      "modifiedAt": 1790861827889,
+      "filePath": "atlas-vtt/collections/Rima de la Doncella de la Escarcha/maps/map-1790861827889-7t0myw.json"
+    },
+    "scene-1790861832869-chfi0z": {
+      "type": "scene",
+      "name": "HeroicMaps Explorer MagmaIsland Statue VTT NoGRID",
+      "collection": "Rima de la Doncella de la Escarcha",
+      "tags": [],
+      "data": {
+        "mapPath": "atlas-vtt/collections/Rima de la Doncella de la Escarcha/scenes/HeroicMaps Explorer MagmaIsland Statue VTT NoGRID.atlasmap"
+      },
+      "id": "scene-1790861832869-chfi0z",
+      "createdAt": 1790861832869,
+      "modifiedAt": 1790861832869,
+      "filePath": "atlas-vtt/collections/Rima de la Doncella de la Escarcha/scenes/scene-1790861832869-chfi0z.json"
+    },
+    "token-1790863356219-2v095z": {
+      "showRing": false,
+      "name": "Aapoph escama de granito",
+      "imagePath": "atlas-vtt/assets/Aapoph_escama_de_granito_1790863356180_f4mqfy.webp",
+      "statblockPath": "3-Manual del Jugador/Bestiario/Monstruos Remaster/Aapoph escama de granito.md",
+      "collection": "Rima de la Doncella de la Escarcha",
+      "tags": [],
+      "thumbnailPath": "atlas-vtt/assets/thumbnails/Aapoph_escama_de_granito_1790863356180_f4mqfy-19f46a93.webp",
+      "type": "token",
+      "id": "token-1790863356219-2v095z",
+      "createdAt": 1790863356219,
+      "modifiedAt": 1790863356219
+    },
+    "encounter-1790863729421-2d5d9w": {
+      "name": "Encounter 1/10/2026",
+      "collection": "Rima de la Doncella de la Escarcha",
+      "tokens": [
+        {
+          "id": "tok_1790863601787_pa31nm2n4",
+          "name": "Aapoph escama de granito",
+          "imagePath": "atlas-vtt/assets/Aapoph_escama_de_granito_1790863356180_f4mqfy.webp",
+          "cell": {
+            "q": 0,
+            "r": 0
+          },
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "state": {
+            "imagePath": "atlas-vtt/assets/Aapoph_escama_de_granito_1790863356180_f4mqfy.webp",
+            "kind": "character",
+            "name": "Aapoph escama de granito",
+            "showRing": false,
+            "statblockPath": "3-Manual del Jugador/Bestiario/Monstruos Remaster/Aapoph escama de granito.md",
+            "hp": {
+              "current": 120,
+              "max": 120
+            },
+            "size": 1
+          },
+          "size": 1,
+          "statblockPath": "3-Manual del Jugador/Bestiario/Monstruos Remaster/Aapoph escama de granito.md"
+        }
+      ],
+      "formation": {
+        "gridType": "square",
+        "pitch": 171.48960305403793
+      },
+      "difficulty": "medium",
+      "tags": [],
+      "thumbnailUrl": "app://c15ffe07e2a69e8440ae392106233a998917/C:/Users/mduarte/Documents/ObsidianTTRPGVault/atlas-vtt/assets/encounter-thumbnails/encounter-1790863729417.png?1790863729419",
+      "data": {
+        "description": "Encounter with 1 tokens",
+        "tokens": [
+          {
+            "id": "tok_1790863601787_pa31nm2n4",
+            "name": "Aapoph escama de granito",
+            "imagePath": "atlas-vtt/assets/Aapoph_escama_de_granito_1790863356180_f4mqfy.webp",
+            "cell": {
+              "q": 0,
+              "r": 0
+            },
+            "offset": {
+              "x": 0,
+              "y": 0
+            },
+            "state": {
+              "imagePath": "atlas-vtt/assets/Aapoph_escama_de_granito_1790863356180_f4mqfy.webp",
+              "kind": "character",
+              "name": "Aapoph escama de granito",
+              "showRing": false,
+              "statblockPath": "3-Manual del Jugador/Bestiario/Monstruos Remaster/Aapoph escama de granito.md",
+              "hp": {
+                "current": 120,
+                "max": 120
+              },
+              "size": 1
+            },
+            "size": 1,
+            "statblockPath": "3-Manual del Jugador/Bestiario/Monstruos Remaster/Aapoph escama de granito.md"
+          }
+        ],
+        "difficulty": "medium",
+        "formation": {
+          "gridType": "square",
+          "pitch": 171.48960305403793
+        }
+      },
+      "id": "encounter-1790863729421-2d5d9w",
+      "createdAt": 1790863729421,
+      "modifiedAt": 1790863729421,
+      "type": "encounter",
+      "filePath": "atlas-vtt/collections/Rima de la Doncella de la Escarcha/encounters/encounter-1790863729421-2d5d9w.json"
+    }
+  },
+  "version": 2,
+  "vaultId": "cc473aa1-a405-4a2f-864b-ae16dcc66169"
+}

@@ -1,0 +1,1 @@
+Este ataque a distancia es menos efectivo a corta distancia. Tus ataques contra objetivos que están a una distancia dentro del incremento de rango indicado sufren un penalizador -2.

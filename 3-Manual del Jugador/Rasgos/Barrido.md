@@ -1,0 +1,1 @@
+Esta arma lleva a cabo ataques de barrido o de giro. Cuando atacas con esta arma, obtienes un bonificador +1 por circunstancia a tu tirada de ataque si ya has intentado atacar a un objetivo diferente este turno utilizándola.

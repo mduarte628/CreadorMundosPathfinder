@@ -1,0 +1,1 @@
+Esta arma está diseñada para ser discreta o fácilmente ocultada. Obtienes un bonificador + 2 por circunstancia a las pruebas de Sigilo y a las CD para esconder u ocultar un arma con este rasgo.

@@ -1,0 +1,1 @@
+Los ataques con esta arma no son letales y se utilizan para dejar a las criaturas inconscientes en lugar de matarlas. Puedes utilizar un arma no letal para llevar a cabo un ataque letal con un penalizador -2 por circunstancia.

@@ -1,0 +1,634 @@
+{
+  "players": [
+    {
+      "note": "Uülak",
+      "path": "1-Grupo/Fuera del Grupo/Uülak.md",
+      "name": "Uülak",
+      "ac": 15,
+      "hp": 26,
+      "level": 2,
+      "modifier": 6,
+      "player": true
+    },
+    {
+      "note": "Tiëmar",
+      "path": "1-Grupo/Tiëmar.md",
+      "name": "Tiëmar",
+      "ac": 18,
+      "hp": 48,
+      "level": 4,
+      "modifier": 10,
+      "player": true
+    },
+    {
+      "note": "Heldam",
+      "path": "1-Grupo/Fuera del Grupo/Heldam.md",
+      "name": "Heldam",
+      "ac": 16,
+      "hp": 36,
+      "level": 2,
+      "modifier": 7,
+      "player": true
+    },
+    {
+      "note": "Beemo",
+      "path": "1-Grupo/Beemo.md",
+      "name": "Beemo",
+      "ac": 19,
+      "hp": 42,
+      "level": 4,
+      "modifier": 9,
+      "player": true
+    }
+  ],
+  "parties": [
+    {
+      "name": "Grupo",
+      "players": [
+        "Uülak",
+        "Tiëmar",
+        "Heldam",
+        "Beemo"
+      ]
+    }
+  ],
+  "defaultParty": null,
+  "statuses": [
+    {
+      "name": "Sin estado",
+      "description": null,
+      "id": "ID_1ba8c8b87888"
+    },
+    {
+      "name": "Acelerado",
+      "description": "Obtienes una acción adicional cada asalto",
+      "id": "ID_d9abaa799be8",
+      "resetOnRound": true,
+      "hasAmount": true,
+      "startingAmount": 1,
+      "amount": 1
+    },
+    {
+      "name": "Amistoso",
+      "description": "Un PNJ con este estado tiene una buena actitud hacia ti",
+      "id": "ID_da19683a787a"
+    },
+    {
+      "name": "Anonadado",
+      "description": "No puedes acceder a tus facultades mentales plenas y tienes problemas para\nlanzar conjuros",
+      "id": "ID_4b38691bf929",
+      "resetOnRound": true,
+      "hasAmount": true,
+      "startingAmount": 1,
+      "amount": 1
+    },
+    {
+      "name": "Asustado",
+      "description": "El miedo te hace menos capaz de atacar y defender",
+      "id": "ID_fa6b885bb90a",
+      "resetOnRound": true,
+      "hasAmount": true,
+      "startingAmount": 1,
+      "amount": 1
+    },
+    {
+      "name": "Aturdido",
+      "description": "No puedes utilizar acciones.",
+      "id": "ID_dbb8e9498bbb",
+      "resetOnRound": true,
+      "hasAmount": true,
+      "startingAmount": 1,
+      "amount": 1
+    },
+    {
+      "name": "Cegado",
+      "description": "No puedes ver.",
+      "id": "ID_e9092a9a9898",
+      "resetOnRound": true,
+      "hasAmount": true,
+      "startingAmount": 1,
+      "amount": 1
+    },
+    {
+      "name": "Condenado",
+      "description": "Con tu alma en peligro, estás cerca de la muerte.",
+      "id": "ID_2aa9185bf86b",
+      "resetOnRound": false,
+      "hasAmount": true,
+      "startingAmount": 1,
+      "amount": 1
+    },
+    {
+      "name": "Confundido",
+      "description": "Atacas de forma indiscriminada",
+      "id": "ID_0a5a5b2ae8c9",
+      "hasAmount": true,
+      "resetOnRound": true,
+      "startingAmount": 1,
+      "amount": 1
+    },
+    {
+      "name": "Controlado",
+      "description": "Otra criatura determina tus acciones.",
+      "id": "ID_7859ab689bc8",
+      "resetOnRound": true,
+      "hasAmount": true,
+      "startingAmount": 1,
+      "amount": 1
+    },
+    {
+      "name": "Daño persistente",
+      "description": "Sufres daño cada asalto.",
+      "id": "ID_18cb9858b84a",
+      "resetOnRound": true,
+      "hasAmount": true,
+      "startingAmount": 1,
+      "amount": 1
+    },
+    {
+      "name": "Debilitado",
+      "description": "Tu fuerza ha disminuido",
+      "id": "ID_0a784aaa787a",
+      "resetOnRound": true,
+      "hasAmount": true,
+      "startingAmount": 1,
+      "amount": 1
+    },
+    {
+      "name": "Deslumbrado",
+      "description": "Todo permanece oculto para ti.",
+      "id": "ID_aa1939b8a868",
+      "resetOnRound": true,
+      "hasAmount": true,
+      "startingAmount": 1,
+      "amount": 1
+    },
+    {
+      "name": "Desprevenido",
+      "description": "Eres incapaz de defenderte de forma completa.",
+      "id": "ID_597a6b3bdaea",
+      "resetOnRound": true,
+      "hasAmount": true,
+      "startingAmount": 1,
+      "amount": 1
+    },
+    {
+      "name": "Drenado",
+      "description": "La pérdida de sangre o algo similar ha disminuido tu vitalidad.",
+      "id": "ID_9959cb28da19",
+      "resetOnRound": true,
+      "hasAmount": true,
+      "startingAmount": 1,
+      "amount": 1
+    },
+    {
+      "name": "Ensordecido",
+      "description": "No puedes oír.",
+      "id": "ID_d899cb9b4a5b",
+      "resetOnRound": true,
+      "hasAmount": true,
+      "startingAmount": 1,
+      "amount": 1
+    },
+    {
+      "name": "Escondido",
+      "description": "Una criatura de la que estás escondido conoce tu ubicación, pero\nno puede verte",
+      "id": "ID_caeb5b68388a"
+    },
+    {
+      "name": "Fascinado",
+      "description": "Te ves obligado a centrar tu atención en algo",
+      "id": "ID_a94aabfac918",
+      "resetOnRound": true,
+      "hasAmount": true,
+      "startingAmount": 1,
+      "amount": 1
+    },
+    {
+      "name": "Fatigado",
+      "description": "Tus defensas son bajas y no puedes utilizar actividades de exploración\nmientras viajas.",
+      "id": "ID_58d9fa5a8b8a",
+      "resetOnRound": true,
+      "hasAmount": true,
+      "startingAmount": 1,
+      "amount": 1
+    },
+    {
+      "name": "Herido",
+      "description": "Te han traído de vuelta desde el borde de la muerte pero aún no te\nhas recuperado.",
+      "id": "ID_5afbd8497b79",
+      "resetOnRound": true,
+      "hasAmount": true,
+      "startingAmount": 1,
+      "amount": 1
+    },
+    {
+      "name": "Huyendo",
+      "description": "Tienes que largarte a la carrera.",
+      "id": "ID_cbfaf9185ae8",
+      "resetOnRound": true,
+      "hasAmount": true,
+      "startingAmount": 1,
+      "amount": 1
+    },
+    {
+      "name": "Impedido",
+      "description": "Llevas más peso del que puedes.",
+      "id": "ID_799b3899c99a",
+      "resetOnRound": false
+    },
+    {
+      "name": "Inadvertido",
+      "description": "Una criatura no tiene idea de que estás presente.",
+      "id": "ID_fb485b1bb92b"
+    },
+    {
+      "name": "Inconciente",
+      "description": "Estás dormido o te han noqueado.",
+      "id": "ID_0b99d9c8ba48"
+    },
+    {
+      "name": "Indispuesto",
+      "description": "Te sientes muy mareado.",
+      "id": "ID_1a3bc93b09f9",
+      "resetOnRound": true,
+      "hasAmount": true,
+      "startingAmount": 1,
+      "amount": 1
+    },
+    {
+      "name": "Inmovilizado",
+      "description": "No puedes moverte",
+      "id": "ID_8a393b4afa0a",
+      "resetOnRound": true,
+      "hasAmount": true,
+      "startingAmount": 1,
+      "amount": 1
+    },
+    {
+      "name": "Invisible",
+      "description": "Las criaturas no pueden verte.",
+      "id": "ID_5abb48885819"
+    },
+    {
+      "name": "Lentificado",
+      "description": "Pierdes acciones cada turno",
+      "id": "ID_6bfb4a680a6a",
+      "resetOnRound": false,
+      "hasAmount": true,
+      "startingAmount": 1,
+      "amount": 1
+    },
+    {
+      "name": "Moribundo",
+      "description": "Te acercas más y más a la muerte.",
+      "id": "ID_6b388bb99a3a",
+      "resetOnRound": true,
+      "hasAmount": true,
+      "startingAmount": 1,
+      "amount": 1
+    },
+    {
+      "name": "Neutralizado",
+      "description": "Estás atado y no puedes moverte o una criatura apresante te tiene sujeto.",
+      "id": "ID_7bbb7959c88b",
+      "resetOnRound": true,
+      "hasAmount": true,
+      "startingAmount": 1,
+      "amount": 1
+    },
+    {
+      "name": "Oculto",
+      "description": "La niebla o un oscurecimiento similar hacen difícil que veas o designes objetivos.",
+      "id": "ID_792bc81948aa"
+    },
+    {
+      "name": "Paralizado",
+      "description": "Tu cuerpo está congelado en su sitio.",
+      "id": "ID_6a8b2ac91a98",
+      "resetOnRound": true,
+      "hasAmount": true,
+      "startingAmount": 1,
+      "amount": 1
+    },
+    {
+      "name": "Petrificado",
+      "description": "Has sido convertido en piedra",
+      "id": "ID_f8ab99fa2bbb"
+    },
+    {
+      "name": "Torpe",
+      "description": "No te puedes mover tan fácil o ágilmente como te es habitual.",
+      "id": "ID_188acb6b9b58",
+      "resetOnRound": true,
+      "hasAmount": true,
+      "startingAmount": 1,
+      "amount": 1
+    },
+    {
+      "name": "Tumbado",
+      "description": "Estás tendido en el suelo y es más fácil de atacar",
+      "id": "ID_7bfb291b6b98"
+    }
+  ],
+  "unconsciousId": "ID_1ba8c8b87888",
+  "version": [
+    13,
+    0,
+    18
+  ],
+  "canUseDiceRoll": false,
+  "preferStatblockLink": true,
+  "initiative": "1d20 + %mod%",
+  "modifier": null,
+  "sync": true,
+  "playerMarker": "default",
+  "monsterMarker": "default",
+  "state": {
+    "creatures": [
+      {
+        "name": "Goblin combatiente",
+        "initiative": 12,
+        "static": false,
+        "modifier": 0,
+        "hp": 0,
+        "currentMaxHP": 0,
+        "id": "ID_29384838e8ea",
+        "currentHP": 0,
+        "tempHP": 0,
+        "status": [],
+        "enabled": true,
+        "active": false,
+        "hidden": false,
+        "friendly": false,
+        "rollHP": false
+      },
+      {
+        "name": "Goblin combatiente",
+        "initiative": 6,
+        "static": false,
+        "modifier": 0,
+        "hp": 0,
+        "currentMaxHP": 0,
+        "id": "ID_0838582988b8",
+        "currentHP": 0,
+        "tempHP": 0,
+        "status": [],
+        "enabled": true,
+        "active": false,
+        "hidden": false,
+        "friendly": false,
+        "rollHP": false
+      },
+      {
+        "name": "Goblin combatiente",
+        "display": "Goblin Sarten",
+        "initiative": 3,
+        "static": false,
+        "modifier": 2,
+        "hp": 5,
+        "currentMaxHP": 5,
+        "ac": 10,
+        "currentAC": 10,
+        "id": "ID_18f87b09592a",
+        "currentHP": 5,
+        "tempHP": 0,
+        "status": [],
+        "enabled": true,
+        "xp": 25,
+        "active": false,
+        "hidden": false,
+        "friendly": false,
+        "rollHP": false
+      },
+      {
+        "name": "Goblin combatiente",
+        "initiative": 8,
+        "static": false,
+        "modifier": 0,
+        "hp": 0,
+        "currentMaxHP": 0,
+        "id": "ID_682809094b5b",
+        "currentHP": 0,
+        "tempHP": 0,
+        "status": [],
+        "enabled": true,
+        "active": false,
+        "hidden": false,
+        "friendly": false,
+        "rollHP": false
+      },
+      {
+        "name": "Goblin combatiente",
+        "initiative": 17,
+        "static": false,
+        "modifier": 0,
+        "hp": 0,
+        "currentMaxHP": 0,
+        "id": "ID_88fa199bd8bb",
+        "currentHP": 0,
+        "tempHP": 0,
+        "status": [],
+        "enabled": true,
+        "active": false,
+        "hidden": false,
+        "friendly": false,
+        "rollHP": false
+      },
+      {
+        "name": "Goblin combatiente",
+        "display": "Goblin Sarten",
+        "initiative": 14,
+        "static": false,
+        "modifier": 2,
+        "hp": 5,
+        "currentMaxHP": 5,
+        "ac": 10,
+        "currentAC": 10,
+        "id": "ID_2859d8d8aada",
+        "currentHP": 5,
+        "tempHP": 0,
+        "status": [],
+        "enabled": true,
+        "xp": 25,
+        "active": false,
+        "hidden": false,
+        "friendly": false,
+        "rollHP": false
+      }
+    ],
+    "state": false,
+    "name": "Goblins en el carro",
+    "round": 1,
+    "logFile": "",
+    "rollHP": false
+  },
+  "condense": true,
+  "clamp": true,
+  "autoStatus": true,
+  "beginnerTips": true,
+  "displayDifficulty": true,
+  "encounters": {},
+  "warnedAboutImports": false,
+  "openState": {
+    "battle": true,
+    "party": true,
+    "status": true,
+    "plugin": false,
+    "player": true
+  },
+  "hpOverflow": "ignore",
+  "additiveTemp": false,
+  "rpgSystem": "pathfinder2e",
+  "logging": false,
+  "logFolder": "/",
+  "resolveTies": "npcFirst",
+  "useLegacy": false,
+  "diplayPlayerHPValues": true,
+  "rollHP": false,
+  "descending": true,
+  "builder": {
+    "showParty": false,
+    "showXP": false,
+    "sidebarIcon": true,
+    "headers": [],
+    "filters": {
+      "filters": [
+        {
+          "type": 0,
+          "text": "CR",
+          "fields": [
+            "cr"
+          ],
+          "options": [],
+          "id": "ID_DEFAULT_CR_FILTER",
+          "derive": true
+        },
+        {
+          "type": 2,
+          "text": "Size",
+          "fields": [
+            "size"
+          ],
+          "options": [
+            "mediano",
+            "enorme",
+            "grande",
+            "huge",
+            "pequeño",
+            "gargantuesco",
+            "menudo",
+            "small"
+          ],
+          "id": "ID_DEFAULT_SIZE_FILTER",
+          "derive": true
+        },
+        {
+          "type": 2,
+          "text": "Type",
+          "fields": [
+            "type"
+          ],
+          "options": [],
+          "id": "ID_DEFAULT_TYPE_FILTER",
+          "derive": true
+        },
+        {
+          "type": 2,
+          "text": "Alignment",
+          "fields": [
+            "alignment"
+          ],
+          "options": [
+            ""
+          ],
+          "id": "ID_DEFAULT_ALIGNMENT_FILTER",
+          "derive": true
+        },
+        {
+          "type": 1,
+          "text": "Name",
+          "fields": [
+            "name"
+          ],
+          "options": [],
+          "id": "ID_DEFAULT_NAME_FILTER",
+          "derive": false
+        },
+        {
+          "type": 1,
+          "fields": [],
+          "text": "New Filter",
+          "options": [],
+          "id": "ID_29cbe9688af8",
+          "derive": false
+        },
+        {
+          "type": 2,
+          "fields": [
+            "level"
+          ],
+          "text": "Nivel",
+          "options": [
+            "criatura -1",
+            "criatura 6",
+            "criatura 7",
+            "criatura 12",
+            "criatura 4",
+            "criatura 2",
+            "criatura 5",
+            "criatura 0",
+            "criatura 8",
+            "criatura 1",
+            "criatura 3",
+            "criatura 18",
+            "criatura 11",
+            "criatura 16",
+            "criatura 10",
+            "criatura 14",
+            "criatura 17",
+            "criatura 9",
+            "criatura 13",
+            "criatura 19",
+            "criatura 15",
+            "criatura 20",
+            "criatura 21"
+          ],
+          "id": "ID_d929c8abc9cb",
+          "derive": false
+        }
+      ],
+      "layout": [
+        {
+          "nested": [],
+          "id": "ID_DEFAULT_NESTED_CR",
+          "type": "nested"
+        },
+        {
+          "id": "ID_DEFAULT_NESTED_LAYOUT",
+          "type": "nested",
+          "nested": []
+        },
+        {
+          "type": "nested",
+          "id": "ID_5848bb6bfacb",
+          "nested": [
+            {
+              "type": "filter",
+              "id": "ID_d929c8abc9cb"
+            }
+          ]
+        },
+        {
+          "type": "nested",
+          "id": "ID_d96adbfb18b9",
+          "nested": []
+        }
+      ]
+    }
+  },
+  "rollPlayerInitiatives": 2,
+  "leafletIntegration": false,
+  "homebrew": [],
+  "integrateSRD": true
+}

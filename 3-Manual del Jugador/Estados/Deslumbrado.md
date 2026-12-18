@@ -1,0 +1,1 @@
+Tus ojos han sido sobreestimulados o se te ha nublado la vista. Si la vista es tu único sentido preciso, todas las criaturas y objetos están ocultos de ti.

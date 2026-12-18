@@ -1,0 +1,7 @@
+@media print {
+  .saltopagina {
+    page-break-after: always;
+  }
+}
+
+

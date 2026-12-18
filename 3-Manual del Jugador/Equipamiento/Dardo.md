@@ -1,0 +1,33 @@
+---
+obsidianUIMode: preview
+title: "Dardo"
+cssclasses:
+  - pf2e
+  - pf2e-spell
+tags:
+  - pf2e/weapon
+  - trait/agile
+  - trait/thrown
+  - trait/Común
+  - category/simple
+  - remaster
+aliases:
+  - "Item.GsTFoFNSYm6thdus"
+license: ORC
+---
+# Dardo
+## Item 0
+### [[agile]][[thrown]]
+
+|  |  |
+| -- | -- |
+| **Category** simple ranged weapon | **Group** dart |
+| **Precio** 1 pc |  |
+| **IMP** L | **Tamaño** med |
+|**Range** 20 pies.| **Reload** -|
+| **Damage** 1d4 piercing  | **Uso** Una mano |
+
+
+
+Esta arma arrojadiza es más grande que una flecha pero más corta que una jabalina. Suele tener un mástil corto de madera que acaba en una punta metálica y a veces va estabilizado con plumas o pelaje.
+

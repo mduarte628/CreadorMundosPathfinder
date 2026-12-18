@@ -1,0 +1,1 @@
+La armadura es tan flexible que no obstaculiza la mayoría de acciones. No aplicarás su penalizador a las pruebas en las de Acrobacias o Atletismo.

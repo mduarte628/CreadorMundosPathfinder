@@ -1,0 +1,1 @@
+Esta arma se puede utilizar para atacar a enemigos que están hasta 10 pies (3 m) de distancia en lugar de sólo a enemigos adyacentes. Para las criaturas con alcance, el arma incrementa en 5 pies (1,5 m) su alcance

@@ -1,0 +1,1 @@
+El penalizador por ataque múltiple que sufres con esta arma en el segundo ataque de tu turno es -4 en lugar de -5, y -8 en lugar de -10 en el tercer ataque y subsiguientes del turno.

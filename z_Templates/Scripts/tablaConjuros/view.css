@@ -1,0 +1,357 @@
+/* =========================================================
+   PF2e Grimoire — Tabla Interactiva de Conjuros
+   ========================================================= */
+.pf2-grimoire {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  font-family: var(--font-interface);
+  margin-top: 6px;
+}
+
+/* Quick navigation pills */
+.pf2-nav-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 8px 10px;
+  background: var(--background-secondary);
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 8px;
+}
+
+.pf2-nav-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  text-decoration: none !important;
+  color: var(--text-normal) !important;
+  background: var(--background-primary);
+  border: 1px solid var(--background-modifier-border);
+  transition: all 0.15s ease;
+  cursor: pointer;
+}
+
+.pf2-nav-pill:hover {
+  border-color: var(--interactive-accent);
+  color: var(--interactive-accent) !important;
+  transform: translateY(-1px);
+}
+
+/* Controls panel */
+.pf2-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 12px;
+  background: var(--background-secondary);
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 8px;
+}
+
+.pf2-search-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+.pf2-search-input {
+  flex: 1 1 240px;
+  padding: 7px 12px;
+  border-radius: 6px;
+  border: 1px solid var(--background-modifier-border);
+  background: var(--background-primary);
+  color: var(--text-normal);
+  font-size: 0.92rem;
+}
+
+.pf2-search-input:focus {
+  outline: none;
+  border-color: var(--interactive-accent);
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--interactive-accent) 25%, transparent);
+}
+
+.pf2-reset-btn {
+  padding: 7px 12px;
+  border-radius: 6px;
+  border: 1px solid var(--background-modifier-border);
+  background: var(--background-primary);
+  color: var(--text-muted);
+  font-size: 0.84rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.pf2-reset-btn:hover {
+  color: var(--text-normal);
+  border-color: var(--interactive-accent);
+}
+
+.pf2-counter {
+  font-size: 0.84rem;
+  color: var(--text-muted);
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--background-primary);
+  border: 1px solid var(--background-modifier-border);
+  white-space: nowrap;
+}
+
+.pf2-filters-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.pf2-filter-group {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  flex: 1 1 130px;
+  min-width: 125px;
+  max-width: 210px;
+}
+
+.pf2-filter-label {
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-muted);
+}
+
+.pf2-filter-select {
+  padding: 5px 8px;
+  border-radius: 6px;
+  border: 1px solid var(--background-modifier-border);
+  background: var(--background-primary);
+  color: var(--text-normal);
+  font-size: 0.84rem;
+  cursor: pointer;
+}
+
+.pf2-filter-select:focus {
+  outline: none;
+  border-color: var(--interactive-accent);
+}
+
+/* Table container */
+.pf2-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 8px;
+  background: var(--background-primary);
+}
+
+.pf2-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.88rem;
+  margin: 0 !important;
+}
+
+.pf2-table thead th {
+  position: sticky;
+  top: 0;
+  background: var(--background-secondary);
+  color: var(--text-normal);
+  font-weight: 700;
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  text-align: left;
+  padding: 9px 10px;
+  border-bottom: 2px solid var(--background-modifier-border);
+  cursor: pointer;
+  user-select: none;
+  white-space: nowrap;
+}
+
+.pf2-table thead th:hover {
+  color: var(--interactive-accent);
+}
+
+.pf2-sort-arrow {
+  margin-left: 4px;
+  opacity: 0.75;
+  font-size: 0.72rem;
+}
+
+.pf2-table tbody td {
+  padding: 7px 10px;
+  border-bottom: 1px solid var(--background-modifier-border);
+  vertical-align: middle;
+  line-height: 1.35;
+}
+
+.pf2-table tbody tr:hover {
+  background: var(--background-secondary-alt, var(--background-secondary));
+}
+
+.pf2-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* Spell link */
+.pf2-spell-link {
+  font-weight: 700;
+  text-decoration: none !important;
+  color: var(--link-color, var(--interactive-accent)) !important;
+}
+
+.pf2-spell-link:hover {
+  text-decoration: underline !important;
+}
+
+.pf2-alias-hint {
+  display: block;
+  font-size: 0.74rem;
+  color: var(--text-muted);
+  font-weight: 400;
+}
+
+/* Action badge */
+.pf2-action-cell {
+  white-space: nowrap;
+  font-weight: 700;
+  font-size: 0.92rem;
+  letter-spacing: 0.04em;
+  color: var(--text-normal);
+}
+
+.pf2-action-long {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+/* Level / type badges */
+.pf2-badge {
+  display: inline-block;
+  padding: 2px 7px;
+  border-radius: 4px;
+  font-size: 0.74rem;
+  font-weight: 700;
+  white-space: nowrap;
+  line-height: 1.3;
+}
+
+.pf2-badge-truco {
+  background: rgba(56, 161, 105, 0.18);
+  color: #2f855a;
+  border: 1px solid rgba(56, 161, 105, 0.35);
+}
+.theme-dark .pf2-badge-truco { color: #68d391; }
+
+.pf2-badge-conjuro {
+  background: rgba(66, 153, 225, 0.18);
+  color: #2b6cb0;
+  border: 1px solid rgba(66, 153, 225, 0.35);
+}
+.theme-dark .pf2-badge-conjuro { color: #63b3ed; }
+
+.pf2-badge-foco {
+  background: rgba(159, 122, 234, 0.18);
+  color: #6b46c1;
+  border: 1px solid rgba(159, 122, 234, 0.35);
+}
+.theme-dark .pf2-badge-foco { color: #b794f4; }
+
+.pf2-badge-ritual {
+  background: rgba(237, 137, 54, 0.18);
+  color: #c05621;
+  border: 1px solid rgba(237, 137, 54, 0.35);
+}
+.theme-dark .pf2-badge-ritual { color: #f6ad55; }
+
+/* Tradition pills */
+.pf2-tags-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.pf2-trad-pill {
+  display: inline-block;
+  padding: 1px 6px;
+  border-radius: 4px;
+  font-size: 0.73rem;
+  font-weight: 600;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: opacity 0.15s ease;
+}
+.pf2-trad-pill:hover { opacity: 0.8; }
+
+.pf2-trad-arcana { background: rgba(49, 130, 206, 0.18); color: #2b6cb0; border-color: rgba(49, 130, 206, 0.35); }
+.theme-dark .pf2-trad-arcana { color: #63b3ed; }
+
+.pf2-trad-divina { background: rgba(214, 158, 46, 0.20); color: #975a16; border-color: rgba(214, 158, 46, 0.40); }
+.theme-dark .pf2-trad-divina { color: #f6e05e; }
+
+.pf2-trad-ocultista { background: rgba(128, 90, 213, 0.20); color: #553c9a; border-color: rgba(128, 90, 213, 0.38); }
+.theme-dark .pf2-trad-ocultista { color: #d6bcfa; }
+
+.pf2-trad-primigenia { background: rgba(56, 161, 105, 0.18); color: #276749; border-color: rgba(56, 161, 105, 0.35); }
+.theme-dark .pf2-trad-primigenia { color: #68d391; }
+
+.pf2-class-pill {
+  display: inline-block;
+  padding: 1px 6px;
+  border-radius: 4px;
+  font-size: 0.73rem;
+  font-weight: 700;
+  background: rgba(160, 174, 192, 0.18);
+  color: var(--text-normal);
+  border: 1px solid var(--background-modifier-border);
+}
+
+.pf2-subgrupo {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+/* PF2e Trait chips */
+.pf2-trait-chip {
+  display: inline-block;
+  padding: 1px 5px;
+  border-radius: 3px;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  background: #5c1616;
+  color: #f7ead9;
+  border: 1px solid #c5a059;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.pf2-trait-chip.pf2-trait-uncommon {
+  background: #98513d;
+  border-color: #d8c384;
+}
+
+.pf2-trait-chip.pf2-trait-rare {
+  background: #0c1466;
+  border-color: #d8c384;
+}
+
+.pf2-trait-chip:hover {
+  filter: brightness(1.18);
+}
+
+.pf2-empty-state {
+  text-align: center;
+  padding: 28px 16px;
+  color: var(--text-muted);
+  font-style: italic;
+}

@@ -1,0 +1,1 @@
+La armadura te cubre de forma tan completa que te proporciona beneficios contra algunos efectos dañinos. A las salvaciones de Reflejos para evitar un efecto dañino, como por ejemplo una bola de fuego, sumas un modificador +3 en lugar de tu modificador por Destreza.

@@ -1,0 +1,1 @@
+Estas armas se utilizan por parejas. Cuando atacas con un arma gemela, sumas un bonificador por circunstancia a la tirada de daño igual al número de dados de daño del arma si ya has atacado previamente con otra arma del mismo tipo este turno. Las armas deben ser del mismo tipo, pero no hace falta que tengan las mismas runas.

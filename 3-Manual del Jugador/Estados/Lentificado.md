@@ -1,0 +1,1 @@
+Tienes menos acciones. Lentificado siempre incluye un valor. Cuando recuperas tus acciones, reduce el número recuperado en tu valor de lentificado. Como quiera que recuperas acciones al inicio de tu turno, no pierdes acciones de inmediato si te lentifican durante tu turno.

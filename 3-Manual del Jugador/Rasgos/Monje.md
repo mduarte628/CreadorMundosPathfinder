@@ -1,0 +1,1 @@
+Muchos monjes aprenden a utilizar estas armas. La clase monje aparece en el Manual de juego 2.

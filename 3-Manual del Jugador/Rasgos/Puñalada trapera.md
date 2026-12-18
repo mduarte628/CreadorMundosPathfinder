@@ -1,0 +1,1 @@
+Cuando aciertas a una criatura desprevenida, esta arma inflige 1 daño de precisión además de su daño normal. El daño de precisión se incrementa a 2 si el arma es un arma +3.
